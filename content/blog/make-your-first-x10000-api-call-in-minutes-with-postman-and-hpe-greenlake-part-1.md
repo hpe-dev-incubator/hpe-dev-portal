@@ -8,7 +8,7 @@ authorimage: /img/face-portrait.bmp
 thumbnailimage: /img/x10000-functions.png
 disable: false
 ---
-#### Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
+# Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
 
 For a managed service provider (MSP), running enterprise storage for many customers rarely means managing a single system from a single console. It more often means operating multiple HPE Alletra Storage MP X10000 systems across several regions, each serving different tenants, service levels, and compliance requirements. Logging into a separate management interface for every system and region does not scale. 
 
