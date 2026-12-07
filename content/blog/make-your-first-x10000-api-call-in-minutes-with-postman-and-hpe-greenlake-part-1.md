@@ -38,8 +38,7 @@ In this blog series, we'll walk you through getting started with **HPE GreenLake
 
 ##### Step 1: Download and Install Postman
 
-Begin by downloading the free version of Postman from the https://www.postman.com/downloads/.
-Install Postman on your desktop or workstation, ensuring it has network connectivity to the HPE GreenLake API endpoints.
+Begin by downloading the free version of Postman from the <https://www.postman.com/downloads/>. Install Postman on your desktop or workstation, ensuring it has network connectivity to the Greenlake API endpoints.
 
 ##### Step 2: Identify the HPE GreenLake API Endpoints
 
