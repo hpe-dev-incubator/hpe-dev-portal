@@ -44,13 +44,10 @@ In this introductory article, we'll use Postman to connect to HPE GreenLake and 
 
 We'll cover four steps:
 
-1.	Create an HPE GreenLake API client.
-
-2.	Authenticate using Postman.
-
-3.	Download and import the REST API definitions.
-
-4.	Run your first API requests.
+1. Create an HPE GreenLake API client.
+2. Authenticate using Postman.
+3. Download and import the REST API definitions.
+4. Run your first API requests.
 
 This is the first article in a series. Future articles will explore X10000 system management, file storage, and object storage automation in greater detail.
 
