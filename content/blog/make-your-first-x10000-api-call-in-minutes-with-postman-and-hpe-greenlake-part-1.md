@@ -37,45 +37,16 @@ In this blog series, we'll walk you through getting started with **HPE GreenLake
 In this blog series, we'll walk you through getting started with **HPE GreenLake APIs** using **[Postman](https://www.postman.com)**, a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
 Step 1: Download and Install Postman
-
-
-
 Begin by downloading the free version of Postman from the https://www.postman.com/downloads/.
-
-
-
 Install Postman on your desktop or workstation, ensuring it has network connectivity to the HPE GreenLake API endpoints.
 
-
-
 Step 2: Identify the HPE GreenLake API Endpoints
-
-
-
 HPE GreenLake provides API endpoints for authentication and regional service access.
-
-
-
 1. Global Authentication Endpoint
-
-
-
 The global endpoint is used to obtain an access token for authenticating subsequent API requests.
-
-
-
 Base URL: https://global.api.greenlake.hpe.com
-
-
-
 2. Regional API Endpoints
-
-
-
 HPE GreenLake APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed.
-
-
-
 Region	API Base URL
 
 US West	https://us-west.api.greenlake.hpe.com/
@@ -85,15 +56,9 @@ EU West	https://eu-west.api.greenlake.hpe.com/
 EU Central	https://eu-central.api.greenlake.hpe.com/
 
 AP Northeast	https://ap-northeast.api.greenlake.hpe.com/
-
-
-
 Additional regional endpoints may be available depending on your HPE GreenLake deployment.
 
-
-
 Important: Ensure your workstation can establish outbound HTTPS connections over port 443 to both the global authentication endpoint and the appropriate regional API endpoint.
-
 
 
 We'll walk through four steps:
