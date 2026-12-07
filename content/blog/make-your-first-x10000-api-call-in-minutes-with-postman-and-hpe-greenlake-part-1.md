@@ -8,7 +8,7 @@ authorimage: /img/face-portrait.bmp
 thumbnailimage: /img/x10000-functions.png
 disable: false
 ---
-# Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
+#### Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
 
 For a managed service provider (MSP), running enterprise storage for many customers rarely means managing a single system from a single console. It more often means operating multiple HPE Alletra Storage MP X10000 systems across several regions, each serving different tenants, service levels, and compliance requirements. Logging into a separate management interface for every system and region does not scale. 
 
@@ -42,12 +42,13 @@ Install Postman on your desktop or workstation, ensuring it has network connecti
 
 Step 2: Identify the HPE GreenLake API Endpoints
 HPE GreenLake provides API endpoints for authentication and regional service access.
+
 1. Global Authentication Endpoint
-The global endpoint is used to obtain an access token for authenticating subsequent API requests.
-Base URL: https://global.api.greenlake.hpe.com
+   The global endpoint is used to obtain an access token for authenticating subsequent API requests.
+   Base URL: https://global.api.greenlake.hpe.com
 2. Regional API Endpoints
-HPE GreenLake APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed.
-Region	API Base URL
+   HPE GreenLake APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed.
+   Region	API Base URL
 
 US West	https://us-west.api.greenlake.hpe.com/
 
@@ -59,7 +60,6 @@ AP Northeast	https://ap-northeast.api.greenlake.hpe.com/
 Additional regional endpoints may be available depending on your HPE GreenLake deployment.
 
 Important: Ensure your workstation can establish outbound HTTPS connections over port 443 to both the global authentication endpoint and the appropriate regional API endpoint.
-
 
 We'll walk through four steps:
 
