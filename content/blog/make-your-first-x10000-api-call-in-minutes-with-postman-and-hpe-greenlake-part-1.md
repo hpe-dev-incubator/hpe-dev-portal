@@ -34,7 +34,7 @@ In this blog series, we'll walk you through getting started with **HPE GreenLake
    **[https://<regions>.api.greenlake.hpe.com/](https://us-west.api.greenlake.hpe.com)**
    where regions are: us-west, eu-west, eu-central, ap-northeast and more.
 
-In this blog series, we'll walk you through getting started with HPE GreenLake APIs using Postman, a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
+In this blog series, we'll walk you through getting started with **HPE GreenLake APIs** using **[Postman](https://www.postman.com)**, a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
 Step 1: Download and Install Postman
 
