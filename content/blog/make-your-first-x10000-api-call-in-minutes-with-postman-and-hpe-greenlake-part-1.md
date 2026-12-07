@@ -10,9 +10,7 @@ disable: false
 ---
 # Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
 
-For a managed service provider (MSP),
-running enterprise storage for many customers rarely means managing a single system from a single console. It more often means operating multiple HPE Alletra Storage MP X10000 systems across several regions, each serving
-different tenants, service levels, and compliance requirements. Logging into a separate management interface for every system and region does not scale. 
+For a managed service provider (MSP), running enterprise storage for many customers rarely means managing a single system from a single console. It more often means operating multiple HPE Alletra Storage MP X10000 systems across several regions, each serving different tenants, service levels, and compliance requirements. Logging into a separate management interface for every system and region does not scale. 
 
 [Greenlake REST APIs ](https://developer.greenlake.hpe.com/)address this challenge by  letting MSPs discover, monitor, and manage their X10000 fleet programmatically through a consistent interface. Because the APIs are standard REST, they can be integrated with the automation tools an MSP already uses, such as orchestration platforms, configuration management, CI/CD pipelines, and customer-facing portals. This makes it possible to onboard new tenants, provision file shares and S3 buckets, and report on capacity and performance across every region in a repeatable, automated way, reducing manual administration and operational risk.
 
@@ -51,7 +49,7 @@ We'll cover four steps:
 
 This is the first article in a series. Future articles will explore X10000 system management, file storage, and object storage automation in greater detail.
 
-1. Prerequisites
+### 1. Prerequisites
 
 Before getting started, you'll need:
 
@@ -63,23 +61,17 @@ Before getting started, you'll need:
 
 The APIs are documented in the HPE GreenLake Developer Portal.
 
-2. Create Your HPE GreenLake API Client
+### 2. Create Your HPE GreenLake API Client
 
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
 
-1.	Sign in to HPE GreenLake.
-
-2.	Open the Global navigation menu.
-
-3.	Navigate to Identity & access management > API access.
-
-4.	Select Create personal API client.
-
-5.	Enter a name, such as X10000-Postman.
-
-6.	Select GreenLake platform and most services, where applicable.
-
-7.	Click Create personal API client.
+1. Sign in to HPE GreenLake.
+2. Open the Global navigation menu.
+3. Navigate to Identity & access management > API access.
+4. Select Create personal API client.
+5. Enter a name, such as X10000-Postman.
+6. Select GreenLake platform and most services, where applicable.
+7. Click Create personal API client.
 
 Save the following information:
 
@@ -95,39 +87,30 @@ Important: Store your client secret securely. GreenLake does not retain it for l
 
 For detailed instructions, see Creating a Personal API Client.
 
-3. Authenticate Using Postman
+### 3. Authenticate Using Postman
 
 Now that we have our API credentials, let's configure Postman.
 
-Step 1: Generate an access token
+#### Step 1: Generate an access token
 
 For the first test, we'll generate a token directly from GreenLake.
 
-1.	Navigate to Identity & access management > API access.
+Navigate to Identity & access management > API access.
 
-2.	Select your API client.
+1. Select your API client.
+2. Click Actions > Generate access token.
+3. Enter your client secret.
+4. Click Generate access token.
+5. Copy the token.
 
-3.	Click Actions > Generate access token.
+#### Step 2: Configure Postman
 
-4.	Enter your client secret.
-
-5.	Click Generate access token.
-
-6.	Copy the token.
-
-Step 2: Configure Postman
-
-1.	Open Postman.
-
-2.	Create a new collection named HPE GreenLake X10000.
-
-3.	Open the collection's Authorization tab.
-
-4.	Select Bearer Token as the authorization type.
-
-5.	Paste the generated access token into the Token field.
-
-6.	Save the collection.
+1. Open Postman.
+2. Create a new collection named HPE GreenLake X10000.
+3. Open the collection's Authorization tab.
+4. Select Bearer Token as the authorization type.
+5. Paste the generated access token into the Token field.
+6. Save the collection.
 
 For better credential handling, create a Postman environment variable named access_token and use:
 
@@ -139,73 +122,58 @@ Note: GreenLake cloud tokens are valid for 15 minutes, while tokens for other HP
 
 For automated token generation, GreenLake also provides an Actions > Generate code sample option. This supplies the authentication request details for your API client. \[developer....ke.hpe.com]
 
-4. Download and Import the REST API Definitions
+### 4. Download and Import the REST API Definitions
 
 Instead of manually creating every API request, Postman can import API definitions in OpenAPI JSON format.
 
 The HPE GreenLake Developer Portal provides documentation for three services relevant to X10000.
 
-A. Storage Fleet API
+#### A. Storage Fleet API
 
 HPE GreenLake Storage Fleet API
 
 This API provides capabilities for:
 
-•	Discovering storage systems.
+* Discovering storage systems.
+* Retrieving system information.
+* Managing supported system settings.
+* Monitoring storage capacity and performance.
 
-•	Retrieving system information.
-
-•	Managing supported system settings.
-
-•	Monitoring storage capacity and performance.
-
-B. File Storage API
+#### B. File Storage API
 
 HPE GreenLake File Storage API
 
 This API provides capabilities for:
 
-•	Creating file shares.
+* Creating file shares.
+* Listing existing file shares.
+* Updating file share properties.
+* Managing filesystems.
 
-•	Listing existing file shares.
-
-•	Updating file share properties.
-
-•	Managing filesystems.
-
-C. Object Storage API
+#### C. Object Storage API
 
 HPE GreenLake Object Storage API
 
 This API provides capabilities for:
 
-•	Creating and managing buckets.
+* Creating and managing buckets.
+* Managing object storage users and groups.
+* Configuring access policies.
+* Managing bucket settings.
 
-•	Managing object storage users and groups.
-
-•	Configuring access policies.
-
-•	Managing bucket settings.
-
-Importing API definitions into Postman
+## Importing API definitions into Postman
 
 For each service:
 
-1.	Open its documentation page in the GreenLake Developer Portal.
+Open its documentation page in the GreenLake Developer Portal.
 
-2.	Navigate to the API reference section.
-
-3.	Locate the OpenAPI specification download or export option, if provided.
-
-4.	Download the JSON specification.
-
-5.	Open Postman and select Import.
-
-6.	Select the downloaded JSON file.
-
-7.	Follow the import prompts to generate the API collection.
-
-8.	Configure the collection to use your GreenLake Bearer token.
+* Navigate to the API reference section.
+* Locate the OpenAPI specification download or export option, if provided.
+* Download the JSON specification.
+* Open Postman and select Import.
+* Select the downloaded JSON file.
+* Follow the import prompts to generate the API collection.
+* Configure the collection to use your GreenLake Bearer token.
 
 Repeat these steps for Storage Fleet, File Storage, and Object Storage.
 
