@@ -60,11 +60,12 @@ HPE GreenLake provides API endpoints for authentication and regional service acc
 | AP Northeast | https://ap-northeast.api.greenlake.hpe.com/ |
 
 Additional regional endpoints may be available depending on your HPE GreenLake deployment.
-**Important:** Ensure your workstation can establish outbound HTTPS connections over port 443 to both the global authentication endpoint and the appropriate regional API endpoint. Test using 
-````bash
-curl.exe -X GET https://example.com
-```
+**Important:** Ensure your workstation can establish outbound HTTPS connections over port 443 to both the global authentication endpoint and the appropriate regional API endpoint. Examples of tools to validate the connections:
 
+```bash
+curl.exe -vk GET https://example.com
+Invoke-RestMethod -Uri "https://example.com"
+```
 
 We'll walk through four steps:
 
@@ -350,3 +351,4 @@ Resources
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Editorial approach: This shorter version focuses on getting customers connected and running three read-only requests in Postman. It reserves detailed configuration, provisioning, and automation examples for the next three blogs, giving the series a clear progression without overwhelming first-time API users.
+````
