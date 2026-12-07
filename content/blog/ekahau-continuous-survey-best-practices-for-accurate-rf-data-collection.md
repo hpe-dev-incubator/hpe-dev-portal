@@ -4,6 +4,10 @@ date: 2026-12-16T16:07:00.000Z
 author: "Vikram Limaye "
 authorimage: /img/vikram-limaye.jpeg
 disable: false
+tags:
+  - HPE Networking
+  - Wireless
+  - ekahau survey
 ---
 # Introduction
 
