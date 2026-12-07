@@ -35,13 +35,10 @@ In this introductory article, we'll use Postman, a widely used API development a
 
 We'll walk through four steps:
 
-1.	Create an HPE GreenLake API client.
-
-2.	Authenticate using Postman.
-
-3.	Download and import the REST API definitions in JSON format.
-
-4.	Execute your first API requests against HPE Alletra Storage MP X10000.
+1. Create an HPE GreenLake API client.
+2. Authenticate using Postman.
+3. Download and import the REST API definitions in JSON format.
+4. Execute your first API requests against HPE Alletra Storage MP X10000.
 
 In this introductory article, we'll use Postman to connect to HPE GreenLake and explore the APIs available for HPE Alletra Storage MP X10000.
 
