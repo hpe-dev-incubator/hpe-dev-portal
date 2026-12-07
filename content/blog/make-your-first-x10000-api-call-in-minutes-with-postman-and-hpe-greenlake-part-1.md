@@ -30,8 +30,8 @@ For customers using HPE Alletra Storage MP X10000, the Greenlake Developer Porta
 In this blog series, we'll walk you through getting started with **HPE GreenLake APIs** using **[Postman](https://www.postman.com/)**, a popular tool that makes it easy to explore, test, and interact with APIs without writing code. Proceed by downloading the free version of Postman and deploy it within your desktop that can connect to the list of the API end-points:
 
 1. Access Token generation URL: <https://global.api.greenlake.hpe.com>,
-2. API end points depending on the region of Greenlake where X10000s are deployed:  
-   https://<regions>.api.greenlake.hpe.com/
+2. API end points depending on the region of Greenlake where X10000s are deployed:\
+   **[https://<regions>.api.greenlake.hpe.com/](https://us-west.api.greenlake.hpe.com)**
    where regions are: us-west, eu-west, eu-central, ap-northeast and more.
 
 We'll walk through four steps:
