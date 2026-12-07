@@ -55,15 +55,11 @@ This is the first article in a series. Future articles will explore X10000 syste
 
 Before getting started, you'll need:
 
-•	An active HPE GreenLake account.
-
-•	Access to an HPE GreenLake workspace with the required storage services.
-
-•	Appropriate API permissions.
-
-•	An HPE Alletra Storage MP X10000 system registered and accessible through GreenLake.
-
-•	Postman.
+* An active HPE GreenLake account.
+* Access to an HPE GreenLake workspace with the required storage services.
+* Appropriate API permissions.
+* An HPE Alletra Storage MP X10000 system registered and accessible through GreenLake.
+* Postman.
 
 The APIs are documented in the HPE GreenLake Developer Portal.
 
