@@ -39,7 +39,7 @@ Greenlake cloud management tool provides API endpoints for authentication and re
 
 1. #### Global Authentication Endpoint
 
-   The global endpoint is used to obtain an access token for authenticating subsequent API requests.
+   The global endpoint is used to obtain or to refresh an access token for authenticating subsequent API requests.
    Base URL: https://global.api.greenlake.hpe.com
 2. #### Regional API Endpoints
 
