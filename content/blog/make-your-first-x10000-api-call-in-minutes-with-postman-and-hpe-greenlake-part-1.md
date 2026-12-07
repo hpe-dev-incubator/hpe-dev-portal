@@ -60,7 +60,11 @@ HPE GreenLake provides API endpoints for authentication and regional service acc
 | AP Northeast | https://ap-northeast.api.greenlake.hpe.com/ |
 
 Additional regional endpoints may be available depending on your HPE GreenLake deployment.
-**Important:** Ensure your workstation can establish outbound HTTPS connections over port 443 to both the global authentication endpoint and the appropriate regional API endpoint. Test using curl -vk URL
+**Important:** Ensure your workstation can establish outbound HTTPS connections over port 443 to both the global authentication endpoint and the appropriate regional API endpoint. Test using 
+````bash
+curl.exe -X GET https://example.com
+```
+
 
 We'll walk through four steps:
 
