@@ -25,7 +25,7 @@ For customers using HPE Alletra Storage MP X10000, the Greenlake Developer Porta
 
 1. **[Storage Fleet API:](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public)** Discover X10000 systems, retrieve system information, monitor capacity and performance, and manage supported configurations.
 2. [File Storage API:](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public) Manage file shares, filesystems, and client access configurations.
-3. Object Storage API: Manage S3-compatible object storage buckets, users, groups, and access policies.
+3. [Object Storage API:](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public) Manage S3-compatible object storage buckets, users, groups, and access policies.
 
 These APIs allow customers to integrate storage management with existing applications, automation frameworks, and operational workflows.
 
