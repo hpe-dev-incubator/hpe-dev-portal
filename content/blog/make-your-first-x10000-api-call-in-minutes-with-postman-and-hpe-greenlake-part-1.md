@@ -27,7 +27,7 @@ For customers using HPE Alletra Storage MP X10000, the Greenlake Developer Porta
 2. **[File Storage API:](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public)** Manage file shares, filesystems, and client access configurations.
 3. **[Object Storage API:](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public)** Manage S3-compatible object storage buckets, users, groups, and access policies.
 
-In this blog series, we'll use **Postman**, a widely used API development and testing tool, to demonstrate how to get started with **HPE GreenLake APIs** through practical, step-by-step examples.
+In this blog series, we'll walk you through getting started with HPE GreenLake APIs using [Postman](https://www.postman.com/), a popular tool that makes it easy to explore, test, and interact with APIs without writing code.
 
 We'll walk through four steps:
 
