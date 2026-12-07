@@ -311,5 +311,5 @@ Scale and align the floor plan first. Then survey using a consistent methodology
 
 Ultimately, the quality of the survey determines the quality of the engineering decisions that follow.
 
-
+Stay tuned to the [HPE Developer Community blog](https://developer.hpe.com/blog/) for more insights on HPE Networking and practical ideas to apply it in your daily operations.
 
