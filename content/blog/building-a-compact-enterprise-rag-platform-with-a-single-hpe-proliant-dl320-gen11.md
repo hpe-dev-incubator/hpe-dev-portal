@@ -5,6 +5,10 @@ date: 2026-12-07T14:53:00.000Z
 author: Alok Daipuria
 authorimage: /img/alokdaipuria.png
 disable: false
+tags:
+  - HPE ProLiant
+  - AI
+  - RAG
 ---
 A compact enterprise RAG platform does not necessarily
 require a large GPU cluster. A single HPE ProLiant DL320 Gen11 equipped with
