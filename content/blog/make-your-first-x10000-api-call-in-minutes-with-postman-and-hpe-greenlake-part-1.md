@@ -19,11 +19,11 @@ HPE GreenLake supports both cloud-based and on-premises deployment models, givin
 * **[Cloud-based Greenlake by HPE](https://common.cloud.hpe.com):** Customers access GreenLake services through HPE's cloud-hosted platform, enabling centralized management, monitoring, and automation of their storage infrastructure through published APIs.
 * **[On-premises GreenLake by HPE:](https://support.hpe.com/km/document/sd00008749en_us)** Organizations with specific data sovereignty, security, regulatory, or operational requirements can deploy Greenlake capabilities on-premises using the HPE GreenLake Dedicated Cloud platform. This approach provides a cloud operating experience within the customer's data center while maintaining greater control over infrastructure and data location.
 
-Both deployment approaches support the broader goal of delivering a consistent, API-driven management experience. However, API availability, authentication endpoints, and supported operations may differ depending on the GreenLake deployment and services enabled. Customers should verify which APIs are exposed in their environment.
+Both deployment approaches support the broader goal of delivering a consistent, API-driven management experience. However, API availability, authentication endpoints, and supported operations may differ depending on Greenlake deployment and services enabled. Customers should verify which APIs are exposed in their environment.
 
-For customers using HPE Alletra Storage MP X10000, the HPE GreenLake Developer Portal provides API documentation covering three key storage management areas:
+For customers using HPE Alletra Storage MP X10000, the Greenlake Developer Portal provides API documentation covering **three key storage management areas**:
 
-1. Storage Fleet API: Discover X10000 systems, retrieve system information, monitor capacity and performance, and manage supported configurations.
+1. **[Storage Fleet API:](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public)** Discover X10000 systems, retrieve system information, monitor capacity and performance, and manage supported configurations.
 2. File Storage API: Manage file shares, filesystems, and client access configurations.
 3. Object Storage API: Manage S3-compatible object storage buckets, users, groups, and access policies.
 
