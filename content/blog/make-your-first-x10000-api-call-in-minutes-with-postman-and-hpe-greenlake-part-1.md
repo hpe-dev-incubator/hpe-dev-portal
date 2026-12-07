@@ -35,7 +35,7 @@ Begin by downloading the free version of Postman from the <https://www.postman.c
 
 ### Step 2: Identify the HPE GreenLake API Endpoints
 
-Greenlake cloud management tool provides API endpoints for authentication and regional service access.
+Cloud based Greenlake for HPE provides API endpoints for authentication and regional service access.
 
 1. #### Global Authentication Endpoint
 
