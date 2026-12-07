@@ -1,5 +1,5 @@
 ---
-title: Techjam NA27
+title: HPE Tech Jam NA27
 dateStart: 2027-01-11T10:00
 dateEnd: 2027-01-15T13:00
 image: /img/events/nashville.webp
