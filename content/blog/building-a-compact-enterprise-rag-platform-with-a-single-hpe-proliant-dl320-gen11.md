@@ -53,26 +53,22 @@ reranking, response generation, metadata filtering, and optional multimodal proc
 
 ## Question answering
 
-·      
-The user submits a question through the secured
-RAG UI or API.
+* The user submits a question through the secured RAG UI or API.
 
-·      
-The embedding service generates a vector
-representation of the query.
+* The embedding service generates a vector representation of the query.
 
-·      
-Elasticsearch performs dense and sparse hybrid
-search and returns the top candidate chunks.
+* Elasticsearch performs dense and sparse hybrid search and returns the top candidate chunks.
 
-·      
-The reranker on GPU 2 re-scores candidates and
-selects the best context.
+* The reranker on GPU 2 re-scores candidates and selects the best context.
 
-·      
-The RAG server constructs a grounded prompt and
-invokes the LLM NIM on GPU 1.
+* The RAG server constructs a grounded prompt and invokes the LLM NIM on GPU 1.
 
-·      
-The application returns a synthesized response
-with source citations.
+* The application returns a synthesized response with source citations.
+
+**Retrieval pattern:**
+ 
+<p>
+
+<mark>Retrieve 20–50 candidates, rerank them, and pass the best 5–10 chunks to the LLM. Final values should be tuned through evaluation against representative business questions.</mark>
+
+</p>
