@@ -260,3 +260,56 @@ clearly.
 
 Resolving issues while still on site is far more efficient than
 scheduling a return visit.
+
+
+# Quick reference: continuous survey
+
+**DO**
+* Scale and align the floor plan before starting.
+* Verify the correct regulatory region.
+* Confirm that the survey device is working correctly.
+* Verify that required AP identification information is available.
+* Walk continuously from Point A to Point B.
+* Walk long aisles from one end to the other without stopping.
+* Keep the survey device oriented toward the center of the aisle, not the storage racks.
+* Maintain a consistent walking speed.
+* Keep the survey device position and orientation consistent.
+* Follow the actual walking path.
+* Walk naturally around corners and obstacles.
+* Survey both sides of wide aisles and major walking routes.
+* Stop the survey and correct misplaced survey points immediately.
+* Document inaccessible areas clearly.
+* Validate AP locations and physical installations when physical validation is part of the engagement.
+* Use notes and contextual photographs to document observations.
+* Save and back up the Ekahau project regularly.
+* Review the survey periodically for mapping errors.
+* Complete all planned areas before finishing.
+
+**DO NOT**
+* Start surveying before the floor plan is properly scaled and aligned.
+* Ignore the survey device's regulatory region.
+* Stop unnecessarily during long aisle surveys.
+* Point the survey device toward the storage racks while walking an aisle.
+* Create excessive manual survey points.
+* Continue walking after accidentally placing a point in the wrong location.
+* Draw or walk survey paths through walls or inaccessible areas.
+* Walk randomly between areas.
+* Leave misaligned or slanted survey paths in the final project.
+* Change survey device orientation constantly.
+* Assume adjacent unsurveyed areas have wireless coverage.
+* Report coverage for areas that were not physically surveyed.
+* Take AP photographs without sufficient surrounding context.
+* Wait until the end of the survey to discover mapping errors.
+* Keep only one copy of a large or multi-day Ekahau project.
+
+# Conclusion
+Successful Ekahau surveys rely on more than simply collecting measurements. Accurate floor plans, consistent survey methodology, realistic walking paths, proper survey device handling, and thorough documentation all contribute to the quality of the final dataset.
+A well-executed continuous survey produces RF data that accurately represents the physical environment and enables reliable coverage validation, roaming analysis, capacity assessment, and network optimization.
+The fundamental principle remains unchanged:
+
+Scale and align the floor plan first. Then survey using a consistent methodology, follow real-world physical paths, maintain consistent survey device orientation, and ensure the recorded survey path accurately reflects where RF measurements were collected.
+
+Ultimately, the quality of the survey determines the quality of the engineering decisions that follow.
+
+
+
