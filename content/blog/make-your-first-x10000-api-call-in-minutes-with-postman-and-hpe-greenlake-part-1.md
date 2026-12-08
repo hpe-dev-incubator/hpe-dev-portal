@@ -37,6 +37,17 @@ thead tr:first-child td {
   padding: 20px !important;
   font-weight: bold !important;
 }
+
+li {
+   font-size: 27px;
+   line-height: 33px;
+   max-width: none;
+}
+
+ font-size:25px;
+
+}
+
 </style>
 
 # Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
@@ -143,7 +154,7 @@ You can also validate HTTPS connectivity directly from Postman.
 6. Click Send.
 7. Examine the HTTP response.
 
-<img src="/img/test-api-end-points.png" width="600" height="359" alt="testing endpoints using postman " title="Testing accessibility to the API end-points using postman">
+<center><img src="/img/test-api-end-points.png" width="600" height="359" alt="Testing endpoints using postman" title="Testing accessibility to the API end-points using postman"></center>
 
 Expected results:
 
