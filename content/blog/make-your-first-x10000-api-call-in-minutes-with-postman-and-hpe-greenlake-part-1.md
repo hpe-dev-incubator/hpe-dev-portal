@@ -53,9 +53,10 @@ ol li{
 ul li{
  font-size:27px;
 }
+
 </style>
 
-# Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
+## Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
 
 For a managed service provider (MSP), running enterprise storage for many customers rarely means managing a single system from a single console. It more often means operating multiple HPE Alletra Storage MP X10000 systems across several regions, each serving different tenants, service levels, and compliance requirements. Logging into a separate management interface for every system and region does not scale. 
 
@@ -76,11 +77,11 @@ For customers using HPE Alletra Storage MP X10000, the Greenlake Developer Porta
 
 In this blog series, we'll walk you through getting started with **HPE GreenLake APIs** using **[Postman](https://www.postman.com)**, a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
-### Step 1: Download and Install Postman
+#### Step 1: Download and Install Postman
 
 Begin by downloading the free version of Postman from the <https://www.postman.com/downloads/>. Install Postman on your desktop or workstation, ensuring it has network connectivity to the Greenlake API endpoints.
 
-### Step 2: Identify the HPE GreenLake API Endpoints
+#### Step 2: Identify the HPE GreenLake API Endpoints
 
 Cloud based Greenlake for HPE provides API endpoints for authentication and regional service access.
 
