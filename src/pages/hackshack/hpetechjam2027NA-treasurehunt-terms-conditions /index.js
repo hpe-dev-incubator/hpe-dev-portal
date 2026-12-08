@@ -58,7 +58,7 @@ const TreasureHuntTC = () => {
           <Text size="xlarge">
             3. <strong>PROGRAM PERIOD:</strong> The Program begins on January 11,
             2027 at 12:00 PM Central US Time and ends at 10:00 AM Central
-            US Time on May 15, 2027 (the “Program Period”). Entries
+            US Time on January 15, 2027 (the “Program Period”). Entries
             submitted before or after the Program Period will not be eligible.
             HPE’s computer is the official time-keeping device for the Program.
           </Text>
@@ -109,10 +109,10 @@ const TreasureHuntTC = () => {
             submission. Odds of winning depend on the total number of eligible
             entries received during the Program Period. Should you be awarded a
             Prize, it shall be your responsibility to claim the Prize by
-            visiting the HPE GreenLake booth on Thursday, May 25, 2023 between
-            12:15 PM Central European Time and 12:45 PM Central European Time in
+            visiting the HPE Developer Community Hack Shack booth on Thursday, January 15, 2027 between
+            12:15 PM Central US Time and 12:45 PM Central US Time in
             the Event show floor. In order to win a Prize, participants must be
-            present at the HPE GreenLake booth at the time the winners are
+            present at the HPE Developer Community Hack Shack at the time the winners are
             announced. Failure to be present will result in forfeiture of the
             Prize, and an alternate winner may be selected from among the
             remaining eligible entries.
