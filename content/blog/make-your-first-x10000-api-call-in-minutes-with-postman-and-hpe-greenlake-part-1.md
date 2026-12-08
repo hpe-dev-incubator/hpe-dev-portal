@@ -55,15 +55,13 @@ Cloud based Greenlake for HPE provides API endpoints for authentication and regi
    | EU Central   | https://eu-central.api.greenlake.hpe.com/   |
    | AP Northeast | https://ap-northeast.api.greenlake.hpe.com/ |
 
-#### Step 3: Validate Connectivity to HPE GreenLake API Endpoints
+#### Step 3: Validate Connectivity to theGreenLake API Endpoints
 
 Before configuring Postman, verify that your desktop or workstation can communicate with the HPE GreenLake API endpoints over HTTPS (TCP port 443).
 
 You can use several tools to validate connectivity.
 
-##### Option 1: Using curl (Windows, Linux, or macOS)
-
-The curl command is used in many Linux based host test HTTPS connectivity.
+##### Option 1: Using curl (Windows 11, Linux, or macOS)
 
 Test the Global Authentication Endpoint:
 
@@ -82,7 +80,7 @@ Expected results:
 * Successful TLS/SSL handshake.
 * An HTTP response from the server.
 
-`Note: An HTTP 401 Unauthorized, 403 Forbidden, or 404 Not Found response may be expected when accessing an API without authentication or a valid resource path. These responses can still confirm that the API server is reachable.`
+**NOTE:** An HTTP 401 Unauthorized, 403 Forbidden, or 404 Not Found response may be expected when accessing an API without authentication or a valid resource path. These responses can still confirm that the API server is reachable.
 
 ##### Option 2: Using PowerShell (Windows)
 
