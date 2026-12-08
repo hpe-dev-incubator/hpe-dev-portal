@@ -85,16 +85,15 @@ Begin by downloading the free version of Postman from the <https://www.postman.c
 
 Cloud based Greenlake for HPE provides API endpoints for authentication and regional service access.
 
-1. **Global Authentication Endpoint
-
+1. **Global Authentication Endpoint**
    The global endpoint is used to obtain or to refresh an access token for authenticating subsequent API requests.
 
    | **Region** | **Base URL:**                        |
    | ---------- | ------------------------------------ |
    | Global     | https://global.api.greenlake.hpe.com |
-2. **Regional API Endpoints
 
-   The Greenlake APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed and there a lot more regions that are added to Greenlake cloud.
+2. **Regional API Endpoints**
+   HPE GreenLake APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed. HPE continues to expand its GreenLake cloud infrastructure, with additional regions becoming available over time.
 
    | **Region**   | **API Base URL**                            |
    | ------------ | ------------------------------------------- |
@@ -103,13 +102,13 @@ Cloud based Greenlake for HPE provides API endpoints for authentication and regi
    | EU Central   | https://eu-central.api.greenlake.hpe.com/   |
    | AP Northeast | https://ap-northeast.api.greenlake.hpe.com/ |
 
-#### Step 3: Validate Connectivity to theGreenLake API Endpoints
+### Step 3: Validate Connectivity to theGreenLake API Endpoints
 
 Before configuring Postman, verify that your desktop or workstation can communicate with the HPE GreenLake API endpoints over HTTPS (TCP port 443).
 
 You can use several tools to validate connectivity.
 
-##### Option 1: Using curl (Windows 11, Linux, or macOS)
+#### Option 1: Using curl (Windows 11, Linux, or macOS)
 
 Test the Global Authentication Endpoint:
 
@@ -130,7 +129,7 @@ Expected results:
 
 **NOTE:** An HTTP 401 Unauthorized, 403 Forbidden, or 404 Not Found response may be expected when accessing an API without authentication or a valid resource path. These responses can still confirm that the API server is reachable.
 
-##### Option 2: Using PowerShell (Windows)
+#### Option 2: Using PowerShell (Windows)
 
 Open PowerShell and execute:
 
@@ -140,7 +139,7 @@ For the regional endpoint:
 
 `Test-NetConnection us-west.api.greenlake.hpe.com -Port 443`
 
-##### Expected result:
+#### Expected result:
 
 `ComputerName     : us-west.api.greenlake.hpe.com
 RemotePort       : 443
@@ -148,7 +147,7 @@ TcpTestSucceeded : True`
 
 A value of True confirms that the workstation can establish a TCP connection to the endpoint on port 443.
 
-##### Option 3: Using Postman
+#### Option 3: Using Postman
 
 You can also validate HTTPS connectivity directly from Postman.
 
@@ -162,17 +161,14 @@ You can also validate HTTPS connectivity directly from Postman.
 
 ![Testing endpoints using postman](/img/test-api-end-points.png "Testing accessibility to API end-points using Postman (www.postman.com)")
 
-##### Expected results:
-
+#### Expected results:
 * An HTTP response indicates that Postman successfully communicated with the server.
 * An authentication error may be normal because an access token has not yet been configured.
 * A connection timeout, DNS error, or TLS certificate error indicates a connectivity or security configuration
 * issue that should be investigated.
 
 ##### Troubleshooting Connectivity Issues
-
 If connectivity tests fail, verify the following:
-
 * DNS resolution: Confirm that the workstation can resolve the API hostname.
 * Firewall access: Ensure outbound TCP port 443 is permitted.
 * Proxy configuration: If your organization uses an HTTP proxy, configure Postman accordingly.
