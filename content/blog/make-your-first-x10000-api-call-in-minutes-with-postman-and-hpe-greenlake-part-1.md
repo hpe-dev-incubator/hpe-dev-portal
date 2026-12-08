@@ -148,7 +148,7 @@ TcpTestSucceeded : True`
 
 A value of True confirms that the workstation can establish a TCP connection to the endpoint on port 443.
 
-##### Option 3: Using Postman
+#### Option 3: Using Postman
 
 You can also validate HTTPS connectivity directly from Postman.
 
@@ -162,28 +162,28 @@ You can also validate HTTPS connectivity directly from Postman.
 
 ![Testing endpoints using postman](/img/test-api-end-points.png "Testing accessibility to API end-points using Postman (www.postman.com)")
 
-
-
-Expected results:
+#### Expected results:
 
 * An HTTP response indicates that Postman successfully communicated with the server.
 * An authentication error may be normal because an access token has not yet been configured.
 * A connection timeout, DNS error, or TLS certificate error indicates a connectivity or security configuration
 * issue that should be investigated.
 
-Troubleshooting Connectivity Issues
+#### Troubleshooting Connectivity Issues
 
 If connectivity tests fail, verify the following:
 
-DNS resolution: Confirm that the workstation can resolve the API hostname.
-Firewall access: Ensure outbound TCP port 443 is permitted.
-Proxy configuration: If your organization uses an HTTP proxy, configure Postman accordingly.
-TLS certificates: Verify that the workstation trusts the certificates presented by the API endpoints.
-Regional endpoint: Confirm that you are using the correct HPE GreenLake region.
+* DNS resolution: Confirm that the workstation can resolve the API hostname.
+* Firewall access: Ensure outbound TCP port 443 is permitted.
+* Proxy configuration: If your organization uses an HTTP proxy, configure Postman accordingly.
+* TLS certificates: Verify that the workstation trusts the certificates presented by the API endpoints.
+* Regional endpoint: Confirm that you are using the correct HPE GreenLake region.
 
-Security recommendation: Do not disable SSL certificate verification to work around certificate errors. Instead, resolve the certificate trust issue.
+#### Security recommendation
 
-What's Next?
+Do not disable SSL certificate verification to work around certificate errors. Instead, resolve the certificate trust issue.
+
+## What's Next?
 
 Once connectivity to the global authentication and regional API endpoints is verified, the next step is to configure Postman to authenticate with HPE GreenLake.
 
