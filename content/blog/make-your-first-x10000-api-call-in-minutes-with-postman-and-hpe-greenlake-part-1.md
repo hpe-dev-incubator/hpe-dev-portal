@@ -230,11 +230,11 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 
 Save the following information from the menu Personal API client created
 
-| **Credential** | **Description** |
-| --- | --- |
-| Issuer URL | Authentication server address |
-| Client ID | Identifies your API client |
-| Client Secret	| Secret used to generate access tokens|
+| **Credential** |            **Description**           |
+| -------------- | ------------------------------------ |
+|  Issuer URL     | Authentication server address        |
+|  Client ID      | Identifies your API client           |
+|  Client Secret	 | Secret used to generate access tokens|
 
 Important: Store your client secret securely. GreenLake does not retain it for later retrieval.
 
