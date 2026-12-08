@@ -19,6 +19,7 @@ table {
     box-shadow: none;
     border:1px solid grey;
 }
+
 td {
    -webkit-box-shadow: none;
     -moz-box-shadow: none;
@@ -28,6 +29,7 @@ td {
      font-weight: normal !important;
     padding: 10px !important;
 }
+
 thead tr:first-child td {
   -webkit-box-shadow: none;
   -moz-box-shadow: none;
@@ -44,10 +46,13 @@ li {
    max-width: none;
 }
 
+ol li{
  font-size:25px;
-
 }
 
+ul li{
+ font-size:27px;
+}
 </style>
 
 # Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
