@@ -160,7 +160,9 @@ You can also validate HTTPS connectivity directly from Postman.
 6. Click Send.
 7. Examine the HTTP response.
 
-<center><img src="/img/test-api-end-points.png" width="600" height="359" alt="Testing endpoints using postman" title="Testing accessibility to the API end-points using postman"></center>
+![Testing endpoints using postman](/img/test-api-end-points.png "Testing accessibility to API end-points using Postman (www.postman.com)")
+
+
 
 Expected results:
 
