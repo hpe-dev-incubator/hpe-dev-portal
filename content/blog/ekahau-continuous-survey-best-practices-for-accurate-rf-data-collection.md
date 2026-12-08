@@ -242,6 +242,8 @@ Thorough documentation proves invaluable when reviewing survey results weeks or 
 
 Video 2: Double-click the following image to play the video demonstrating how to add location-specific notes and contextual AP photographs on the Ekahau Survey floor plan.
 
+<video src="https://hpe-developer-portal.s3.us-east-1.amazonaws.com/Video2Notes.mp4" width="320" height="240" controls></video>
+
 ![](/img/blog-ekahau-4.png)
 
 # Saving, backing up, and reviewing survey data
