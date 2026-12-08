@@ -56,7 +56,7 @@ ul li{
 
 </style>
 
-## Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
+# Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
 
 For a managed service provider (MSP), running enterprise storage for many customers rarely means managing a single system from a single console. It more often means operating multiple HPE Alletra Storage MP X10000 systems across several regions, each serving different tenants, service levels, and compliance requirements. Logging into a separate management interface for every system and region does not scale. 
 
@@ -140,7 +140,7 @@ For the regional endpoint:
 
 `Test-NetConnection us-west.api.greenlake.hpe.com -Port 443`
 
-Expected result:
+##### Expected result:
 
 `ComputerName     : us-west.api.greenlake.hpe.com
 RemotePort       : 443
@@ -148,7 +148,7 @@ TcpTestSucceeded : True`
 
 A value of True confirms that the workstation can establish a TCP connection to the endpoint on port 443.
 
-#### Option 3: Using Postman
+##### Option 3: Using Postman
 
 You can also validate HTTPS connectivity directly from Postman.
 
@@ -162,14 +162,14 @@ You can also validate HTTPS connectivity directly from Postman.
 
 ![Testing endpoints using postman](/img/test-api-end-points.png "Testing accessibility to API end-points using Postman (www.postman.com)")
 
-#### Expected results:
+##### Expected results:
 
 * An HTTP response indicates that Postman successfully communicated with the server.
 * An authentication error may be normal because an access token has not yet been configured.
 * A connection timeout, DNS error, or TLS certificate error indicates a connectivity or security configuration
 * issue that should be investigated.
 
-#### Troubleshooting Connectivity Issues
+##### Troubleshooting Connectivity Issues
 
 If connectivity tests fail, verify the following:
 
@@ -179,7 +179,7 @@ If connectivity tests fail, verify the following:
 * TLS certificates: Verify that the workstation trusts the certificates presented by the API endpoints.
 * Regional endpoint: Confirm that you are using the correct HPE GreenLake region.
 
-#### Security recommendation
+##### Security recommendation
 
 Do not disable SSL certificate verification to work around certificate errors. Instead, resolve the certificate trust issue.
 
