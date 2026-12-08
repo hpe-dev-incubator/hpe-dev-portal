@@ -258,49 +258,13 @@ notes, photographs, and coverage heatmaps. Verify that all planned locations
 are surveyed, resolve any mapping errors, and document all inaccessible areas
 clearly.
 
-Resolving issues while still on site is far more efficient than
-scheduling a return visit.
-
-
 # Quick reference: continuous survey
 
-**DO**
-* Scale and align the floor plan before starting.
-* Verify the correct regulatory region.
-* Confirm that the survey device is working correctly.
-* Verify that required AP identification information is available.
-* Walk continuously from Point A to Point B.
-* Walk long aisles from one end to the other without stopping.
-* Keep the survey device oriented toward the center of the aisle, not the storage racks.
-* Maintain a consistent walking speed.
-* Keep the survey device position and orientation consistent.
-* Follow the actual walking path.
-* Walk naturally around corners and obstacles.
-* Survey both sides of wide aisles and major walking routes.
-* Stop the survey and correct misplaced survey points immediately.
-* Document inaccessible areas clearly.
-* Validate AP locations and physical installations when physical validation is part of the engagement.
-* Use notes and contextual photographs to document observations.
-* Save and back up the Ekahau project regularly.
-* Review the survey periodically for mapping errors.
-* Complete all planned areas before finishing.
+| ✅ DO | ❌ DO NOT |
+|--------|-----------|
+| • Scale and align the floor plan before starting.<br>• Verify the correct regulatory region.<br>• Confirm that the survey device is working correctly.<br>• Verify that required AP identification information is available.<br>• Walk continuously from Point A to Point B.<br>• Walk long aisles from one end to the other without stopping.<br>• Keep the survey device oriented toward the center of the aisle, not the storage racks.<br>• Maintain a consistent walking speed.<br>• Keep the survey device position and orientation consistent.<br>• Follow the actual walking path.<br>• Walk naturally around corners and obstacles.<br>• Survey both sides of wide aisles and major walking routes.<br>• Stop the survey and correct misplaced survey points immediately.<br>• Document inaccessible areas clearly.<br>• Validate AP locations and physical installations when physical validation is part of the engagement.<br>• Use notes and contextual photographs to document observations.<br>• Save and back up the Ekahau project regularly.<br>• Review the survey periodically for mapping errors.<br>• Complete all planned areas before finishing. | • Start surveying before the floor plan is properly scaled and aligned.<br>• Ignore the survey device's regulatory region.<br>• Stop unnecessarily during long aisle surveys.<br>• Point the survey device toward the storage racks while walking an aisle.<br>• Create excessive manual survey points.<br>• Continue walking after accidentally placing a point in the wrong location.<br>• Draw or walk survey paths through walls or inaccessible areas.<br>• Walk randomly between areas.<br>• Leave misaligned or slanted survey paths in the final project.<br>• Change survey device orientation constantly.<br>• Assume adjacent unsurveyed areas have wireless coverage.<br>• Report coverage for areas that were not physically surveyed.<br>• Take AP photographs without sufficient surrounding context.<br>• Wait until the end of the survey to discover mapping errors.<br>• Keep only one copy of a large or multi-day Ekahau project. |
 
-**DO NOT**
-* Start surveying before the floor plan is properly scaled and aligned.
-* Ignore the survey device's regulatory region.
-* Stop unnecessarily during long aisle surveys.
-* Point the survey device toward the storage racks while walking an aisle.
-* Create excessive manual survey points.
-* Continue walking after accidentally placing a point in the wrong location.
-* Draw or walk survey paths through walls or inaccessible areas.
-* Walk randomly between areas.
-* Leave misaligned or slanted survey paths in the final project.
-* Change survey device orientation constantly.
-* Assume adjacent unsurveyed areas have wireless coverage.
-* Report coverage for areas that were not physically surveyed.
-* Take AP photographs without sufficient surrounding context.
-* Wait until the end of the survey to discover mapping errors.
-* Keep only one copy of a large or multi-day Ekahau project.
+
 
 # Conclusion
 Successful Ekahau surveys rely on more than simply collecting measurements. Accurate floor plans, consistent survey methodology, realistic walking paths, proper survey device handling, and thorough documentation all contribute to the quality of the final dataset.
