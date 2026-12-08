@@ -71,9 +71,9 @@ Both deployment approaches support the broader goal of delivering a consistent, 
 
 For customers using HPE Alletra Storage MP X10000, the Greenlake Developer Portal provides API documentation covering **three key storage management areas**:
 
-1. **Storage Fleet API:**(https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public)** Discover X10000 systems, retrieve system information, monitor capacity and performance, and manage supported configurations.
-2. **File Storage API:** (https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public)** Manage file shares, filesystems, and client access configurations.
-3. **Object Storage API:**(https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public)** Manage S3-compatible object storage buckets, users, groups, and access policies.
+1. **Storage Fleet API (https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public):** Discover X10000 systems, retrieve system information, monitor capacity and performance, and manage supported configurations.
+2. **File Storage API (https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public):** Manage file shares, filesystems, and client access configurations.
+3. **Object Storage API(https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public):** Manage S3-compatible object storage buckets, users, groups, and access policies.
 
 In this blog series, we'll walk you through getting started with **HPE GreenLake APIs** using **[Postman](https://www.postman.com)**, a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
