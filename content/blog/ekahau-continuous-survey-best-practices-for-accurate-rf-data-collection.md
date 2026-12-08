@@ -198,9 +198,9 @@ If you accidentally place a survey point in the wrong location, stop walking and
 
 Correcting misplaced points immediately is critical in long aisles or large open areas, where a single misplaced point can distort the entire survey path. 
 
-Video 1: Double-click the following image to play the video demonstrating how to stop the survey and drag a misplaced point to its correct location on the Ekahau Survey floor plan.
+[Video 1]<video src="https://hpe-developer-portal.s3.us-east-1.amazonaws.com/Video1Original.mp4" width="640" height="480" controls></video>: Check the following  video demonstrating how to stop the survey and drag a misplaced point to its correct location on the Ekahau Survey floor plan.
 
-![](/img/blog-ekahau-3.png)
+
 
 # Correcting slanted or incorrect survey paths
 
@@ -240,11 +240,9 @@ Use Ekahau Notes to capture environmental observations, installation issues, phy
 Capture photographs that show environmental context rather than close-ups of the AP alone. A useful AP photograph clearly displays the AP, its mounting method, nearby obstructions, and enough surrounding detail to identify the exact location during post-survey analysis.
 Thorough documentation proves invaluable when reviewing survey results weeks or months after site work is completed.
 
-Video 2: Double-click the following image to play the video demonstrating how to add location-specific notes and contextual AP photographs on the Ekahau Survey floor plan.
+[Video 2]<video src="https://hpe-developer-portal.s3.us-east-1.amazonaws.com/Video2Notes.mp4" width="640" height="480" controls></video>: check the following video demonstrating how to add location-specific notes and contextual AP photographs on the Ekahau Survey floor plan.
 
-<video src="https://hpe-developer-portal.s3.us-east-1.amazonaws.com/Video2Notes.mp4" width="640" height="480" controls></video>
 
-![](/img/blog-ekahau-4.png)
 
 # Saving, backing up, and reviewing survey data
 
