@@ -14,7 +14,7 @@ For a managed service provider (MSP), running enterprise storage for many custom
 
 **[Greenlake REST APIs](https://developer.greenlake.hpe.com/)** address this challenge by  letting MSPs discover, monitor, and manage their X10000 fleet programmatically through a consistent interface. Because the Application Programming Interfaces (APIs) are based on Representational State Transfer (RESTful) guideline, they can be integrated with the automation tools an MSP already uses, such as orchestration platforms, configuration management, CI/CD pipelines, and customer-facing portals. This makes it possible to onboard new tenants, provision file shares and S3 buckets, and report on capacity and performance across every region in a repeatable, automated way, reducing manual administration and operational risk.
 
-HPE GreenLake supports both cloud-based and on-premises deployment models, giving organizations flexibility in how they consume and manage their infrastructure services
+HPE GreenLake supports both cloud-based and on-premises deployment models, giving organizations flexibility in how they consume and manage their infrastructure services. This blog posting covers the cloud based Greenlake API for X10000, expect future blog posting on the on-premises Greenlake in future.
 
 * **[Cloud-based Greenlake by HPE](https://common.cloud.hpe.com):** Customers access GreenLake services through HPE's cloud-hosted platform, enabling centralized management, monitoring, and automation of their storage infrastructure through published APIs.
 * **[On-premises GreenLake by HPE:](https://support.hpe.com/km/document/sd00008749en_us)** Organizations with specific data sovereignty, security, regulatory, or operational requirements can deploy Greenlake capabilities on-premises using the HPE GreenLake Dedicated Cloud platform. This approach provides a cloud operating experience within the customer's data center while maintaining greater control over infrastructure and data location.
@@ -40,10 +40,13 @@ Cloud based Greenlake for HPE provides API endpoints for authentication and regi
 1. #### Global Authentication Endpoint
 
    The global endpoint is used to obtain or to refresh an access token for authenticating subsequent API requests.
-   Base URL: https://global.api.greenlake.hpe.com
+
+   | **Region** | **Base URL:**                        |
+   | ---------- | ------------------------------------ |
+   | Global     | https://global.api.greenlake.hpe.com |
 2. #### Regional API Endpoints
 
-   HPE GreenLake APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed.
+   The Greenlake APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed and there a lot more regions that are added to Greenlake cloud.
 
    | **Region**   | **API Base URL**                            |
    | ------------ | ------------------------------------------- |
@@ -51,6 +54,100 @@ Cloud based Greenlake for HPE provides API endpoints for authentication and regi
    | EU West      | https://eu-west.api.greenlake.hpe.com/      |
    | EU Central   | https://eu-central.api.greenlake.hpe.com/   |
    | AP Northeast | https://ap-northeast.api.greenlake.hpe.com/ |
+
+#### Step 3: Validate Connectivity to HPE GreenLake API Endpoints
+
+Before configuring Postman, verify that your desktop or workstation can communicate with the HPE GreenLake API endpoints over HTTPS (TCP port 443).
+
+You can use several tools to validate connectivity.
+
+##### Option 1: Using curl (Windows, Linux, or macOS)
+
+The curl command is used in many Linux based host test HTTPS connectivity.
+
+Test the Global Authentication Endpoint:
+
+`curl -Iv https://global.api.greenlake.hpe.com`
+
+Test the Regional API Endpoint (US West):
+
+`curl -Iv https://us-west.api.greenlake.hpe.com/`
+
+**NOTE:** Replace us-west with the region where your X10000 systems are managed.
+
+Expected results:
+
+* Successful DNS resolution of the API hostname.
+* Successful TCP connection on port 443.
+* Successful TLS/SSL handshake.
+* An HTTP response from the server.
+
+`Note: An HTTP 401 Unauthorized, 403 Forbidden, or 404 Not Found response may be expected when accessing an API without authentication or a valid resource path. These responses can still confirm that the API server is reachable.`
+
+##### Option 2: Using PowerShell (Windows)
+
+Open PowerShell and execute:
+
+`Test-NetConnection global.api.greenlake.hpe.com -Port 443`
+
+For the regional endpoint:
+
+`Test-NetConnection us-west.api.greenlake.hpe.com -Port 443`
+
+Expected result:
+
+`ComputerName     : us-west.api.greenlake.hpe.com
+RemotePort       : 443
+TcpTestSucceeded : True`
+
+A value of True confirms that the workstation can establish a TCP connection to the endpoint on port 443.
+
+##### Option 3: Using Postman
+
+You can also validate HTTPS connectivity directly from Postman.
+
+1. Launch Postman.
+2. Create a new HTTP request.
+3. Select the GET method.
+4. Enter the regional API base URL:
+5. https://us-west.api.greenlake.hpe.com/
+6. Click Send.
+7. Examine the HTTP response.
+
+Expected results:
+
+* An HTTP response indicates that Postman successfully communicated with the server.
+* An authentication error may be normal because an access token has not yet been configured.
+* A connection timeout, DNS error, or TLS certificate error indicates a connectivity or security configuration
+* issue that should be investigated.
+
+
+Troubleshooting Connectivity Issues
+
+If connectivity tests fail, verify the following:
+
+DNS resolution: Confirm that the workstation can resolve the API hostname.
+Firewall access: Ensure outbound TCP port 443 is permitted.
+Proxy configuration: If your organization uses an HTTP proxy, configure Postman accordingly.
+TLS certificates: Verify that the workstation trusts the certificates presented by the API endpoints.
+Regional endpoint: Confirm that you are using the correct HPE GreenLake region.
+
+Security recommendation: Do not disable SSL certificate verification to work around certificate errors. Instead, resolve the certificate trust issue.
+
+What's Next?
+
+Once connectivity to the global authentication and regional API endpoints is verified, the next step is to configure Postman to authenticate with HPE GreenLake.
+
+In the next article, we'll demonstrate how to:
+
+Obtain API client credentials from HPE GreenLake.
+Configure Postman to request an access token.
+Generate and manage access tokens.
+Use the access token to authenticate REST API requests.
+
+These steps will establish the foundation for managing and monitoring HPE Alletra Storage MP X10000 systems through HPE GreenLake APIs.
+
+Editorial note: This section adds three practical connectivity-testing methods, explains expected responses, and provides troubleshooting guidance. It keeps authentication details for the next article so readers can follow the series step by step.
 
 Additional regional endpoints may be available depending on your HPE GreenLake deployment.
 **Important:** Ensure your workstation can establish outbound HTTPS connections over port 443 to both the global authentication endpoint and the appropriate regional API endpoint. Examples of tools to validate the connections:
