@@ -222,21 +222,19 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 
 ![Setup name of API client](/img/creation-of-personal-api-client.png "Setup the name and the service to create personal API client")
 
+![ClientID and Secert](/img/generate-access-token-using-clientid-and-secret.png "Generate access token using clientID and Secret")
 
 
 
 
 
+Save the following information from the menu Personal API client created
 
-Save the following information:
-
-Credential	Description
-
-Issuer URL	Authentication server address
-
-Client ID	Identifies your API client
-
-Client Secret	Secret used to generate access tokens
+| **Credential** | **Description** |
+| --- | --- |
+| Issuer URL | Authentication server address |
+| Client ID | Identifies your API client |
+| Client Secret	| Secret used to generate access tokens|
 
 Important: Store your client secret securely. GreenLake does not retain it for later retrieval.
 
