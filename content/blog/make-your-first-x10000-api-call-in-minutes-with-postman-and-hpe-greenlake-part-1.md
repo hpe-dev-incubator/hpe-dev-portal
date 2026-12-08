@@ -224,6 +224,10 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 
 
 
+
+
+
+
 Save the following information:
 
 Credential	Description
