@@ -8,6 +8,37 @@ authorimage: /img/face-portrait.bmp
 thumbnailimage: /img/x10000-functions.png
 disable: false
 ---
+<style>
+table {
+    display: block;
+    width: max-content !important;
+    max-width: 100%;
+    overflow: auto;
+     -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    border:1px solid grey;
+}
+td {
+   -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    border:1px solid grey;
+    text-align: left !important;
+     font-weight: normal !important;
+    padding: 10px !important;
+}
+thead tr:first-child td {
+  -webkit-box-shadow: none;
+  -moz-box-shadow: none;
+  box-shadow: none;
+  border:1px solid grey;
+  text-align: center !important;
+  padding: 20px !important;
+  font-weight: bold !important;
+}
+</style>
+
 # Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
 
 For a managed service provider (MSP), running enterprise storage for many customers rarely means managing a single system from a single console. It more often means operating multiple HPE Alletra Storage MP X10000 systems across several regions, each serving different tenants, service levels, and compliance requirements. Logging into a separate management interface for every system and region does not scale. 
