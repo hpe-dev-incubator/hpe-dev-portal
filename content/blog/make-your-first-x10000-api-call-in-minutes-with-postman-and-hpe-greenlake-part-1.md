@@ -60,9 +60,9 @@ ul li{
 
 For a managed service provider (MSP), running enterprise storage for many customers rarely means managing a single system from a single console. It more often means operating multiple HPE Alletra Storage MP X10000 systems across several regions, each serving different tenants, service levels, and compliance requirements. Logging into a separate management interface for every system and region does not scale. 
 
-**[Greenlake REST APIs](https://developer.greenlake.hpe.com/)** address this challenge by  letting MSPs discover, monitor, and manage their X10000 fleet programmatically through a consistent interface. Because the Application Programming Interfaces (APIs) are based on Representational State Transfer (RESTful) guideline, they can be integrated with the automation tools an MSP already uses, such as orchestration platforms, configuration management, CI/CD pipelines, and customer-facing portals. This makes it possible to onboard new tenants, provision file shares and S3 buckets, and report on capacity and performance across every region in a repeatable, automated way, reducing manual administration and operational risk.
+**[Greenlake REST APIs](https://developer.greenlake.hpe.com/)** address this challenge by enabling Managed Service Providers (MSPs) to discover, monitor, and manage their HPE Alletra Storage MP X10000 fleets programmatically through a consistent interface. Built on Representational State Transfer (REST) principles, these APIs integrate with existing automation tools, including orchestration platforms, configuration management systems, continuous integration and continuous delivery (CI/CD) pipelines, and customer-facing portals. This enables MSPs to automate routine operations such as onboarding new tenants, provisioning file shares and S3 buckets, and monitoring capacity and performance across multiple regions. By standardizing these workflows, MSPs can reduce manual administration, improve operational consistency, and minimize operational risk.
 
-HPE GreenLake supports both cloud-based and on-premises deployment models, giving organizations flexibility in how they consume and manage their infrastructure services. This blog posting covers the cloud based Greenlake API for X10000, expect future blog posting on the on-premises Greenlake in future.
+HPE GreenLake offers both cloud-based and on-premises deployment options. In this blog post, we'll focus on accessing and using cloud-based HPE GreenLake APIs for HPE Alletra Storage MP X10000. Stay tuned for future posts covering API integration with on-premises HPE GreenLake deployments.
 
 * **[Cloud-based Greenlake by HPE](https://common.cloud.hpe.com):** Customers access GreenLake services through HPE's cloud-hosted platform, enabling centralized management, monitoring, and automation of their storage infrastructure through published APIs.
 * **[On-premises GreenLake by HPE:](https://support.hpe.com/km/document/sd00008749en_us)** Organizations with specific data sovereignty, security, regulatory, or operational requirements can deploy Greenlake capabilities on-premises using the HPE GreenLake Dedicated Cloud platform. This approach provides a cloud operating experience within the customer's data center while maintaining greater control over infrastructure and data location.
@@ -71,9 +71,9 @@ Both deployment approaches support the broader goal of delivering a consistent, 
 
 For customers using HPE Alletra Storage MP X10000, the Greenlake Developer Portal provides API documentation covering **three key storage management areas**:
 
-1. **Storage Fleet API (https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public):** Discover X10000 systems, retrieve system information, monitor capacity and performance, and manage supported configurations.
-2. **File Storage API (https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public):** Manage file shares, filesystems, and client access configurations.
-3. **Object Storage API(https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public):** Manage S3-compatible object storage buckets, users, groups, and access policies.
+1. **[Storage Fleet API](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public):** Discover X10000 systems, retrieve system information, monitor capacity and performance, and manage supported configurations.
+2. **[File Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public):** Manage file shares, filesystems, and client access configurations.
+3. **[Object Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public):** Manage S3-compatible object storage buckets, users, groups, and access policies.
 
 In this blog series, we'll walk you through getting started with **HPE GreenLake APIs** using **[Postman](https://www.postman.com)**, a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
@@ -167,7 +167,7 @@ You can also validate HTTPS connectivity directly from Postman.
 * A connection timeout, DNS error, or TLS certificate error indicates a connectivity or security configuration
 * issue that should be investigated.
 
-##### Troubleshooting Connectivity Issues
+#### Troubleshooting Connectivity Issues
 
 If connectivity tests fail, verify the following:
 
@@ -177,32 +177,13 @@ If connectivity tests fail, verify the following:
 * TLS certificates: Verify that the workstation trusts the certificates presented by the API endpoints.
 * Regional endpoint: Confirm that you are using the correct HPE GreenLake region.
 
-##### Security recommendation
+#### Security recommendation
 
 Do not disable SSL certificate verification to work around certificate errors. Instead, resolve the certificate trust issue.
 
 ## What's Next?
 
-Once connectivity to the global authentication and regional API endpoints is verified, the next step is to configure Postman to authenticate with HPE GreenLake.
-
-In the next article, we'll demonstrate how to:
-
-Obtain API client credentials from HPE GreenLake.
-Configure Postman to request an access token.
-Generate and manage access tokens.
-Use the access token to authenticate REST API requests.
-
-These steps will establish the foundation for managing and monitoring HPE Alletra Storage MP X10000 systems through HPE GreenLake APIs.
-
-Editorial note: This section adds three practical connectivity-testing methods, explains expected responses, and provides troubleshooting guidance. It keeps authentication details for the next article so readers can follow the series step by step.
-
-Additional regional endpoints may be available depending on your HPE GreenLake deployment.
-**Important:** Ensure your workstation can establish outbound HTTPS connections over port 443 to both the global authentication endpoint and the appropriate regional API endpoint. Examples of tools to validate the connections:
-
-```bash
-curl.exe -vk GET https://example.com
-Invoke-RestMethod -Uri "https://example.com"
-```
+Once connectivity to the global authentication and regional API endpoints is verified, the next step is to configure Postman to authenticate with Greenlake by HPE cloud management platform.
 
 We'll walk through four steps:
 
@@ -223,8 +204,6 @@ Before getting started, you'll need:
 * An HPE Alletra Storage MP X10000 system registered and accessible through GreenLake.
 * Postman.
 
-The APIs are documented in the HPE GreenLake Developer Portal.
-
 ### 2. Create Your HPE GreenLake API Client
 
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
@@ -236,6 +215,14 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 5. Enter a name, such as X10000-Postman.
 6. Select GreenLake platform and most services, where applicable.
 7. Click Create personal API client.
+
+![Accessing Greenlake API](/img/accesing-greenlake-api.png "Accessing Greenlake API from the Greenlake main menu (top left)")
+
+![Create personal API client](/img/create-personal-api-client.png "Create personal API client")
+
+
+
+
 
 Save the following information:
 
