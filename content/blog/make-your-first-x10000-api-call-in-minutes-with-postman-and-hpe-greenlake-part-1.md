@@ -150,7 +150,6 @@ Expected results:
 * A connection timeout, DNS error, or TLS certificate error indicates a connectivity or security configuration
 * issue that should be investigated.
 
-
 Troubleshooting Connectivity Issues
 
 If connectivity tests fail, verify the following:
