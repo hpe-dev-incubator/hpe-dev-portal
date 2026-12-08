@@ -1,7 +1,7 @@
 import { deepMerge } from 'grommet/utils';
-import { hpe } from 'grommet-theme-hpe';
+import { hpeTheme } from '../Layout/theme';
 
-const theme = deepMerge(hpe, {
+const theme = deepMerge(hpeTheme, {
   global: {
     font: {
       family: 'HPE Graphik, Metric, sans-serif',

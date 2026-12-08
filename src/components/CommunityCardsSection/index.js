@@ -14,7 +14,7 @@ const SectionWrapper = styled.section`
 
   @media (max-width: 768px) {
     flex-direction: column;
-    padding: 0 24px 24px;
+    padding: 0 32px 24px;
     gap: 24px;
   }
 `;

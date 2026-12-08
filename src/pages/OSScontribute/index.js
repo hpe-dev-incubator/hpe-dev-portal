@@ -40,7 +40,7 @@ function OSScontribute({ data }) {
         title={title}
         alt={`${title} hero banner`}
         height="auto"
-        overlayGradient="linear-gradient(-46.42deg, rgba(41, 45, 58, 0) 15.577%, rgb(41, 45, 58) 73.294%)"
+        overlayGradient="linear-gradient(-46.42deg, rgba(41, 45, 58, 0.75) 15.577%, rgb(41, 45, 58) 73.294%)"
       >
         <Text size="large">{heroDescription}</Text>
       </ReusableHeroSection>
