@@ -4,6 +4,23 @@ import PropTypes from 'prop-types';
 import styled from 'styled-components';
 import { ButtonLink } from '../Link';
 
+const HeroInner = styled(Box)`
+  padding: 96px max(160px, calc((100% - 1600px) / 2));
+
+  @media (max-width: 768px) {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+`;
+
+const HeroTitle = styled(Heading)`
+  font-size: 72px;
+
+  @media (max-width: 768px) {
+    font-size: clamp(40px, 8vw, 72px);
+  }
+`;
+
 // Pill-shaped CTA button matching the primary hero buttons used on the
 // Home page (HeroBannerSection) and product pages, kept here so any page
 // built on ReusableHeroSection gets a visually consistent CTA for free.
@@ -80,7 +97,7 @@ const ReusableHeroSection = ({
       )}
 
       {/* Content */}
-      <Box
+      <HeroInner
         fill="horizontal"
         height="100%"
         align="start"
@@ -91,7 +108,6 @@ const ReusableHeroSection = ({
           zIndex: 1,
           boxSizing: 'border-box',
           minWidth: 0,
-          padding: '96px max(160px, calc((100% - 1600px) / 2))',
         }}
       >
         <Box
@@ -100,20 +116,19 @@ const ReusableHeroSection = ({
           style={{ maxWidth: '1152px' }}
           direction="column"
         >
-          <Heading
+          <HeroTitle
             level="1"
             margin="0"
             color="white"
             style={{
               fontFamily: "'HPE Graphik', 'Metric', Arial, sans-serif",
               fontWeight: 500,
-              fontSize: '72px',
               lineHeight: 'normal',
               letterSpacing: '-1.04px',
             }}
           >
             {title}
-          </Heading>
+          </HeroTitle>
           <Box
             style={{
               fontFamily: "'HPE Graphik', 'Metric', Arial, sans-serif",
@@ -129,7 +144,7 @@ const ReusableHeroSection = ({
             {children}
           </Box>
         </Box>
-      </Box>
+      </HeroInner>
     </Box>
   );
 };
@@ -154,7 +169,7 @@ ReusableHeroSection.defaultProps = {
   showRightMidGradient: false,
   height: '583px',
   overlayGradient:
-    'linear-gradient(-42.143deg, rgba(41, 45, 58, 0) 10.197%, rgb(41, 45, 58) 89.615%)',
+    'linear-gradient(-42.143deg, rgba(41, 45, 58, 0.75) 10.197%, rgb(41, 45, 58) 89.615%)',
 };
 
 export default ReusableHeroSection;

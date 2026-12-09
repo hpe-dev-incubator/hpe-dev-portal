@@ -28,9 +28,9 @@ const LayoutSideBar = ({
                 margin="none"
                 pad={{
                   top: isPlatformLayout ? '48px' : '96px',
-                  right: isMobile ? (isTablet ? '48px' : '20px') : '160px',
+                  right: isMobile ? (isTablet ? '48px' : '32px') : '160px',
                   bottom: '96px',
-                  left: isMobile ? (isTablet ? '48px' : '20px') : '160px',
+                  left: isMobile ? (isTablet ? '48px' : '32px') : '160px',
                 }}
                 style={{
                   width: '100%',
