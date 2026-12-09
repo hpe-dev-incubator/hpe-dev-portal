@@ -75,7 +75,7 @@ For customers using X10000, the Greenlake Developer Portal provides API document
 2. **[File Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public):** Manage file shares, filesystems, and client access configurations.
 3. **[Object Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public):** Manage S3-compatible object storage buckets, users, groups, and access policies.
 
-In this blog series, we'll walk you through getting started with **GreenLake REST APIs** using **[Postman](https://www.postman.com)**&copy; , a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
+In this blog series, we'll walk you through getting started with **GreenLake REST APIs** using **[Postman](https://www.postman.com)**©; , a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
 ### Step 1: Download and Install Postman
 
@@ -208,7 +208,7 @@ Before getting started, you'll need:
 
 ![Required ACL](/img/greenlake-role-assignments.png "Figure 1. The required permissions to perform all of REST API request")
 
-### 2. Create Your HPE GreenLake API Client
+### 2. Create Your GreenLake API Client
 
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
 
@@ -236,6 +236,8 @@ Save the following information from the menu "Personal API client created" in Fi
 | Client ID      | Identifies your API client            |
 | Client Secret  | Secret used to generate access tokens |
 
+
+
 **IMPORTANT:** Store your client secret securely because GreenLake does not retain it for later retrieval. If the Client secret is lost, you can only regenerate it afterward
 
 For detailed instructions, see [Creating a Personal API Client Authentication at HPE developer Greenlake section](https://developer.greenlake.hpe.com/docs/greenlake/guides/public/authentication/authentication#creating-a-personal-api-client).
@@ -244,12 +246,24 @@ For detailed instructions, see [Creating a Personal API Client Authentication at
 
 Now that we have our API credentials, let's configure Postman.
 
-#### Step 1: Configure the Oauth 2.0 authentication with automatic refresh
+### Step 1: Configure the Oauth 2.0 authentication with automatic refresh
 
-Postman 12.40.1 or later version provides important feature for exploring Greenlake API by simplifying the authentication.  The Greenlake API is using OAUTH2.0 client-credential method with access token expiration of 120 minutes. Once the token is expired, Postman can perform the reauthentication and refresh the access token automatically.
+Postman 12.40.1 and later introduces an important enhancement that simplifies authentication when exploring HPE GreenLake REST APIs. HPE GreenLake uses the OAuth 2.0 Client Credentials flow, with access tokens valid up to 120 minutes. When an access token expires, Postman can automatically request a new token using the configured client credentials, eliminating the need for manual reauthentication.
 
-1. Inside the Postman, create ENVIRONMENTS for GreenLake API data services exploration DSCC API under the ENVIRONMENTS. This ENVIRONMENTS provide a container for a set of variables where you can store the parameters for authentication such as Access Token URL, ClientId and ClientSecret. Postman provides feature to protect any of these variables that requires security protection.
-2. Add three different variables that will be used for authentication and populate the value into each of these variables. Important Variables can be obfuscated using the Secure option that is available by flying the mouse over the variables.
+1. Create a Postman Environment for Greenlake APIs In Postman
+Navigate to Environments and create a new environment named DSCC API to explore HPE GreenLake Data Services Cloud Console (DSCC) APIs, as shown in Figure 6.
+
+   Postman environments provide a centralized location for storing and managing variables used in API requests, including authentication parameters such as:
+
+   * Access Token URL: The endpoint used to obtain an OAuth 2.0 access token.
+   * Client ID: The unique identifier assigned to your API client.
+   * Client Secret: The confidential credential used to authenticate your API client.
+
+   Postman also provides features to protect sensitive environment variables from accidental exposure.
+
+   As illustrated in Figure 6, the GlobalAPI-secret variable is protected by selecting the variable and enabling the Sensitive setting. This helps prevent the client secret from being displayed openly in the Postman interface.
+
+2. After the addition of three different variables that will be used for authentication, continue to populate the value into each of these variables using information gathered from the Greenlake personal API creation . Important Variables can be obfuscated using the secure option that is available by selecting the variables using the mouse and clicking on Secure button.
 
    | **Variables**          | **Contents**  |
    | ---------------------- | ------------- |
@@ -258,11 +272,13 @@ Postman 12.40.1 or later version provides important feature for exploring Greenl
    | GlobalAPI-secret       | Client Secret |
 3. Inside the Postman, create the COLLECTIONS for GreenLake API data services exploration in the COLLECTIONS menu of the the Postman. 
 4. On the top level of this COLLECTIONS, you will create the Authorization which then will be inherited by any REST API that are allocated under this COLLECTIONS tree. The Authorization in Postman enables the creation of the Access Token and the embedding of these Token as Bearer for every REST API loaded up in this COLLECTIONS.
-5.
+5. Continue with the proper configuration
 6. Click Actions > Generate access token.
 7. Enter your client secret.
 8. Click Generate access token.
 9. Copy the token.
+
+![Collections and environments](/img/create-collections-and-environments-in-postman.png "Figure 6. Creating Collections and Environments for X10000")
 
 #### Step 2: Configure Postman
 
