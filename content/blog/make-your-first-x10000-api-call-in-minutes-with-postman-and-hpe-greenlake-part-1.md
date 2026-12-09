@@ -62,24 +62,24 @@ For a managed service provider (MSP), running enterprise storage for many custom
 
 **[Greenlake REST APIs](https://developer.greenlake.hpe.com/)** address this challenge by enabling Managed Service Providers (MSPs) to discover, monitor, and manage their HPE Alletra Storage MP X10000 fleets programmatically through a consistent interface. Built on Representational State Transfer (REST) principles, these APIs integrate with existing automation tools, including orchestration platforms, configuration management systems, continuous integration and continuous delivery (CI/CD) pipelines, and customer-facing portals. This enables MSPs to automate routine operations such as onboarding new tenants, provisioning file shares and S3 buckets, and monitoring capacity and performance across multiple regions. By standardizing these workflows, MSPs can reduce manual administration, improve operational consistency, and minimize operational risk.
 
-HPE GreenLake offers both cloud-based and on-premises deployment options. In this blog post, we'll focus on accessing and using cloud-based HPE GreenLake APIs for HPE Alletra Storage MP X10000. Stay tuned for future posts covering API integration with on-premises HPE GreenLake deployments.
+Greenlake management platform offers both cloud-based and on-premises deployment options. In this blog post, we'll focus on accessing and using cloud-based HPE GreenLake APIs for HPE Alletra Storage MP X10000. Stay tuned for future posts covering API integration with on-premises HPE GreenLake deployments.
 
 * **[Cloud-based Greenlake by HPE](https://common.cloud.hpe.com):** Customers access GreenLake services through HPE's cloud-hosted platform, enabling centralized management, monitoring, and automation of their storage infrastructure through published APIs.
 * **[On-premises GreenLake by HPE:](https://support.hpe.com/km/document/sd00008749en_us)** Organizations with specific data sovereignty, security, regulatory, or operational requirements can deploy Greenlake capabilities on-premises using the HPE GreenLake Dedicated Cloud platform. This approach provides a cloud operating experience within the customer's data center while maintaining greater control over infrastructure and data location.
 
 Both deployment approaches support the broader goal of delivering a consistent, API-driven management experience. However, API availability, authentication endpoints, and supported operations may differ depending on Greenlake deployment and services enabled. Customers should verify which APIs are exposed in their environment.
 
-For customers using HPE Alletra Storage MP X10000, the Greenlake Developer Portal provides API documentation covering **three key storage management areas**:
+For customers using X10000, the Greenlake Developer Portal provides API documentation covering **three key storage management areas**:
 
 1. **[Storage Fleet API](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public):** Discover X10000 systems, retrieve system information, monitor capacity and performance, and manage supported configurations.
 2. **[File Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public):** Manage file shares, filesystems, and client access configurations.
 3. **[Object Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public):** Manage S3-compatible object storage buckets, users, groups, and access policies.
 
-In this blog series, we'll walk you through getting started with **HPE GreenLake APIs** using **[Postman](https://www.postman.com)**, a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
+In this blog series, we'll walk you through getting started with **GreenLake REST APIs** using **[Postman](https://www.postman.com)**, a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
 ### Step 1: Download and Install Postman
 
-Begin by downloading the free version of Postman from the <https://www.postman.com/downloads/>. Install Postman on your desktop or workstation, ensuring it has network connectivity to the Greenlake API endpoints.
+Begin by downloading the free version of Postman from the <https://www.postman.com/downloads/>. Install Postman on your desktop or workstation, ensuring it has network connectivity to the Greenlake REST API endpoints.
 
 ### Step 2: Identify the HPE GreenLake API Endpoints
 
@@ -92,7 +92,7 @@ Cloud based Greenlake for HPE provides API endpoints for authentication and regi
    | ---------- | ------------------------------------ |
    | Global     | https://global.api.greenlake.hpe.com |
 2. **Regional API Endpoints**
-   HPE GreenLake APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed. HPE continues to expand its GreenLake cloud infrastructure, with additional regions becoming available over time.
+   Greenlake by HPE APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed. HPE continues to expand its GreenLake cloud infrastructure, with additional regions becoming available over time.
 
    | **Region**   | **API Base URL**                            |
    | ------------ | ------------------------------------------- |
@@ -250,12 +250,11 @@ Postman 12.40.1 or later version provides important feature for exploring Greenl
 1. Inside the Postman, create ENVIRONMENTS for GreenLake API data services exploration DSCC API under the ENVIRONMENTS. This ENVIRONMENTS provide a container for a set of variables where you can store the parameters for authentication such as Access Token URL, ClientId and ClientSecret. Postman provides feature to protect any of these variables that requires security protection.
 2. Add three different variables that will be used for authentication and populate the value into each of these variables. Important Variables can be obfuscated using the Secure option that is available by flying the mouse over the variables.
 
-   | **Variables** | **Contents** |
-   | --- | --- |
-   | GlobalAPI-oauth2-token | Issuer URL |
-   | GlobalAPI-clientId | Client ID |
-   | GlobalAPI-secret | Client Secret |
-
+   | **Variables**          | **Contents**  |
+   | ---------------------- | ------------- |
+   | GlobalAPI-oauth2-token | Issuer URL    |
+   | GlobalAPI-clientId     | Client ID     |
+   | GlobalAPI-secret       | Client Secret |
 3. Inside the Postman, create the COLLECTIONS for GreenLake API data services exploration in the COLLECTIONS menu of the the Postman. 
 4. On the top level of this COLLECTIONS, you will create the Authorization which then will be inherited by any REST API that are allocated under this COLLECTIONS tree. The Authorization in Postman enables the creation of the Access Token and the embedding of these Token as Bearer for every REST API loaded up in this COLLECTIONS.
 5.
