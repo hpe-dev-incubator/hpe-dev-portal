@@ -198,43 +198,42 @@ This is the first article in a series. Future articles will explore X10000 syste
 
 Before getting started, you'll need:
 
-* An active HPE GreenLake account.
+* An active GreenLake user account.
 * Access to an HPE GreenLake workspace with the required storage services.
-* Appropriate API permissions.
+* Appropriate administrator permissions associated with your username and password which consist of:
+
+  * Data Ops Manager Administrastor
+  * Data Services Administrator
 * An HPE Alletra Storage MP X10000 system registered and accessible through GreenLake.
-* Postman.
+* Latest version for the Postman (12.40.1 or later)
 
 ### 2. Create Your HPE GreenLake API Client
 
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
 
-1. Sign in to HPE GreenLake.
-2. Open the Global navigation menu.
+1. Sign in to Greenlake  using the username and password of administrator account.
+2. Open the Global navigation menu (top left of the Greenlake main menu as shown in figure 
 3. Navigate to Identity & access management > API access.
 4. Select Create personal API client.
 5. Enter a name, such as X10000-Postman.
 6. Select GreenLake platform and most services, where applicable.
 7. Click Create personal API client.
 
-![Accessing Greenlake API](/img/accesing-greenlake-api.png "Accessing Greenlake API from the Greenlake main menu (top left)")
+![Accessing Greenlake API](/img/accesing-greenlake-api.png "Figure 1. Accessing Greenlake API from the Greenlake main menu (top left)")
 
-![Create personal API client](/img/create-personal-api-client.png "Create personal API client")
+![Create personal API client](/img/create-personal-api-client.png "Figure 2. Create personal API client")
 
-![Setup name of API client](/img/creation-of-personal-api-client.png "Setup the name and the service to create personal API client")
+![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 3. Setup the name and the service to create personal API client")
 
-![ClientID and Secert](/img/generate-access-token-using-clientid-and-secret.png "Generate access token using clientID and Secret")
+![ClientID and Secert](/img/generate-access-token-using-clientid-and-secret.png "Figure 4. Generate access token using clientID and Secret")
 
+Save the following information from the menu "Personal API client created".
 
-
-
-
-Save the following information from the menu Personal API client created
-
-| **Credential** |            **Description**           |
-| -------------- | ------------------------------------ |
-|  Issuer URL     | Authentication server address        |
-|  Client ID      | Identifies your API client           |
-|  Client Secret	 | Secret used to generate access tokens|
+| **Credential** | **Description**                       |
+| -------------- | ------------------------------------- |
+| Issuer URL     | Authentication server end-point       |
+| Client ID      | Identifies your API client            |
+| Client Secret  | Secret used to generate access tokens |
 
 Important: Store your client secret securely. GreenLake does not retain it for later retrieval.
 
