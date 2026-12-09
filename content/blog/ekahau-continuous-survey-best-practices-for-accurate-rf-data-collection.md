@@ -199,6 +199,7 @@ If you accidentally place a survey point in the wrong location, stop walking and
 Correcting misplaced points immediately is critical in long aisles or large open areas, where a single misplaced point can distort the entire survey path. 
 
 **Video 1:** Check the following  video demonstrating how to stop the survey and drag a misplaced point to its correct location on the Ekahau Survey floor plan.
+<br> <br/>
 
 <video src="https://hpe-developer-portal.s3.us-east-1.amazonaws.com/Video1Original.mp4" width="640" height="480" controls></video>
 
@@ -243,6 +244,7 @@ Capture photographs that show environmental context rather than close-ups of the
 Thorough documentation proves invaluable when reviewing survey results weeks or months after site work is completed.
 
 **Video 2:** Check the following video demonstrating how to add location-specific notes and contextual AP photographs on the Ekahau Survey floor plan.
+<br> <br/>
 
 <video src="https://hpe-developer-portal.s3.us-east-1.amazonaws.com/Video2Notes.mp4" width="640" height="480" controls></video>
 
