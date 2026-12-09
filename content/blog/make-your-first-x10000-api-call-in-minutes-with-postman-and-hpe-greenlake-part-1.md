@@ -248,10 +248,10 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
 1. **Create a Postman Environment for Greenlake APIs In Postman**
    Navigate to Environments and create a new environment named DSCC API to explore HPE GreenLake Data Services Cloud Console (DSCC) APIs, as shown in Figure 6.  Postman environments provide a centralized location for storing and managing variables used in API requests, including authentication parameters such as:
-   * Access Token URL: The endpoint used to obtain an OAuth 2.0 access token.
-   * Client ID: The unique identifier assigned to your API client.
-   * Client Secret: The confidential credential used to authenticate your API client.
 
+   * **Access Token Issuer URL:** The endpoint used to obtain an OAuth 2.0 access token.
+   * **Client ID:** The unique identifier assigned to your API client.
+   * **Client Secret:** The confidential credential used to authenticate your API client.
 2. **Configure Authentication Variables in Postman**
    After creating the three authentication variables in the DSCC API environment, populate their values using the information obtained when creating your **HPE GreenLake Personal API Client.**
 
@@ -262,7 +262,20 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
    | GlobalAPI-secret       | Client Secret |
 
    **IMPORTANT:** Postman allows sensitive variables, such as the Client Secret, to be hidden from view. To protect a variable, select it using your mouse and click the **Secure** button. This obfuscates the variable's value, helping prevent accidental exposure of sensitive credentials.
-3. Inside the Postman, create the COLLECTIONS for GreenLake API data services exploration in the COLLECTIONS menu of the the Postman. 
+3. **Create the COLLECTIONS for GreenLake API data services exploration** 
+   In the COLLECTIONS menu of the the Postman, create the collection (**A Greenlake API for data services**) in the COLLECTIONS field (top left) as shown in Figure 7. In the Authorization menu, populate the fields required for OAuth2.0 access token facility using the grant type of Client Credentials. For simple operation of Greenlake API exploration, enable the Auto-Refresh Token button to automatically refresh the expired Access Token. Please enter the following parameters in the Authorization menu as shown in Figure 7.
+
+   | **Variables**             | **Contents**                            |
+   | ------------------------- | --------------------------------------- |
+   | Auth Type                 | select: OAuth2.0                        |
+   | Add authorization data to | select: Request Headers                 |
+   | Header Prefix             | type: Bearer                            |
+   | Token Name                | type: AccessToken                       |
+   | Grant Type                | select: Client Credentials              |
+   | Access Token URL          | variable: {{GlobalAPI-oauth2-token}}    |
+   | Client ID                 | variable: {{GlobalAPI-clientId}}        |
+   | Client Secret             | variable: {{GlobalAPI-secret}}          |
+   | Client Authentication     | select: Send client credentials in body |
 4. On the top level of this COLLECTIONS, you will create the Authorization which then will be inherited by any REST API that are allocated under this COLLECTIONS tree. The Authorization in Postman enables the creation of the Access Token and the embedding of these Token as Bearer for every REST API loaded up in this COLLECTIONS.
 5. Continue with the proper configuration
 6. Click Actions > Generate access token.
@@ -270,7 +283,13 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 8. Click Generate access token.
 9. Copy the token.
 
+
+
 ![Collections and environments](/img/create-collections-and-environments-in-postman.png "Figure 6. Creating Collections and Environments for X10000")
+
+![Collections and authorization](/img/postman-prepare-for-access-token.png "Figure 7. Creation of the OAuth2 access token using Client Credentials")
+
+![Access Token generation](/img/postman-generate-access-token-with-enable-refresh.png "Figure 8. Generate access token and enable automatic refresh token")
 
 #### Step 2: Configure Postman
 
