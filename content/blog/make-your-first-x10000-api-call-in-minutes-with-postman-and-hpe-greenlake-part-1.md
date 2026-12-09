@@ -101,9 +101,9 @@ Cloud based Greenlake for HPE provides API endpoints for authentication and regi
    | EU Central   | https://eu-central.api.greenlake.hpe.com/   |
    | AP Northeast | https://ap-northeast.api.greenlake.hpe.com/ |
 
-### Step 3: Validate Connectivity to theGreenLake API Endpoints
+### Step 3: Validate Connectivity to the GreenLake API Endpoints
 
-Before configuring Postman, verify that your desktop or workstation can communicate with the HPE GreenLake API endpoints over HTTPS (TCP port 443).
+Before configuring Postman, verify that your desktop or workstation can communicate with the Greenlake API endpoints over HTTPS (TCP port 443).
 
 You can use several tools to validate connectivity.
 
@@ -119,7 +119,7 @@ Test the Regional API Endpoint (US West):
 
 **NOTE:** Replace us-west with the region where your X10000 systems are managed.
 
-Expected results:
+#### Expected results:
 
 * Successful DNS resolution of the API hostname.
 * Successful TCP connection on port 443.
