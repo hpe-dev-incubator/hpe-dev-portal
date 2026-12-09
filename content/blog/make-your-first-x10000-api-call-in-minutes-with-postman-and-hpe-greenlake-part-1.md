@@ -153,10 +153,9 @@ You can also validate HTTPS connectivity directly from Postman.
 1. Launch Postman.
 2. Create a new HTTP request.
 3. Select the GET method.
-4. Enter the regional API base URL:
-5. https://us-west.api.greenlake.hpe.com/
-6. Click Send.
-7. Examine the HTTP response.
+4. Enter the regional API base URL: `https://us-west.api.greenlake.hpe.com/`
+5. Click Send.
+6. Examine the HTTP response.
 
 ![Testing endpoints using postman](/img/test-api-end-points.png "Testing accessibility to API end-points using Postman (www.postman.com)")
 
@@ -187,10 +186,10 @@ Once connectivity to the global authentication and regional API endpoints is ver
 
 We'll walk through four steps:
 
-1. Create an HPE GreenLake API client.
+1. Create an HPE Greenlake API client.
 2. Authenticate using Postman.
 3. Download and import the REST API definitions in JSON format.
-4. Execute your first API requests against HPE Alletra Storage MP X10000.
+4. Execute your first API requests against X10000.
 
 This is the first article in a series. Future articles will explore X10000 system management, file storage, and object storage automation in greater detail.
 
@@ -198,36 +197,38 @@ This is the first article in a series. Future articles will explore X10000 syste
 
 Before getting started, you'll need:
 
-* An active GreenLake cloud user account.
-* Access to an GreenLake workspace with the required storage services.
-* Appropriate administrator permissions associated with your username and password which consist of:
+* An active Greenlake cloud user account.
+* Access to an Greenlake workspace with the required storage services.
+* Appropriate administrator permissions associated with your username and password as shown in Figure1. which consist of:
 
-  * Data Ops Manager Administrastor
+  * Data Ops Manager Administrator
   * Data Services Administrator
 * An HPE Alletra Storage MP X10000 system registered and accessible through GreenLake.
 * Latest version for the Postman (12.40.1 or later)
+
+![Required ACL](/img/greenlake-role-assignments.png "Figure 1. The required permissions to perform all of REST API request")
 
 ### 2. Create Your HPE GreenLake API Client
 
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
 
 1. Sign in to Greenlake  using the username and password of administrator account.
-2. Open the Global navigation menu (top left of the Greenlake main menu as shown in Figure1. 
-3. Navigate to Identity & access management > API access as shown in Figure1.
-4. Select Create personal API client as shown in Figure 2.
+2. Open the Global navigation menu (top left of the Greenlake main menu as shown in Figure2. 
+3. Navigate to IAM & administration > API access as shown in Figure2.
+4. Click on Create personal API client button as shown in Figure 2.
 5. Enter a name, such as X10000-Postman as shown in Figure 3.
 6. Select GreenLake platform and most services, where applicable as shown in Figure 3.
 7. Click Create personal API client as shown in Figure 4.
 
-![Accessing Greenlake API](/img/accesing-greenlake-api.png "Figure 1. Accessing Greenlake API from the Greenlake main menu (top left)")
+![Accessing Greenlake API](/img/slecting-api-access.png "Figure 2. Accessing Greenlake API from the Greenlake main menu (top left)")
 
-![Create personal API client](/img/create-personal-api-client.png "Figure 2. Create personal API client")
+![Create personal API client](/img/create-personal-api-client.png "Figure 3. Create personal API client")
 
-![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 3. Setup the name and the service to create personal API client")
+![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 4. Setup the name and the service to create personal API client")
 
-![ClientID and Secert](/img/generate-access-token-using-clientid-and-secret.png "Figure 4. Generate access token using clientID and Secret")
+![ClientID and Secert](/img/generate-access-token-using-clientid-and-secret.png "Figure 5. Obtaining the cientID and client Secret")
 
-Save the following information from the menu "Personal API client created" in Figure 4.
+Save the following information from the menu "Personal API client created" in Figure 5.
 
 | **Credential** | **Description**                       |
 | -------------- | ------------------------------------- |
@@ -235,7 +236,7 @@ Save the following information from the menu "Personal API client created" in Fi
 | Client ID      | Identifies your API client            |
 | Client Secret  | Secret used to generate access tokens |
 
-Important: Store your client secret securely because GreenLake does not retain it for later retrieval. If the Client secret is lost, you can only regenerate it afterward
+**IMPORTANT:** Store your client secret securely because GreenLake does not retain it for later retrieval. If the Client secret is lost, you can only regenerate it afterward
 
 For detailed instructions, see [Creating a Personal API Client Authentication at HPE developer Greenlake section](https://developer.greenlake.hpe.com/docs/greenlake/guides/public/authentication/authentication#creating-a-personal-api-client).
 
@@ -337,7 +338,7 @@ Open its documentation page in the GreenLake Developer Portal.
 
 Repeat these steps for Storage Fleet, File Storage, and Object Storage.
 
-Note: The documentation links above are confirmed, but the availability and exact location of downloadable OpenAPI JSON files have not been verified. If the portal doesn't offer a download, you can create the requests manually using the documented endpoints.
+**NOTE:** The documentation links above are confirmed, but the availability and exact location of downloadable OpenAPI JSON files have not been verified. If the portal doesn't offer a download, you can create the requests manually using the documented endpoints.
 
 5. Configure Your Postman Environment
 
