@@ -196,7 +196,10 @@ const ReusableInfoTilesRow = ({ items, margin, maxWidth, containerPad }) => {
             align="center"
             overflow="hidden"
             style={{ width: '100%', boxSizing: 'border-box' }}
-            pad={{ horizontal: 'xlarge', vertical: 'large' }}
+            pad={{
+              horizontal: isSmall ? '32px' : 'xlarge',
+              vertical: 'large',
+            }}
           >
             <Box
               width="100%"
@@ -292,7 +295,7 @@ ReusableInfoTilesRow.defaultProps = {
   margin: { horizontal: 'none', top: 'small', bottom: 'medium' },
   maxWidth: '1600px',
   containerPad: {
-    small: { horizontal: '20px', vertical: '20px' },
+    small: { horizontal: '0px', vertical: '20px' },
     medium: { horizontal: '0px', vertical: '24px' },
   },
 };

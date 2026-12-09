@@ -1,8 +1,16 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { Box, Heading } from 'grommet';
+import styled from 'styled-components';
 
-const PageDescription = ({ title, children }) => {
+const DescriptionBody = styled(Box)`
+  @media (max-width: 768px) {
+    padding-left: 0;
+    padding-right: 0;
+  }
+`;
+
+const PageDescription = ({ title, titleStyle, children }) => {
   return (
     <Box
       direction="row-responsive"
@@ -12,10 +20,12 @@ const PageDescription = ({ title, children }) => {
       {/* <Box width={{ max: 'medium' }} margin={{ horizontal: 'large' }}>
         <Image src={image} alt={alt} />
       </Box> */}
-      <Box justify="center" pad={{ horizontal: 'large' }}>
-        <Heading margin="none">{title}</Heading>
+      <DescriptionBody justify="center" pad={{ horizontal: 'large' }}>
+        <Heading margin="none" style={titleStyle}>
+          {title}
+        </Heading>
         {children}
-      </Box>
+      </DescriptionBody>
     </Box>
   );
 };
@@ -23,6 +33,7 @@ const PageDescription = ({ title, children }) => {
 PageDescription.propTypes = {
   // image: PropTypes.string,
   title: PropTypes.string,
+  titleStyle: PropTypes.object,
   children: PropTypes.node,
   // alt: PropTypes.string,
 };

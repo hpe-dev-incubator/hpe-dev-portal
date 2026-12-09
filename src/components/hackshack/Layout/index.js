@@ -56,7 +56,11 @@ const Layout = ({ children, background }) => {
             align={size !== 'small' ? 'start' : 'center'}
             fill="horizontal"
             direction="column"
-            pad="xlarge"
+            pad={
+              size === 'small'
+                ? { horizontal: '32px', vertical: 'xlarge' }
+                : 'xlarge'
+            }
           >
             {childrenWithProps}
           </Box>

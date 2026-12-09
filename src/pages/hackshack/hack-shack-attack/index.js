@@ -15,7 +15,7 @@ import {
 } from 'grommet';
 import { Link } from 'gatsby';
 import { Previous } from 'grommet-icons';
-import { hpe } from 'grommet-theme-hpe';
+import { hpeTheme } from '../../../components/Layout/theme';
 import {
   bootSceneMethods,
   preloaderSceneMethods,
@@ -259,7 +259,7 @@ const HackShackAttack = () => {
 
   return (
     <Grommet
-      theme={hpe}
+      theme={hpeTheme}
       themeMode="dark"
       background="#151d29"
       style={{ overflowX: 'hidden' }}
