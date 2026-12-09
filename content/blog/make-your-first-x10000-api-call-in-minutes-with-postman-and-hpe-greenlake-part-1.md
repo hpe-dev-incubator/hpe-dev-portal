@@ -248,7 +248,7 @@ Now that we have our API credentials, let's configure Postman.
 Postman 12.40.1 or later version provides important feature for exploring Greenlake API by simplifying the authentication.  The Greenlake API is using OAUTH2.0 client-credential method with access token expiration of 120 minutes. Once the token is expired, Postman can perform the reauthentication and refresh the access token automatically.
 
 1. Inside the Postman, create ENVIRONMENTS for GreenLake API data services exploration DSCC API under the ENVIRONMENTS. This ENVIRONMENTS provide a container for a set of variables where you can store the parameters for authentication such as Access Token URL, ClientId and ClientSecret. Postman provides feature to protect any of these variables that requires security protection.
-2. Add three different variables that will be used for authentication and populate the value into each of these variables.
+2. Add three different variables that will be used for authentication and populate the value into each of these variables. Important Variables can be obfuscated using the Secure option that is available by flying the mouse over the variables.
 
    | **Variables** | **Contents** |
    | --- | --- |
