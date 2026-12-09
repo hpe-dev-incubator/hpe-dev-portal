@@ -126,7 +126,7 @@ Expected results:
 * Successful TLS/SSL handshake.
 * An HTTP response from the server.
 
-**NOTE:** An HTTP 401 Unauthorized, 403 Forbidden, or 404 Not Found response may be expected when accessing an API without authentication or a valid resource path. These responses can still confirm that the API server is reachable.
+**NOTE:** An HTTP status of 401 Unauthorized, 403 Forbidden, or 404 Not Found responses may be expected when accessing an API without authentication or a valid resource path. Nevertheless, these responses can still confirm that the API server is reachable.
 
 #### Option 2: Using PowerShell (Windows)
 
@@ -198,8 +198,8 @@ This is the first article in a series. Future articles will explore X10000 syste
 
 Before getting started, you'll need:
 
-* An active GreenLake user account.
-* Access to an HPE GreenLake workspace with the required storage services.
+* An active GreenLake cloud user account.
+* Access to an GreenLake workspace with the required storage services.
 * Appropriate administrator permissions associated with your username and password which consist of:
 
   * Data Ops Manager Administrastor
@@ -212,12 +212,12 @@ Before getting started, you'll need:
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
 
 1. Sign in to Greenlake  using the username and password of administrator account.
-2. Open the Global navigation menu (top left of the Greenlake main menu as shown in figure 
-3. Navigate to Identity & access management > API access.
-4. Select Create personal API client.
-5. Enter a name, such as X10000-Postman.
-6. Select GreenLake platform and most services, where applicable.
-7. Click Create personal API client.
+2. Open the Global navigation menu (top left of the Greenlake main menu as shown in Figure1. 
+3. Navigate to Identity & access management > API access as shown in Figure1.
+4. Select Create personal API client as shown in Figure 2.
+5. Enter a name, such as X10000-Postman as shown in Figure 3.
+6. Select GreenLake platform and most services, where applicable as shown in Figure 3.
+7. Click Create personal API client as shown in Figure 4.
 
 ![Accessing Greenlake API](/img/accesing-greenlake-api.png "Figure 1. Accessing Greenlake API from the Greenlake main menu (top left)")
 
@@ -227,7 +227,7 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 
 ![ClientID and Secert](/img/generate-access-token-using-clientid-and-secret.png "Figure 4. Generate access token using clientID and Secret")
 
-Save the following information from the menu "Personal API client created".
+Save the following information from the menu "Personal API client created" in Figure 4.
 
 | **Credential** | **Description**                       |
 | -------------- | ------------------------------------- |
@@ -235,25 +235,34 @@ Save the following information from the menu "Personal API client created".
 | Client ID      | Identifies your API client            |
 | Client Secret  | Secret used to generate access tokens |
 
-Important: Store your client secret securely. GreenLake does not retain it for later retrieval.
+Important: Store your client secret securely because GreenLake does not retain it for later retrieval. If the Client secret is lost, you can only regenerate it afterward
 
-For detailed instructions, see Creating a Personal API Client.
+For detailed instructions, see [Creating a Personal API Client Authentication at HPE developer Greenlake section](https://developer.greenlake.hpe.com/docs/greenlake/guides/public/authentication/authentication#creating-a-personal-api-client).
 
 ### 3. Authenticate Using Postman
 
 Now that we have our API credentials, let's configure Postman.
 
-#### Step 1: Generate an access token
+#### Step 1: Configure the Oauth 2.0 authentication with automatic refresh
 
-For the first test, we'll generate a token directly from GreenLake.
+Postman 12.40.1 or later version provides important feature for exploring Greenlake API by simplifying the authentication.  The Greenlake API is using OAUTH2.0 client-credential method with access token expiration of 120 minutes. Once the token is expired, Postman can perform the reauthentication and refresh the access token automatically.
 
-Navigate to Identity & access management > API access.
+1. Inside the Postman, create ENVIRONMENTS for GreenLake API data services exploration DSCC API under the ENVIRONMENTS. This ENVIRONMENTS provide a container for a set of variables where you can store the parameters for authentication such as Access Token URL, ClientId and ClientSecret. Postman provides feature to protect any of these variables that requires security protection.
+2. Add three different variables that will be used for authentication and populate the value into each of these variables.
 
-1. Select your API client.
-2. Click Actions > Generate access token.
-3. Enter your client secret.
-4. Click Generate access token.
-5. Copy the token.
+   | **Variables** | **Contents** |
+   | --- | --- |
+   | GlobalAPI-oauth2-token | Issuer URL |
+   | GlobalAPI-clientId | Client ID |
+   | GlobalAPI-secret | Client Secret |
+
+3. Inside the Postman, create the COLLECTIONS for GreenLake API data services exploration in the COLLECTIONS menu of the the Postman. 
+4. On the top level of this COLLECTIONS, you will create the Authorization which then will be inherited by any REST API that are allocated under this COLLECTIONS tree. The Authorization in Postman enables the creation of the Access Token and the embedding of these Token as Bearer for every REST API loaded up in this COLLECTIONS.
+5.
+6. Click Actions > Generate access token.
+7. Enter your client secret.
+8. Click Generate access token.
+9. Copy the token.
 
 #### Step 2: Configure Postman
 
