@@ -1,0 +1,2787 @@
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en" xmlns:v="urn:schemas-microsoft-com:vml"
+    xmlns:o="urn:schemas-microsoft-com:office:office">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="supported-color-schemes" content="light dark" />
+
+    <link rel="icon" type="image/vnd.microsoft.icon" href="https://www.hpe.com/etc/designs/hpeweb/favicon.ico" />
+    <link rel="shortcut icon" type="image/vnd.microsoft.icon"
+        href="https://www.hpe.com/etc/designs/hpeweb/favicon.ico" />
+
+    <title></title>
+    <!--[if gte mso 9]>
+			<xml>
+				<o:OfficeDocumentSettings>
+					<o:AllowPNG />
+					<o:PixelsPerInch>96</o:PixelsPerInch>
+				</o:OfficeDocumentSettings>
+			</xml>
+		<![endif]-->
+    <!--[if gte mso 9]>
+			<style>
+				sup {
+					font-size: 100% !important;
+				}
+			</style>
+		<![endif]-->
+    <style>
+        a,
+        a:link,
+        a:visited,
+        a:hover,
+        a:active {
+            color: #000000;
+            text-decoration: underline;
+        }
+
+        body {
+            width: 100% !important;
+            -webkit-text-size-adjust: 100% !important;
+            -ms-text-size-adjust: 100% !important;
+            -webkit-font-smoothing: antialiased !important;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+
+        table,
+        td {
+            border-collapse: collapse;
+        }
+
+        table {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+
+        img {
+            outline: none;
+            text-decoration: none;
+            -ms-interpolation-mode: bicubic;
+        }
+
+        a img {
+            border: none;
+        }
+
+        .ExternalClass {
+            width: 100%;
+        }
+
+        .ExternalClass p,
+        .ExternalClass span,
+        .ExternalClass font,
+        .ExternalClass td,
+        .ExternalClass div {
+            line-height: 100%;
+        }
+
+        p,
+        span,
+        font,
+        td,
+        div {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+            mso-line-height-rule: exactly;
+        }
+
+        td,
+        th,
+        span,
+        font {
+            hyphens: none;
+            mso-hyphenate: none;
+        }
+
+        :root {
+            color-scheme: light dark;
+            supported-color-schemes: light dark;
+        }
+
+        a[x-apple-data-detectors] {
+            color: inherit !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        u+#body a {
+            color: inherit !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        #MessageViewBody a {
+            color: inherit !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        [data-ogsc] .prefdark_light_blue {
+            background-color: #c0fff9 !important;
+        }
+
+        [data-ogsc] .prefdark_dark_blue {
+            background-color: #0d5265 !important;
+        }
+
+        [data-ogsc] .prefdark_yellow {
+            background-color: #fec901 !important;
+        }
+
+        [data-ogsc] .prefdark_green {
+            background-color: #01a982 !important;
+        }
+
+        [data-ogsc] .prefdark_green_cta {
+            background-color: #01a982 !important;
+        }
+
+        [data-ogsc] .prefdark_gray_cta {
+            background-color: #f5f5f5 !important;
+        }
+
+        [data-ogsc] .dark-img {
+            display: block !important;
+            width: auto !important;
+            overflow: visible !important;
+            float: none !important;
+            max-height: inherit !important;
+            max-width: inherit !important;
+            line-height: auto !important;
+            margin-top: 0px !important;
+            visibility: inherit !important;
+        }
+
+        [data-ogsc] .light-img {
+            display: none;
+            display: none !important;
+        }
+
+        @media screen and (prefers-color-scheme: dark) {
+            .prefdark_bg {
+                background-color: #000000 !important;
+            }
+
+            .prefdark_light_blue {
+                background-color: #c0fff9 !important;
+            }
+
+            .prefdark_dark_blue {
+                background-color: #0d5265 !important;
+            }
+
+            .prefdark_yellow {
+                background-color: #fec901 !important;
+            }
+
+            .prefdark_green_cta {
+                background-color: #01a982 !important;
+            }
+
+            .prefdark_green {
+                background-color: #01a982 !important;
+            }
+
+            .prefdark_gray_cta {
+                background-color: #f5f5f5 !important;
+            }
+
+            .prefdark_text_black {
+                color: #000000 !important;
+            }
+
+            .prefdark_text {
+                color: #ffffff !important;
+            }
+
+            .prefdark_text a,
+            .prefdark_text span,
+            .prefdark_text font {
+                color: #ffffff !important;
+            }
+
+            .prefdark_text_black a,
+            .prefdark_text_black span,
+            .prefdark_text_black font {
+                color: #000000 !important;
+            }
+
+            .dark-img {
+                display: block !important;
+                width: auto !important;
+                overflow: visible !important;
+                float: none !important;
+                max-height: inherit !important;
+                max-width: inherit !important;
+                line-height: auto !important;
+                margin-top: 0px !important;
+                visibility: inherit !important;
+            }
+
+            .light-img {
+                display: none;
+                display: none !important;
+            }
+        }
+    </style>
+    <!--[if gte mso 16]>
+			<style>
+				.prefdark_mso_white_text {
+					mso-style-textfill-type: gradient;
+					mso-style-textfill-fill-gradientfill-stoplist: '0 \#FFFFFF 0 100000\,100000 \#FFFFFF 0 100000';
+					color: #000000 !important;
+				}
+			</style>
+		<![endif]-->
+</head>
+
+<table id="mainContainer" class="maintable prefdark_bg" width="100%" border="0" align="center" cellpadding="0"
+    cellspacing="0" bgcolor="#ffffff">
+    <tr height="0" style="display: none">
+        <td height="0" style="height: 0px; line-height: 0px">We're all developing something. Come join us in making
+            the future.</td>
+    </tr>
+    <tr>
+        <td bgcolor="#ffffff" class="prefdark_bg">
+            <table width="640" style="min-width: 640px; width: 640px" cellspacing="0" cellpadding="0" border="0"
+                align="center" class="prefdark_bg">
+                <tbody>
+                    <tr>
+                        <td height="10" style="line-height: 0px; font-size: 0px">
+                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                width="1" height="10" alt="" style="display: block; border: 0" border="0" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td bgcolor="#ffffff" class="prefdark_bg">
+                            <table width="640" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0" align="left"
+                                style="min-height: 64px; width: 400px" class="prefdark_bg">
+                                <tbody>
+                                    <tr>
+                                        <td align="left" valign="top">
+                                            <a class="staticimagelink" href="https://hpe.com" target="_blank"><img
+                                                    src="https://d375w6nzl58bw0.cloudfront.net/uploads/33e84058d271a2a9c6fbe78a1a77c4617a9e131c4de221d7b5eb9285ab4a0d96.png"
+                                                    width="130" alt="Hewlett Packard Enterprise" border="0" /></a>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </td>
+                        <td>
+                            <font
+                                style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 18px; color: #000000 ; font-weight: bold">
+                                December 2026 </font>
+
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td height="10" style="line-height: 0px; font-size: 0px">
+                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                width="1" height="10" alt="" style="display: block; border: 0" border="0" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center"
+                class="prefdark_bg">
+                <tbody>
+                    <tr>
+                        <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                            <a name="eiel2857951">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="0" style="display: block; border: 0" border="0" alt="" />
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="600" height="30" style="line-height: 0px; font-size: 0px; width: 600px">
+                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                width="1" height="30" alt="" style="display: block; border: 0" border="0" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center"
+                            style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 30px; color: #000000; font-weight: bold"
+                            class="prefdark_text">
+                            <font
+                                style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 30px; color: #000000; font-weight: bold">
+                                The HPE Developer Community
+                            </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="600" height="5" style="line-height: 0px; font-size: 0px; width: 600px">
+                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                width="1" height="5" alt="" style="display: block; border: 0" border="0" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center"
+                            style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 20px; color: #000000"
+                            class="prefdark_text">
+                            <font
+                                style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 20px; color: #000000">
+                                Monthly #116 </font>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td width="600" height="30" style="line-height: 0px; font-size: 0px; width: 600px">
+                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                width="1" height="30" alt="" style="display: block; border: 0" border="0" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+                <tbody>
+                    <tr>
+                        <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                            <a name="eiel2858640">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="0" style="display: block; border: 0" border="0" alt="" />
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td bgcolor="#ffffff" class="prefdark_bg">
+                            <table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0"
+                                border="0" align="center" class="prefdark_bg">
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <table width="100%" cellspacing="0" cellpadding="0" border="0"
+                                                align="center">
+                                                <tbody>
+                                                    <tr>
+                                                        <td height="20" style="line-height: 0px; font-size: 0px">
+                                                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                                width="1" height="20" alt=""
+                                                                style="display: block; border: 0" border="0" />
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align="center" style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 30px;
+																		color: #000000;
+																		text-decoration: none;
+																		font-weight: bold;
+																	" class="prefdark_text">
+                                                            <font style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 30px;
+																			color: #000000;
+																			text-decoration: none;
+																			font-weight: bold;
+																		">
+                                                            </font>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td height="10" style="line-height: 0px; font-size: 0px">
+                                                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                                width="1" height="10" alt=""
+                                                                style="display: block; border: 0" border="0" />
+                                                        </td>
+                                                    </tr>
+                                                    <!-- <tr>
+																<td
+																	align="left"
+																	style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 20px;
+																		color: #000000;
+																		text-decoration: none;
+																		font-weight: bold;
+																	"
+																	class="prefdark_text"
+																>
+																	<font
+																		style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 20px;
+																			color: #000000;
+																			text-decoration: none;
+																			font-weight: bold;
+																		"
+																	>
+																		<a
+																			style="color: #000000; text-decoration: none"
+																			href="https://developer.hpe.com/blog/catch-hpe-at-kubecon-na-2022/"
+																			target="_blank"
+																			><span style="color: #000000">Learning through doing</span></a
+																		>
+																	</font>
+																</td>
+															</tr> -->
+                                                    <tr>
+                                                    <tr>
+                                                        <td align="left"
+                                                            style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 18px; color: #000000"
+                                                            class="prefdark_text">
+                                                            <font
+                                                                style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 18px; color: #000000">
+                                                                Welcome to the December edition of the HPE Developer
+                                                                Community Newsletter! This month’s newsletter explores
+                                                                practical approaches to AI infrastructure. Discover a
+                                                                local AI design that separates document retrieval from
+                                                                model inference across two systems, with lessons on
+                                                                retrieval-augmented generation, performance testing, and
+                                                                security.Try it at home for Christmas.<br><br/>
+                                                                This edition also explains how specialized servers can
+                                                                align infrastructure with workloads such as AI,
+                                                                analytics, and edge computing.<br><br/>
+                                                                Finally, this issue also highlights events like
+                                                                Tech Jam NA 2027 in Nashville, where the HPE Developer
+                                                                Community will deliver new and short hands-on labs
+                                                                experience on AI, program tours,
+                                                                blogathons, a virtual treasure hunt, and social
+                                                                activities. A new HPE DEV Day in Paris, January 19, 2027
+                                                                will also bring
+                                                                together developers for hands-on learning and networking
+                                                                opportunities.
+
+                                                            </font>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td height="20" style="line-height: 0px; font-size: 0px">
+                                                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                                width="1" height="20" alt=""
+                                                                style="display: block; border: 0" border="0" />
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align="center">
+                                                            <!--[if mso]>
+                              <table border="0" cellspacing="0" cellpadding="0" style="background-color:rgba(1, 169, 130,1);border-radius:20px;">
+                                  <tbody>
+                                      <tr>
+                                          <td align="left"  width="20" height="42"  style=" height: 42px; color: #000000; line-height: 0px; font-size: 0px;width:20px;"><img src="https://img.en25.com/EloquaImages/clients/HPEnterpriseBusiness/%7Ba8ef446e-f601-40d6-9ac9-43249acd7824%7D_large_cta_left.png" width="20" height="42" alt="" style="display: inline; border: 0;" border="0" /></td>
+                                          <td align="center" height="42" bgcolor="#01a982" class="prefdark_green_cta prefdark_mso_white_text" style="height: 42px; color: #ffffff;">
+                              <![endif]-->
+
+
+                                                            <!-- <table  width="600" bgcolor="#ffffff"  style="background-color: #ffffff;width:600px;" cellspacing="0" cellpadding="0" border="0" align="center"><tbody><tr><td height="0" style="line-height:0px;font-size:0px;padding:0;margin:0;max-height:0px;"><img src="https://pixel.app.returnpath.net/pixel.gif?r=777758bf213816de2d6f44784d0510d0ecd18266" width="1" height="1" alt="" style="display: block; border:0;"></td></tr></tbody></table> -->
+                                                            <table width="600" style="width: 600px" border="0"
+                                                                align="center" cellpadding="0" cellspacing="0">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td width="600" height="20"
+                                                                            style="width: 600px">
+                                                                            <table width="600" style="width: 600px"
+                                                                                border="0" cellspacing="0"
+                                                                                cellpadding="0">
+                                                                                <tbody>
+                                                                                    <tr>
+                                                                                        <td width="600"
+                                                                                            style="width: 600px">
+                                                                                            <table width="600"
+                                                                                                style="width: 600px"
+                                                                                                border="0"
+                                                                                                cellspacing="0"
+                                                                                                cellpadding="0">
+                                                                                                <tbody>
+                                                                                                    <tr>
+                                                                                                        <td height="10"
+                                                                                                            width="600"
+                                                                                                            style="line-height: 0px; font-size: 0px; width: 600px">
+                                                                                                            <span
+                                                                                                                style="line-height: 0px; font-size: 0px; width: 600px"><img
+                                                                                                                    src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                                                                                    width="1"
+                                                                                                                    height="10"
+                                                                                                                    style="display: block; border: 0"
+                                                                                                                    border="0" /></span>
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                    <tr>
+                                                                                                        <td style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 24px;
+																		font-weight: bold;
+																		color: #000000;
+																	" align="left" class="prefdark_text">
+                                                                                                            <font style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 24px;
+																			font-weight: bold;
+																			color: #d4d1d1;
+																		">
+                                                                                                                Featured
+
+                                                                                                            </font>
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                    <tr bgcolor="#ffffff"
+                                                                                                        class="prefdark_bg">
+                                                                                                        <td height="10"
+                                                                                                            style="width: 600px; line-height: 0px; font-size: 0px"
+                                                                                                            bgcolor="#ffffff"
+                                                                                                            class="prefdark_bg">
+                                                                                                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                                                                                width="1"
+                                                                                                                height="10"
+                                                                                                                alt=""
+                                                                                                                style="display: block; border: 0"
+                                                                                                                border="0" />
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                    <tr bgcolor="#ffffff"
+                                                                                                        class="prefdark_bg">
+                                                                                                        <td>
+                                                                                                            <table
+                                                                                                                width="60"
+                                                                                                                style="width: 60px"
+                                                                                                                bgcolor="#01a982"
+                                                                                                                border="0"
+                                                                                                                cellspacing="0"
+                                                                                                                cellpadding="0">
+                                                                                                                <tr>
+                                                                                                                    <td bgcolor="#01a982"
+                                                                                                                        width="60"
+                                                                                                                        height="2"
+                                                                                                                        style="height: 2px; line-height: 0px; font-size: 0px; width: 60px">
+                                                                                                                        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                                                                                            width="60"
+                                                                                                                            height="2"
+                                                                                                                            alt=""
+                                                                                                                            style="display: block; border: 0"
+                                                                                                                            border="0" />
+                                                                                                                    </td>
+                                                                                                                </tr>
+                                                                                                            </table>
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                    <tr bgcolor="#ffffff"
+                                                                                                        class="prefdark_bg">
+                                                                                                        <td height="10"
+                                                                                                            bgcolor="#ffffff"
+                                                                                                            style="line-height: 0px; font-size: 0px"
+                                                                                                            class="prefdark_bg">
+                                                                                                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                                                                                width="1"
+                                                                                                                height="10"
+                                                                                                                alt=""
+                                                                                                                style="display: block; border: 0"
+                                                                                                                border="0" />
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                </tbody>
+                                                                                            </table>
+                                                                                        </td>
+                                                                                    </tr>
+                                                                                </tbody>
+                                                                            </table>
+                                                                        </td>
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+
+                                                            </font>
+
+
+                                                        </td>
+                                                    </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                    <tr bgcolor="#ffffff" class="prefdark_bg">
+                                        <td height="10" bgcolor="#ffffff" style="line-height: 0px; font-size: 0px"
+                                            class="prefdark_bg">
+                                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                width="1" height="10" alt="" style="display: block; border: 0"
+                                                border="0" />
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table>
+<!-- Featured Blog section with proper baseline alignment -->
+<table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+    <tr>
+        <td>
+            <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+                <tr style="vertical-align: top;" valign="top">
+                    <!-- LEFT COLUMN - NLP-->
+                    <td width="295" style="width: 295px; vertical-align: top;" valign="top" bgcolor="#ffffff"
+                        class="prefdark_bg">
+                        <table width="295" style="width: 295px;" bgcolor="#ffffff" cellspacing="0" cellpadding="0"
+                            border="0" class="prefdark_bg">
+                            <!-- Image row -->
+                            <tr>
+                                <td>
+                                    <a href="https://developer.hpe.com/blog/bringing-ai-home-splitting-rag-and-inference-across-two-servers/"
+                                        target="_blank">
+                                        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/480d8b2521c57512527fa6188c38e59f44d019c780496f312cc9ace6ce9f78cc.jpg"
+                                            width="295" height="166" alt="a man at his desk with an HPE ProLiant ML110 server next to him"
+                                                            border=" 0"
+                                            style="display: block; border: 0; width: 295px; height: 166px;" />
+                                    </a>
+                                </td>
+                            </tr>
+                            <!-- Spacer after image -->
+                            <tr>
+                                <td height="10" style="line-height: 0px; font-size: 0px;">
+                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                        width="1" height="10" alt="" style="display: block; border: 0;" border="0" />
+                                </td>
+                            </tr>
+                            <!-- Title gitops AI-powered PR reviewsblog post -->
+                            <tr>
+                                <td style="height: 75px; vertical-align: top;" valign="top" height="75">
+                                    <table width="100%" style="height: 75px;" cellspacing="0" cellpadding="0"
+                                        border="0">
+                                        <tr>
+                                            <td align="left"
+                                                style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; vertical-align: top;"
+                                                valign="top" class="prefdark_text">
+                                                <a style="color: #000000; text-decoration: none;" href="https://developer.hpe.com/blog/bringing-ai-home-splitting-rag-and-inference-across-two-servers/"
+                                                    target=" _blank">
+                                                    <span style="color: #000000;">Bringing AI home: separating retrieval
+                                                        and inference across two systems </span>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <!-- Spacer before description -->
+                            <tr>
+                                <td height="10" style="line-height: 0px; font-size: 0px;">
+                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                        width="1" height="10" alt="" style="display: block; border: 0;" border="0" />
+                                </td>
+                            </tr>
+                            <!-- Description with fixed height -->
+                            <tr>
+                                <td style="height: 85px; vertical-align: top;" valign="top" height="85">
+                                    <table width="100%" style="height: 85px;" cellspacing="0" cellpadding="0"
+                                        border="0">
+                                        <tr>
+                                            <td align="left"
+                                                style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000; vertical-align: top;"
+                                                valign="top" class="prefdark_text">
+                                                Explore a practical approach to running AI locally by separating document
+                                                retrieval on an HPE ProLiant MicroServer from model inference on a GPU
+                                                workstation. Discover lessons learned about retrieval-augmented generation
+                                                (RAG), performance testing, and the privacy and security considerations
+                                                involved in building your own AI environment.<br />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <!-- Action link for left column -->
+                            <tr>
+                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                        width="1" height="20" alt="" style="display: block; border: 0" border="0" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="left">
+                                    <table border="0" cellspacing="0" cellpadding="0">
+                                        <tbody>
+                                            <tr>
+                                                <td style="font-family: arial; line-height: 1.1; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; color: #000000; font-weight: bold;"
+                                                    class="prefdark_text">
+                                                    <a href="https://developer.hpe.com/blog/bringing-ai-home-splitting-rag-and-inference-across-two-servers/"
+                                                        target="_blank" style="color: #000000;">
+                                                        Read the article
+                                                    </a>
+                                                </td>
+                                                <td valign="middle" style="padding-left: 8px;">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                        width="32" height="22" style="display: block;" />
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                        width="1" height="20" alt="" style="display: block; border: 0" border="0" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+
+                    <!-- SPACER COLUMN -->
+                    <td width="10" style="line-height: 0px; font-size: 0px; width: 10px; vertical-align: top;"
+                        valign="top">
+                        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                            width="10" height="1" alt="" style="display: block; border: 0;" border="0" />
+                    </td>
+
+                    <!-- RIGHT COLUMN - purpose built ai -->
+                    <td width="295" style="width: 295px; vertical-align: top;" valign="top" bgcolor="#ffffff"
+                        class="prefdark_bg">
+                        <table width="295" style="width: 295px;" bgcolor="#ffffff" cellspacing="0" cellpadding="0"
+                            border="0" class="prefdark_bg">
+                            <!-- Image row -->
+                            <tr>
+                                <td>
+                                    <a href="https://developer.hpe.com/blog/why-specialized-servers-are-the-new-impact-players/"
+                                        target="_blank">
+                                        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/e7f1ea4b9284d19c754a435b53da3ede21c66eb7b21081c506b6ac60253795b3.jpg"
+                                            width="295" height="166" alt="An HPE ProLiant  server rack"
+                                            border="0"
+                                            style="display: block; border: 0; width: 295px; height: 166px;" />
+                                    </a>
+                                </td>
+                            </tr>
+                            <!-- Spacer after image -->
+                            <tr>
+                                <td height="10" style="line-height: 0px; font-size: 0px;">
+                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                        width="1" height="10" alt="" style="display: block; border: 0;" border="0" />
+                                </td>
+                            </tr>
+                            <!-- Title purpose built ai -->
+                            <tr>
+                                <td style="height: 75px; vertical-align: top;" valign="top" height="75">
+                                    <table width="100%" style="height: 75px;" cellspacing="0" cellpadding="0"
+                                        border="0">
+                                        <tr>
+                                            <td align="left"
+                                                style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; vertical-align: top;"
+                                                valign="top" class="prefdark_text">
+                                                <a style="color: #000000; text-decoration: none;" href="https://developer.hpe.com/blog/why-specialized-servers-are-the-new-impact-players/"
+                                                        target=" _blank">
+                                                    <span style="color: #000000;">Why workload-optimized servers matter
+                                                        more than ever
+
+                                                    </span>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <!-- Spacer before description -->
+                            <tr>
+                                <td height="10" style="line-height: 0px; font-size: 0px;">
+                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                        width="1" height="10" alt="" style="display: block; border: 0;" border="0" />
+                                </td>
+                            </tr>
+                            <!-- Description with exact same height as left column -->
+                            <tr>
+                                <td style="height: 85px; vertical-align: top;" valign="top" height="85">
+                                    <table width="100%" style="height: 85px;" cellspacing="0" cellpadding="0"
+                                        border="0">
+                                        <tr>
+                                            <td align="left"
+                                                style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000; vertical-align: top;"
+                                                valign="top" class="prefdark_text">
+                                                As AI, analytics, virtualization, and edge computing place increasingly
+                                                diverse demands on infrastructure, choosing the right server architecture
+                                                becomes critical. Explore how HPE ProLiant workload-optimized servers
+                                                help organizations address performance requirements while maintaining
+                                                consistent management and security.
+                                                <br /><br />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <!-- Action link for right column -->
+                            <tr>
+                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                        width="1" height="20" alt="" style="display: block; border: 0" border="0" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="left">
+                                    <table border="0" cellspacing="0" cellpadding="0">
+                                        <tbody>
+                                            <tr>
+                                                <td style="font-family: arial; line-height: 1.1; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; color: #000000; font-weight: bold;"
+                                                    class="prefdark_text">
+                                                    <a href="https://developer.hpe.com/blog/why-specialized-servers-are-the-new-impact-players/"
+                                                        target="_blank" style="color: #000000;">
+                                                        Explore the article
+                                                    </a>
+                                                </td>
+                                                <td valign="middle" style="padding-left: 8px;">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                        width="32" height="22" style="display: block;" />
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+<!-- End of Featured Blog section-->
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
+<tr>
+    <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+            width="1" height="20" alt="" style="display: block; border: 0" border="0" />
+    </td>
+</tr>
+</tbody>
+</table>
+<!-- End of blog -->
+<!--  Start of single event -->
+<table width="640" style="width: 640px" cellspacing="0" cellpadding="0" border="0" align="center">
+    <tbody>
+        <tr>
+            <td height="5" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="5" style="display: block; border: 0" border="0" alt="" />
+            </td>
+        </tr>
+        <tr>
+            <td height="1" width="20"
+                style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 20px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="20" height="1" style="display: block; border: 0" border="0" alt="" />
+            </td>
+            <td height="1" width="600" bgcolor="#cecece"
+                style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 600px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="600" height="1" style="display: block; border: 0" border="0" alt="" />
+            </td>
+            <td height="1" width="20"
+                style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 20px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="20" height="1" style="display: block; border: 0" border="0" alt="" />
+            </td>
+        </tr>
+        <tr>
+            <td height="5" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="5" style="display: block; border: 0" border="0" alt="" />
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table width="600" style="width: 600px" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tbody>
+        <tr>
+            <td width="600" height="20" style="width: 600px">
+                <table width="600" style="width: 600px" border="0" cellspacing="0" cellpadding="0">
+                    <tbßody>
+                        <tr>
+                            <td width="600" style="width: 600px">
+                                <table width="600" style="width: 600px" border="0" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td height="10" width="600"
+                                                style="line-height: 0px; font-size: 0px; width: 600px">
+                                                <span style="line-height: 0px; font-size: 0px; width: 600px"><img
+                                                        src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="10" style="display: block; border: 0"
+                                                        border="0" /></span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            Events
+                                            </font>
+                            </td>
+                        </tr>
+                        <tr bgcolor="#ffffff" class="prefdark_bg">
+                            <td height="10" style="width: 600px; line-height: 0px; font-size: 0px" bgcolor="#ffffff"
+                                class="prefdark_bg">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="10" alt="" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                        <tr bgcolor="#ffffff" class="prefdark_bg">
+                            <td>
+                                <table width="60" style="width: 60px" bgcolor="#01a982" border="0" cellspacing="0"
+                                    cellpadding="0">
+                                    <tr>
+                                        <td bgcolor="#01a982" width="60" height="2"
+                                            style="height: 2px; line-height: 0px; font-size: 0px; width: 60px">
+                                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                width="60" height="2" alt="" style="display: block; border: 0"
+                                                border="0" />
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr bgcolor="#ffffff" class="prefdark_bg">
+                            <td height="10" bgcolor="#ffffff" style="line-height: 0px; font-size: 0px"
+                                class="prefdark_bg">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="10" alt="" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+    </tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<table width="600" style="width: 600px" border="0" align="center" cellpadding="0" cellspacing="0" class="prefdark_bg">
+    <tbody>
+        <tr>
+            <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="20" style="display: block; border: 0" border="0" />
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0" align="center"
+    class="prefdark_bg">
+</table>
+<table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0" align="center"
+    class="prefdark_bg">
+    <tbody>
+        <tr>
+            <td>
+                <a href="https://developer.hpe.com/events/" target="_blank"><img
+                        src="https://developer.hpe.com/img/events/nashville.webp"
+                        alt="HPE Tech Jam 27 NA" border="0" width="200"
+                        style="display: block; border: 0; max-width: 200px; max-height: 200px" /></a>
+            </td>
+            <td width="20" style="line-height: 0px; font-size: 0px; width: 20px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="20" height="1" style="display: block; border: 0" border="0" />
+            </td>
+            <td valign="top">
+                <table cellspacing="0" cellpadding="0" border="0" align="left">
+                    <tbody>
+                        <tr>
+                            <td width="361" height="1" style="line-height: 0px; font-size: 0px; width: 361px">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="10" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="
+                                                            font-family: arial;
+                                                            line-height: 1.1;
+                                                            mso-line-height-rule: exactly;
+                                                            font-size: 20px;
+                                                            font-weight: bold;
+                                                            color: #000000;
+                                                        " align="left" class="prefdark_text">
+                                <font style="
+                                                                font-family: arial;
+                                                                line-height: 1.1;
+                                                                mso-line-height-rule: exactly;
+                                                                font-size: 18px;
+                                                                font-weight: bold;
+                                                                color: #000000;
+                                                            ">
+                                    <a style="color: #000000; text-decoration: none"
+                                        href="https://developer.hpe.com/events/" target=" _blank">
+                                        <span style="color: #000000">
+                                            HPE Tech Jam 2027: Discover the HackShack
+                                        </span>
+                                    </a>
+                                </font>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td height="5" style="line-height: 0px; font-size: 0px">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="5" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 14px; color: #000000"
+                                align="left" class="prefdark_text">
+                                <font
+                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                    <strong><strong>January 11-15, 2027 | Nashville, TN
+
+
+
+
+                                    </strong>
+                                </font>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td height="10" style="line-height: 0px; font-size: 0px">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="10" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000"
+                                align="left" class="prefdark_text">
+                                <font
+                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                    The HPE Developer Community HackShack is back at Tech Jam 2027! Join us on the show
+                                    floor for hands-on AI learning experiences, workshops-on-Demand, program tours,
+                                    blogathons, a virtual treasure hunt, and interactive community activities. Explore
+                                    new technologies, sharpen your skills, and connect with fellow technlogists. Join us
+                                    for theater and breakout sessions, and get ready for some fun along the way!
+                                </font>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td height="10" style="line-height: 0px; font-size: 0px">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="10" alt="" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td height="16" style="line-height: 16px; vertical-align: middle; font-size: 16px"
+                                align="left" class="prefdark_text">
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td style="
+                                                                            font-family: arial;
+                                                                            line-height: 1.1;
+                                                                            font-size: 16px;
+                                                                            mso-line-height-rule: exactly;
+                                                                            line-height: 22px;
+                                                                            color: #000000;
+                                                                            font-weight: bold;
+                                                                        " class="prefdark_text arrow_cta">
+                                                <font style="
+                                                                                font-family: arial;
+                                                                                line-height: 1.1;
+                                                                                font-size: 16px;
+                                                                                mso-line-height-rule: exactly;
+                                                                                line-height: 22px;
+                                                                                color: #000000;
+                                                                                font-weight: bold;
+                                                                            "><a
+                                                        href="https://developer.hpe.com/events/"
+                                                        target="_blank" style="color: #000000"
+                                                        class="link-with-arrow">Explore upcoming events
+                                                    </a></font>
+                                            </td>
+                                            <td valign="middle">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                    width="32" height="22" style="display: block" />
+                                            </td>
+
+                                        </tr>
+
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td height="20" style="line-height: 16px; vertical-align: middle">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="20" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+
+    </tbody>
+    <!--  End of single event -->
+    <!--  Start of single event -->
+    <table width="640" style="width: 640px" cellspacing="0" cellpadding="0" border="0" align="center">
+        <tbody>
+            <tr>
+                <td height="5" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="5" style="display: block; border: 0" border="0" alt="" />
+                </td>
+            </tr>
+            <tr>
+                <td height="1" width="20"
+                    style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 20px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="20" height="1" style="display: block; border: 0" border="0" alt="" />
+                </td>
+                <td height="1" width="600" bgcolor="#cecece"
+                    style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 600px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="600" height="1" style="display: block; border: 0" border="0" alt="" />
+                </td>
+                <td height="1" width="20"
+                    style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 20px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="20" height="1" style="display: block; border: 0" border="0" alt="" />
+                </td>
+            </tr>
+            <tr>
+                <td height="5" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="5" style="display: block; border: 0" border="0" alt="" />
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table width="600" style="width: 600px" border="0" align="center" cellpadding="0" cellspacing="0">
+        <tbody>
+            <tr>
+
+                <table width="600" style="width: 600px" border="0" cellspacing="0" cellpadding="0">
+                    <tbody>
+                        <tr>
+
+                            <table width="600" style="width: 600px" border="0" cellspacing="0" cellpadding="0">
+                                <tbody>
+                                    <tr>
+                                        <td height="10" width="600"
+                                            style="line-height: 0px; font-size: 0px; width: 600px">
+                                            <span style="line-height: 0px; font-size: 0px; width: 600px"><img
+                                                    src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="10" style="display: block; border: 0"
+                                                    border="0" /></span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+
+
+                                        </font>
+                                        </td>
+                                    </tr>
+                                    <tr bgcolor="#ffffff" class="prefdark_bg">
+                                        <td height="10" style="width: 600px; line-height: 0px; font-size: 0px"
+                                            bgcolor="#ffffff" class="prefdark_bg">
+                                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                width="1" height="10" alt="" style="display: block; border: 0"
+                                                border="0" />
+                                        </td>
+                                    </tr>
+                                    <tr bgcolor="#ffffff" class="prefdark_bg">
+                                        <td>
+                                            <table width="60" style="width: 60px" bgcolor="#01a982" border="0"
+                                                cellspacing="0" cellpadding="0">
+                                                <tr>
+
+
+                                        </td>
+                                    </tr>
+                            </table>
+                            </td>
+                        </tr>
+                        <tr bgcolor="#ffffff" class="prefdark_bg">
+                            <td height="10" bgcolor="#ffffff" style="line-height: 0px; font-size: 0px"
+                                class="prefdark_bg">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="10" alt="" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    </td>
+    </tr>
+    </tbody>
+</table>
+
+
+<table width="600" style="width: 600px" border="0" align="center" cellpadding="0" cellspacing="0" class="prefdark_bg">
+    <tbody>
+        <tr>
+            <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="20" style="display: block; border: 0" border="0" />
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0" align="center"
+    class="prefdark_bg">
+</table>
+<table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0" align="center"
+    class="prefdark_bg">
+    <tbody>
+        <tr>
+            <td>
+                <a href="https://events.bizzabo.com/797906/page/7197342/paris-2027" target="_blank"><img
+                        src="https://d375w6nzl58bw0.cloudfront.net/uploads/bcbdf9271757192c3022c923ea70fcfbc62bf7e3e9b2cc93e01f033103c311b1.jpg"
+                        alt="HPE AI Dev Days" border="0" width="200"
+                        style="display: block; border: 0; max-width: 200px; max-height: 200px" /></a>
+            </td>
+            <td width="20" style="line-height: 0px; font-size: 0px; width: 20px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="20" height="1" style="display: block; border: 0" border="0" />
+            </td>
+            <td valign="top">
+                <table cellspacing="0" cellpadding="0" border="0" align="left">
+                    <tbody>
+                        <tr>
+                            <td width="361" height="1" style="line-height: 0px; font-size: 0px; width: 361px">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="10" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="
+                                                            font-family: arial;
+                                                            line-height: 1.1;
+                                                            mso-line-height-rule: exactly;
+                                                            font-size: 20px;
+                                                            font-weight: bold;
+                                                            color: #000000;
+                                                        " align="left" class="prefdark_text">
+                                <font style="
+                                                                font-family: arial;
+                                                                line-height: 1.1;
+                                                                mso-line-height-rule: exactly;
+                                                                font-size: 18px;
+                                                                font-weight: bold;
+                                                                color: #000000;
+                                                            ">
+                                    <a style="color: #000000; text-decoration: none"
+                                        href="https://events.bizzabo.com/797906/page/7197342/paris-2027"
+                                        target=" _blank">
+                                        <span style="color: #000000">
+                                            HPE AI Developer Days: Build your own Agent
+                                        </span>
+                                    </a>
+                                </font>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td height="5" style="line-height: 0px; font-size: 0px">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="5" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 14px; color: #000000"
+                                align="left" class="prefdark_text">
+                                <font
+                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                    <strong>January 19, 2027 | Paris, France
+
+
+
+
+                                    </strong>
+                                </font>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td height="10" style="line-height: 0px; font-size: 0px">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="10" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000"
+                                align="left" class="prefdark_text">
+                                <font
+                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                    Ready to move from AI concepts to real-world applications? Join HPE AI Developer
+                                    Days in Paris for a hands-on workshop focused on developing, scaling, and applying
+                                    enterprise-grade AI agents in a sovereign environment. Discover practical
+                                    approaches to agentic AI and learn how to turn innovative ideas into solutions
+                                    that address real business challenges.
+                                </font>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td height="10" style="line-height: 0px; font-size: 0px">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="10" alt="" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td height="16" style="line-height: 16px; vertical-align: middle; font-size: 16px"
+                                align="left" class="prefdark_text">
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td style="
+                                                                            font-family: arial;
+                                                                            line-height: 1.1;
+                                                                            font-size: 16px;
+                                                                            mso-line-height-rule: exactly;
+                                                                            line-height: 22px;
+                                                                            color: #000000;
+                                                                            font-weight: bold;
+                                                                        " class="prefdark_text arrow_cta">
+                                                <font style="
+                                                                                font-family: arial;
+                                                                                line-height: 1.1;
+                                                                                font-size: 16px;
+                                                                                mso-line-height-rule: exactly;
+                                                                                line-height: 22px;
+                                                                                color: #000000;
+                                                                                font-weight: bold;
+                                                                            "><a
+                                                        href="https://events.bizzabo.com/797906/page/7197342/paris-2027"
+                                                        target="_blank" style="color: #000000"
+                                                        class="link-with-arrow">Register now
+                                                    </a></font>
+                                            </td>
+                                            <td valign="middle">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                    width="32" height="22" style="display: block" />
+                                            </td>
+
+                                        </tr>
+
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td height="20" style="line-height: 16px; vertical-align: middle">
+                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                    width="1" height="20" style="display: block; border: 0" border="0" />
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+        <tr></tr>
+        <tr></tr>
+        <tr></tr>
+        <tr></tr>
+    </tbody>
+    <!--  End of single event -->
+    </table>
+    </td>
+    </tr>
+    <!--  Event ends  -->
+    <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+        <tbody>
+            <tr>
+                <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                    <a name="eiel2857961">
+                        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                            width="1" height="0" style="display: block; border: 0" border="0" alt="" />
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td bgcolor="#ffffff" class="prefdark_bg">
+                    <table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0"
+                        align="center" class="prefdark_bg">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table width="100%" cellspacing="0" cellpadding="0" border="0" align="center">
+                                        <tbody>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left" style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 20px;
+																		color: #000000;
+																		text-decoration: none;
+																		font-weight: bold;
+																	" class="prefdark_text">
+                                                    <font style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 20px;
+																			color: #000000;
+																			text-decoration: none;
+																			font-weight: bold;
+																		">
+                                                        <a style="color: #000000; text-decoration: none"
+                                                            href="https://developer.hpe.com/skillup"
+                                                            target="_blank"><span style="color: #000000">Sign
+                                                                Up
+                                                                and
+                                                                Skill
+                                                                Up</span></a>
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="10" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="10" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left"
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000"
+                                                    class="prefdark_text">
+                                                    <font
+                                                        style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                                        Register for our upcoming technology
+                                                        talks or check
+                                                        out our on-demand training
+                                                        <ul style="padding-left: 0; margin-left: 25px">
+                                                            <li style="margin-left: 0; padding-top: 0px">
+                                                                <a style="color: #000000"
+                                                                    href="https://developer.hpe.com/campaign/munch-and-learn/"
+                                                                    target="_blank"><span style="color: #000000">Munch
+                                                                        &amp;
+                                                                        Learn
+                                                                        calendar</span></a>
+                                                            </li>
+                                                            <li style="margin-left: 0; padding-top: 0px">
+                                                                <a style="color: #000000"
+                                                                    href="https://developer.hpe.com/campaign/meetups/"
+                                                                    target="_blank"><span style="color: #000000">Meetups
+                                                                        calendar</span></a>
+                                                            </li>
+                                                            <li style="margin-left: 0; padding-top: 0px">
+                                                                <a style="color: #000000"
+                                                                    href="https://developer.hpe.com/campaign/get-real-with-ai-%E2%80%93-jam-series/"
+                                                                    target="_blank"><span style="color: #000000">Get
+                                                                        Real with
+                                                                        AI Jam
+                                                                        calendar</span></a>
+                                                            </li>
+                                                            <li style="margin-left: 0; padding-top: 0px">
+                                                                <a style="color: #000000"
+                                                                    href="https://developer.hpe.com/hackshack/workshops/"
+                                                                    target="_blank"><span
+                                                                        style="color: #000000">Workshops-on-Demand
+                                                                        catalog</span></a>
+                                                            </li>
+                                                            <li style="margin-left: 0; padding-top: 0px">
+                                                                <a style="color: #000000"
+                                                                    href="https://education.hpe.com/ww/en/training/marketing/digital-learner-landing.html"
+                                                                    target="_blank"><span style="color: #000000">HPE
+                                                                        Digital
+                                                                        Learner</span></a>
+                                                            </li>
+                                                        </ul>
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left">
+                                                    <table border="0" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						font-size: 16px;
+																						mso-line-height-rule: exactly;
+																						line-height: 22px;
+																						color: #000000;
+																						font-weight: bold;
+																					" class="prefdark_text arrow_cta">
+                                                                    <font style="
+																							font-family: arial;
+																							line-height: 1.1;
+																							font-size: 16px;
+																							mso-line-height-rule: exactly;
+																							line-height: 22px;
+																							color: #000000;
+																							font-weight: bold;
+																						"><a href="https://developer.hpe.com/skillup" target="_blank" style="color: #000000"
+                                                                            class="link-with-arrow">Register
+                                                                            now</a></font>
+                                                                </td>
+                                                                <td valign="middle">
+                                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                                        width="32" height="22" style="display: block" />
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td width="560" height="20"
+                                                    style="line-height: 0px; font-size: 0px; width: 560px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="20" alt="" style="display: block; border: 0" border="0" />
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+        <tbody>
+            <tr>
+                <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                    <a name="eiel2857962">
+                        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                            width="1" height="0" style="display: block; border: 0" border="0" alt="" />
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td bgcolor="#ffffff" class="prefdark_bg">
+                    <table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0"
+                        align="center" class="prefdark_bg">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table width="100%" cellspacing="0" cellpadding="0" border="0" align="center">
+                                        <tbody>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left" style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 20px;
+																		color: #000000;
+																		text-decoration: none;
+																		font-weight: bold;
+																	" class="prefdark_text">
+                                                    <font style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 20px;
+																			color: #000000;
+																			text-decoration: none;
+																			font-weight: bold;
+																		">
+                                                        <a style="color: #000000; text-decoration: none"
+                                                            href="https://www.youtube.com/playlist?list=PLtS6YX0YOX4fWMwKbp9blyI1GLdXlbWjY"
+                                                            target="_blank"><span style="color: #000000">HPE
+                                                                Developer YouTube
+                                                                playlist</span></a>
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="10" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="10" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left"
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000"
+                                                    class="prefdark_text">
+                                                    <font
+                                                        style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                                        Check out our newest webinar replay and explore the
+                                                        collection of HPE Developer Community videos on our
+                                                        YouTube
+                                                        playlist.
+                                                        <ul style="padding-left: 0; margin-left: 25px">
+                                                            <li style="margin-left: 0; padding-top: 0px">
+                                                                <a style="color: #000000"
+                                                                    href="https://www.youtube.com/watch?v=SwuV-u3U7ow"
+                                                                    target="_blank"><span style="color: #000000">
+                                                                        HPE Slingshot: Bringing Exascale Innovation to HPC and AI Networking
+                                                                    </span></a>
+                                                            </li>
+                                                        </ul>
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left">
+                                                    <table border="0" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						font-size: 16px;
+																						mso-line-height-rule: exactly;
+																						line-height: 22px;
+																						color: #000000;
+																						font-weight: bold;
+																					" class="prefdark_text arrow_cta">
+                                                                    <font style="
+																							font-family: arial;
+																							line-height: 1.1;
+																							font-size: 16px;
+																							mso-line-height-rule: exactly;
+																							line-height: 22px;
+																							color: #000000;
+																							font-weight: bold;
+																						"><a href="https://www.youtube.com/playlist?list=PLtS6YX0YOX4fWMwKbp9blyI1GLdXlbWjY"
+                                                                            target="_blank" style="color: #000000"
+                                                                            class="link-with-arrow">Explore
+                                                                            the playlist
+                                                                        </a></font>
+                                                                </td>
+                                                                <td valign="middle">
+                                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                                        width="32" height="22" style="display: block" />
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td width="560" height="20"
+                                                    style="line-height: 0px; font-size: 0px; width: 560px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="20" alt="" style="display: block; border: 0" border="0" />
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+        <tbody>
+            <tr>
+                <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                    <a name="eiel2857981">
+                        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                            width="1" height="0" style="display: block; border: 0" border="0" alt="" />
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td bgcolor="#ffffff" class="prefdark_bg">
+                    <table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0"
+                        align="center" class="prefdark_bg">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table width="100%" cellspacing="0" cellpadding="0" border="0" align="center">
+                                        <tbody>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left" style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 20px;
+																		color: #000000;
+																		text-decoration: none;
+																		font-weight: bold;
+																	" class="prefdark_text">
+                                                    <font style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 20px;
+																			color: #000000;
+																			text-decoration: none;
+																			font-weight: bold;
+																		">
+                                                        <a style="color: #000000; text-decoration: none"
+                                                            href="https://developer.hpe.com/blog/be-an-hpe-dev-blogger/"
+                                                            target="_blank"><span style="color: #000000">Be
+                                                                an HPE Developer
+                                                                blogger!</span></a>
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="10" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="10" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left"
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000"
+                                                    class="prefdark_text">
+                                                    <font
+                                                        style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                                        Contribute to our blog. Learn how
+                                                        it’s
+                                                        done here.
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left">
+                                                    <table border="0" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						font-size: 16px;
+																						mso-line-height-rule: exactly;
+																						line-height: 22px;
+																						color: #000000;
+																						font-weight: bold;
+																					" class="prefdark_text arrow_cta">
+                                                                    <font style="
+																							font-family: arial;
+																							line-height: 1.1;
+																							font-size: 16px;
+																							mso-line-height-rule: exactly;
+																							line-height: 22px;
+																							color: #000000;
+																							font-weight: bold;
+																						"><a href="https://developer.hpe.com/blog/be-an-hpe-dev-blogger/" target="_blank"
+                                                                            style="color: #000000"
+                                                                            class="link-with-arrow">Become
+                                                                            a contributor</a>
+                                                                    </font>
+                                                                </td>
+                                                                <td valign="middle">
+                                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                                        width="32" height="22" style="display: block" />
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td width="560" height="20"
+                                                    style="line-height: 0px; font-size: 0px; width: 560px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="20" alt="" style="display: block; border: 0" border="0" />
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+        <tbody>
+            <tr>
+                <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                    <a name="eiel2857963">
+                        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                            width="1" height="0" style="display: block; border: 0" border="0" alt="" />
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td bgcolor="#ffffff" class="prefdark_bg">
+                    <table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0"
+                        align="center" class="prefdark_bg">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table width="100%" cellspacing="0" cellpadding="0" border="0" align="center">
+                                        <tbody>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left" style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 20px;
+																		color: #000000;
+																		text-decoration: none;
+																		font-weight: bold;
+																	" class="prefdark_text">
+                                                    <font style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 20px;
+																			color: #000000;
+																			text-decoration: none;
+																			font-weight: bold;
+																		">
+                                                        <a style="color: #000000; text-decoration: none"
+                                                            href="https://developer.hpe.com/OSScontribute"
+                                                            target="_blank"><span style="color: #000000">Be
+                                                                an open source
+                                                                contributor!</span></a>
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="10" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="10" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left"
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000"
+                                                    class="prefdark_text">
+                                                    <font
+                                                        style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                                        Start contributing to open source
+                                                        projects.
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left">
+                                                    <table border="0" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						font-size: 16px;
+																						mso-line-height-rule: exactly;
+																						line-height: 22px;
+																						color: #000000;
+																						font-weight: bold;
+																					" class="prefdark_text arrow_cta">
+                                                                    <font style="
+																							font-family: arial;
+																							line-height: 1.1;
+																							font-size: 16px;
+																							mso-line-height-rule: exactly;
+																							line-height: 22px;
+																							color: #000000;
+																							font-weight: bold;
+																						"><a href="https://developer.hpe.com/OSScontribute" target="_blank" style="color: #000000"
+                                                                            class="link-with-arrow">Contribute
+                                                                            to open source</a>
+                                                                    </font>
+                                                                </td>
+                                                                <td valign="middle">
+                                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                                        width="32" height="22" style="display: block" />
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td width="560" height="20"
+                                                    style="line-height: 0px; font-size: 0px; width: 560px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="20" alt="" style="display: block; border: 0" border="0" />
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+        <tbody>
+            <tr>
+                <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                    <a name="eiel2857964">
+                        <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                            width="1" height="0" style="display: block; border: 0" border="0" alt="" />
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td bgcolor="#ffffff" class="prefdark_bg">
+                    <table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0"
+                        align="center" class="prefdark_bg">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table width="100%" cellspacing="0" cellpadding="0" border="0" align="center">
+                                        <tbody>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left" style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 20px;
+																		color: #000000;
+																		text-decoration: none;
+																		font-weight: bold;
+																	" class="prefdark_text">
+                                                    <font style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 20px;
+																			color: #000000;
+																			text-decoration: none;
+																			font-weight: bold;
+																		">
+                                                        <a style="color: #000000; text-decoration: none"
+                                                            href="https://developer.hpe.com/newsletter-archive"
+                                                            target="_blank"><span style="color: #000000">HPE
+                                                                Developer newsletter
+                                                                archive</span></a>
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="10" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="10" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left"
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000"
+                                                    class="prefdark_text">
+                                                    <font
+                                                        style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                                        Catch up on what you might have
+                                                        missed.
+                                                    </font>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height="20" style="line-height: 0px; font-size: 0px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left">
+                                                    <table border="0" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						font-size: 16px;
+																						mso-line-height-rule: exactly;
+																						line-height: 22px;
+																						color: #000000;
+																						font-weight: bold;
+																					" class="prefdark_text arrow_cta">
+                                                                    <font style="
+																							font-family: arial;
+																							line-height: 1.1;
+																							font-size: 16px;
+																							mso-line-height-rule: exactly;
+																							line-height: 22px;
+																							color: #000000;
+																							font-weight: bold;
+																						"><a href="https://developer.hpe.com/newsletter-archive" target="_blank" style="color: #000000"
+                                                                            class="link-with-arrow">Browse
+                                                                            the archive</a>
+                                                                    </font>
+                                                                </td>
+                                                                <td valign="middle">
+                                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                                        width="32" height="22" style="display: block" />
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td width="560" height="20"
+                                                    style="line-height: 0px; font-size: 0px; width: 560px">
+                                                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="20" alt="" style="display: block; border: 0"
+                                                        border="0" />
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                    <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="20" alt="" style="display: block; border: 0" border="0" />
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    </td>
+    </tr>
+    </tbody>
+</table>
+
+
+
+<table width="600" style="width: 600px" border="0" align="center" cellpadding="0" cellspacing="0" class="prefdark_bg">
+    <tbody>
+        <tr>
+            <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="20" style="display: block; border: 0" border="0" />
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+<table width="600" style="width: 600px" border="0" align="center" cellpadding="0" cellspacing="0" class="prefdark_bg">
+    <tbody>
+        <tr>
+            <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="20" style="display: block; border: 0" border="0" />
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table width="640" style="width: 640px" cellspacing="0" cellpadding="0" border="0" align="center">
+    <tbody>
+        <tr>
+            <td height="5" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="5" style="display: block; border: 0" border="0" alt="" />
+            </td>
+        </tr>
+        <tr>
+            <td height="1" width="20"
+                style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 20px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="20" height="1" style="display: block; border: 0" border="0" alt="" />
+            </td>
+            <td height="1" width="600" bgcolor="#cecece"
+                style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 600px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="600" height="1" style="display: block; border: 0" border="0" alt="" />
+            </td>
+            <td height="1" width="20"
+                style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 20px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="20" height="1" style="display: block; border: 0" border="0" alt="" />
+            </td>
+        </tr>
+        <tr>
+            <td height="5" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="5" style="display: block; border: 0" border="0" alt="" />
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table width="600" style="width: 600px" border="0" align="center" cellpadding="0" cellspacing="0">
+    <tbody>
+        <tr>
+            <td width="600" height="20" style="width: 600px">
+                <table width="600" style="width: 600px" border="0" cellspacing="0" cellpadding="0">
+                    <tbody>
+                        <tr>
+                            <td width="600" style="width: 600px">
+                                <table width="600" style="width: 600px" border="0" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td height="10" width="600"
+                                                style="line-height: 0px; font-size: 0px; width: 600px">
+                                                <span style="line-height: 0px; font-size: 0px; width: 600px"><img
+                                                        src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                        width="1" height="10" style="display: block; border: 0"
+                                                        border="0" /></span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 24px;
+																		font-weight: bold;
+																		color: #000000;
+																	" align="left" class="prefdark_text">
+                                                <font style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 24px;
+																			font-weight: bold;
+																			color: #d4d1d1;
+																		">
+                                                    Engage
+                                                </font>
+                                            </td>
+                                        </tr>
+                                        <tr bgcolor="#ffffff" class="prefdark_bg">
+                                            <td height="10" style="width: 600px; line-height: 0px; font-size: 0px"
+                                                bgcolor="#ffffff" class="prefdark_bg">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="10" alt="" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr bgcolor="#ffffff" class="prefdark_bg">
+                                            <td>
+                                                <table width="60" style="width: 60px" bgcolor="#01a982" border="0"
+                                                    cellspacing="0" cellpadding="0">
+                                                    <tr>
+                                                        <td bgcolor="#01a982" width="60" height="2"
+                                                            style="height: 2px; line-height: 0px; font-size: 0px; width: 60px">
+                                                            <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                                width="60" height="2" alt=""
+                                                                style="display: block; border: 0" border="0" />
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                        <tr bgcolor="#ffffff" class="prefdark_bg">
+                                            <td height="10" bgcolor="#ffffff" style="line-height: 0px; font-size: 0px"
+                                                class="prefdark_bg">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="10" alt="" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table width="600" style="width: 600px" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0" align="center"
+    class="prefdark_bg">
+    <tbody>
+        <tr>
+            <td>
+                <table width="569" style="width: 569px" border="0" cellspacing="0" cellpadding="0" bgcolor="#ffffff"
+                    class="prefdark_bg">
+                    <tbody>
+                        <tr>
+                            <td width="380" style="width: 380px" valign="top">
+                                <table cellspacing="0" cellpadding="0" border="0" align="left" width="380"
+                                    style="width: 100%">
+                                    <tbody>
+                                        <tr>
+                                            <td height="20" width="380"
+                                                style="line-height: 0px; font-size: 0px; width: 380px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="20" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="
+																		font-family: arial;
+																		line-height: 1.1;
+																		mso-line-height-rule: exactly;
+																		font-size: 20px;
+																		font-weight: bold;
+																		color: #000000;
+																	" align="left" class="prefdark_text">
+                                                <font style="
+																			font-family: arial;
+																			line-height: 1.1;
+																			mso-line-height-rule: exactly;
+																			font-size: 20px;
+																			font-weight: bold;
+																			color: #000000;
+																		">
+                                                </font>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td height="5" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="5" style="display: block; border: 0" border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000"
+                                                align="left" class="prefdark_text">
+                                                <font
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                                    <strong>Hewlett Packard Enterprise leads with
+                                                        enterprise and open source solutions with the
+                                                        expertise to help developers and
+                                                        customers innovate and solve problems.</strong>
+                                                </font>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td height="10" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="10" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000"
+                                                align="left" class="prefdark_text">
+                                                <font
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 16px; color: #000000">
+                                                    We're all developing something.
+                                                    <br />
+                                                    Come join us in making the future.
+                                                </font>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td height="10" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="10" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td height="10" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="10" alt="" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td height="16"
+                                                style="line-height: 16px; vertical-align: middle; font-size: 16px"
+                                                align="left" class="prefdark_text">
+                                                <table border="0" cellspacing="0" cellpadding="0">
+                                                    <tbody>
+                                                        <tr>
+                                                            <td style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						font-size: 16px;
+																						mso-line-height-rule: exactly;
+																						line-height: 22px;
+																						color: #000000;
+																						font-weight: bold;
+																					" class="prefdark_text arrow_cta">
+                                                                <font style="
+																							font-family: arial;
+																							line-height: 1.1;
+																							font-size: 16px;
+																							mso-line-height-rule: exactly;
+																							line-height: 22px;
+																							color: #000000;
+																							font-weight: bold;
+																						"><a href="https://developer.hpe.com/community" target="_blank" style="color: #000000"
+                                                                        class="link-with-arrow">Join us
+                                                                        today</a></font>
+                                                            </td>
+                                                            <td valign="middle">
+                                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/3a5f6f8d29141c084d1106657be89a8b1b4e4095d4a3d2fce0b80242ef5cb598.png"
+                                                                    width="32" height="22" style="display: block" />
+                                                            </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td height="20" style="line-height: 16px; vertical-align: middle">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="20" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table width="600" style="width: 600px" border="0" align="center" cellpadding="0" cellspacing="0" class="prefdark_bg">
+    <tbody>
+        <tr>
+            <td width="600" height="20" style="line-height: 0px; font-size: 0px; width: 600px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="20" style="display: block; border: 0" border="0" />
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table width="640" style="width: 640px" cellspacing="0" cellpadding="0" border="0" align="center">
+    <tbody>
+        <tr>
+            <td height="5" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="5" style="display: block; border: 0" border="0" alt="" />
+            </td>
+        </tr>
+        <tr>
+            <td height="1" width="20"
+                style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 20px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="20" height="1" style="display: block; border: 0" border="0" alt="" />
+            </td>
+            <td height="1" width="600" bgcolor="#cecece"
+                style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 600px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="600" height="1" style="display: block; border: 0" border="0" alt="" />
+            </td>
+            <td height="1" width="20"
+                style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px; width: 20px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="20" height="1" style="display: block; border: 0" border="0" alt="" />
+            </td>
+        </tr>
+        <tr>
+            <td height="5" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                    width="1" height="5" style="display: block; border: 0" border="0" alt="" />
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+    <tbody>
+        <tr>
+            <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                <a name="eiel2857975"><img
+                        src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="0" style="display: block; border: 0" border="0" alt="" /></a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+                    <tbody>
+                        <tr>
+                            <td>
+                                <table width="100%" cellspacing="0" cellpadding="0" border="0" align="center">
+                                    <tbody>
+                                        <tr>
+                                            <td height="20" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="20" alt="" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <table width="600" style="width: 600px" cellspacing="0" cellpadding="0"
+                                                    border="0" align="center">
+                                                    <tbody>
+                                                        <tr>
+                                                            <td width="142" style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						mso-line-height-rule: exactly;
+																						font-size: 15px;
+																						color: #757575;
+																						text-decoration: none;
+																						text-align: center;
+																						width: 142px;
+																					" class="prefdark_text">
+                                                                <b><a href="https://developer.hpe.com/" target="_blank"
+                                                                        style="text-decoration: none"><span
+                                                                            style="color: #757575">Design</span></a></b>
+                                                            </td>
+
+                                                            <td width="143" style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						mso-line-height-rule: exactly;
+																						font-size: 15px;
+																						color: #757575;
+																						text-decoration: none;
+																						text-align: center;
+																						width: 143px;
+																					" class="prefdark_text">
+                                                                <b><a href="https://developer.hpe.com/" target="_blank"
+                                                                        style="text-decoration: none"><span
+                                                                            style="color: #757575">Develop</span></a></b>
+                                                            </td>
+
+                                                            <td width="142" style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						mso-line-height-rule: exactly;
+																						font-size: 15px;
+																						color: #757575;
+																						text-decoration: none;
+																						text-align: center;
+																						width: 142px;
+																					" class="prefdark_text">
+                                                                <b><a href="https://developer.hpe.com/" target="_blank"
+                                                                        style="text-decoration: none"><span
+                                                                            style="color: #757575">Research</span></a></b>
+                                                            </td>
+
+                                                            <td width="143" style="
+																						font-family: arial;
+																						line-height: 1.1;
+																						mso-line-height-rule: exactly;
+																						font-size: 15px;
+																						color: #757575;
+																						text-decoration: none;
+																						text-align: center;
+																						width: 143px;
+																					" class="prefdark_text">
+                                                                <b><a href="https://developer.hpe.com/" target="_blank"
+                                                                        style="text-decoration: none"><span
+                                                                            style="color: #757575">Open
+                                                                            Source</span></a></b>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td height="20" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="20" alt="" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+    <tbody>
+        <tr>
+            <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                <a name="eiel2857978"><img
+                        src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="0" style="display: block; border: 0" border="0" alt="" /></a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+                    <tbody>
+                        <tr>
+                            <td>
+                                <table width="100%" cellspacing="0" cellpadding="0" border="0" align="left">
+                                    <tbody>
+                                        <tr>
+                                            <td height="20" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="20" alt="" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 13px; color: #000000"
+                                                align="left" class="prefdark_text">
+                                                <font
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 13px; color: #000000">
+                                                    <a href="https://developer.hpe.com/newsletter/dec-2026/"
+                                                        target="_blank" style="color: #000000">View in
+                                                        Browser</a>
+                                                </font>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td height="20" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="20" alt="" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 13px; color: #000000"
+                                                align="left" class="prefdark_text">
+                                                <font
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 13px; color: #000000">
+                                                    You received this email because you subscribed via
+                                                    the HPE Developer website or had it forwarded from
+                                                    someone who did. If
+                                                    you have not yet subscribed but would like to, you
+                                                    can do so
+                                                    <a style="color: #000000"
+                                                        href="https://developer.hpe.com/newsletter-signup"
+                                                        target="_blank"><span style="color: #000000">here</span></a>.
+                                                    <br />
+                                                    <br />
+                                                    We'll be sorry to see you go but you can
+                                                    <a style="color: #000000" href="<%asm_group_unsubscribe_raw_url%>"
+                                                        target="_blank"><span
+                                                            style="color: #000000">unsubscribe</span></a>
+                                                    instantly. You can also review your subscription
+                                                    settings with us
+                                                    <a style="color: #000000" href="<%asm_preferences_raw_url%>"
+                                                        target="_blank"><span style="color: #000000">on
+                                                            this page</span></a>.
+                                                    <br />
+                                                    <br />
+                                                    Learn more about the
+                                                    <a style="color: #000000"
+                                                        href="https://www.hpe.com/us/en/legal/privacy.html"
+                                                        target="_blank"><span style="color: #000000">HPE
+                                                            Privacy Policy</span></a>.
+                                                    <br />
+                                                    <br />
+                                                    HPE Developer and its accompanying resources are
+                                                    part of Hewlett Packard Enterprise, LP.
+                                                </font>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+    <tbody>
+        <tr>
+            <td height="0" style="line-height: 0px; font-size: 0px; padding: 0; margin: 0; max-height: 0px">
+                <a name="eiel2857977"><img
+                        src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                        width="1" height="0" style="display: block; border: 0" border="0" alt="" /></a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <table width="600" style="width: 600px" cellspacing="0" cellpadding="0" border="0" align="center">
+                    <tbody>
+                        <tr>
+                            <td>
+                                <table width="100%" cellspacing="0" cellpadding="0" border="0" align="left">
+                                    <tbody>
+                                        <tr>
+                                            <td height="20" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="20" alt="" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 13px; color: #000000"
+                                                align="left" class="prefdark_text"></td>
+                                        </tr>
+                                        <tr>
+                                            <td height="20" style="line-height: 0px; font-size: 0px">
+                                                <img src="https://d375w6nzl58bw0.cloudfront.net/uploads/90103d8500578bde903cf38cbd04b8de93a049140e2b74497bcd7057d3f479bb.gif"
+                                                    width="1" height="20" alt="" style="display: block; border: 0"
+                                                    border="0" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 13px; color: #000000"
+                                                align="left" class="prefdark_text">
+                                                <font
+                                                    style="font-family: arial; line-height: 1.1; mso-line-height-rule: exactly; font-size: 13px; color: #000000">
+                                                </font>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</td>
+</tr>
+</table>
+</body>
+
+
+
+
+  

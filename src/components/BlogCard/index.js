@@ -1,5 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
+import styled from 'styled-components';
 import {remark} from 'remark';
 import strip from 'strip-markdown';
 import { navigate } from 'gatsby';
@@ -183,16 +184,23 @@ export const FeaturedBlogCard = ({ node, ...rest }) => (
 
 FeaturedBlogCard.propTypes = BlogCard.propTypes;
 
+const SectionHeading = styled(Box)`
+  @media (max-width: 768px) {
+    padding-left: 0;
+    padding-right: 0;
+  }
+`;
+
 export const SectionHeader = ({ color, title, children }) => {
   return (
     <Box flex={false} margin="medium">
-      <Box pad={{ horizontal: 'medium', vertical: 'small' }}>
+      <SectionHeading pad={{ horizontal: 'medium', vertical: 'small' }}>
         {title && (
           <Heading margin="none" level="2">
             {title}
           </Heading>
         )}
-      </Box>
+      </SectionHeading>
       <Box
         border={{ side: 'top', color, size: 'small' }}
         pad={{ top: 'small' }}

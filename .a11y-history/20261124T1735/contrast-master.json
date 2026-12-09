@@ -1,0 +1,24 @@
+{
+  "skill": "contrast-master",
+  "scope": [
+    "src/components/Markdown/Markdown.js",
+    "src/pages/OSScontribute/index.js",
+    "content/osscontribute/osscontribute.md",
+    "src/templates/campaign.js"
+  ],
+  "findings": [
+    {
+      "rule": "CONTRAST-001",
+      "wcag": "1.4.11 AA",
+      "severity": "moderate",
+      "location": "src/components/Markdown/Markdown.js:81",
+      "summary": "Markdown table separators (#b1b9be and #d4d8db) have insufficient contrast against the hard-coded white table background to reliably distinguish rows.",
+      "fix": "When standardizing table borders, use a border color with at least 3:1 contrast against white; verify it against any other rendered table backgrounds.",
+      "evidence": "thead border-bottom: #b1b9be (~2.1:1); tbody borders: #d4d8db (~1.5:1); background: #ffffff",
+      "component": "StyledMarkdownTable"
+    }
+  ],
+  "notes": [
+    "The scoped table styles show no dark-background context; the OSS contribute table uses grey borders, and the campaign agenda table has no borders."
+  ]
+}

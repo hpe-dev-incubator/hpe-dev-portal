@@ -34,6 +34,7 @@ const Container = styled.div`
 
   @media (max-width: 768px) {
     gap: 32px;
+    padding: 0 32px;
   }
 `;
 
@@ -159,6 +160,11 @@ const Scroller = styled.div`
 
   &::-webkit-scrollbar {
     display: none;
+  }
+
+  @media (max-width: 768px) {
+    padding: 0 32px;
+    scroll-padding: 0 32px;
   }
 `;
 
