@@ -157,8 +157,6 @@ You can also validate HTTPS connectivity directly from Postman.
 5. Click Send.
 6. Examine the HTTP response.
 
-![Testing endpoints using postman](/img/test-api-end-points.png "Testing accessibility to API end-points using Postman (www.postman.com)")
-
 #### Expected results:
 
 * An HTTP response indicates that Postman successfully communicated with the server.
@@ -236,8 +234,6 @@ Save the following information from the menu "Personal API client created" in Fi
 | Client ID      | Identifies your API client            |
 | Client Secret  | Secret used to generate access tokens |
 
-
-
 **IMPORTANT:** Store your client secret securely because GreenLake does not retain it for later retrieval. If the Client secret is lost, you can only regenerate it afterward
 
 For detailed instructions, see [Creating a Personal API Client Authentication at HPE developer Greenlake section](https://developer.greenlake.hpe.com/docs/greenlake/guides/public/authentication/authentication#creating-a-personal-api-client).
@@ -250,26 +246,22 @@ Now that we have our API credentials, let's configure Postman.
 
 Postman 12.40.1 and later introduces an important enhancement that simplifies authentication when exploring HPE GreenLake REST APIs. HPE GreenLake uses the OAuth 2.0 Client Credentials flow, with access tokens valid up to 120 minutes. When an access token expires, Postman can automatically request a new token using the configured client credentials, eliminating the need for manual reauthentication.
 
-1. Create a Postman Environment for Greenlake APIs In Postman
-Navigate to Environments and create a new environment named DSCC API to explore HPE GreenLake Data Services Cloud Console (DSCC) APIs, as shown in Figure 6.
-
-   Postman environments provide a centralized location for storing and managing variables used in API requests, including authentication parameters such as:
-
+1. **Create a Postman Environment for Greenlake APIs In Postman**
+   Navigate to Environments and create a new environment named DSCC API to explore HPE GreenLake Data Services Cloud Console (DSCC) APIs, as shown in Figure 6.  Postman environments provide a centralized location for storing and managing variables used in API requests, including authentication parameters such as:
    * Access Token URL: The endpoint used to obtain an OAuth 2.0 access token.
    * Client ID: The unique identifier assigned to your API client.
    * Client Secret: The confidential credential used to authenticate your API client.
 
-   Postman also provides features to protect sensitive environment variables from accidental exposure.
-
-   As illustrated in Figure 6, the GlobalAPI-secret variable is protected by selecting the variable and enabling the Sensitive setting. This helps prevent the client secret from being displayed openly in the Postman interface.
-
-2. After the addition of three different variables that will be used for authentication, continue to populate the value into each of these variables using information gathered from the Greenlake personal API creation . Important Variables can be obfuscated using the secure option that is available by selecting the variables using the mouse and clicking on Secure button.
+2. **Configure Authentication Variables in Postman**
+   After creating the three authentication variables in the DSCC API environment, populate their values using the information obtained when creating your **HPE GreenLake Personal API Client.**
 
    | **Variables**          | **Contents**  |
    | ---------------------- | ------------- |
    | GlobalAPI-oauth2-token | Issuer URL    |
    | GlobalAPI-clientId     | Client ID     |
    | GlobalAPI-secret       | Client Secret |
+
+   **IMPORTANT:** Postman allows sensitive variables, such as the Client Secret, to be hidden from view. To protect a variable, select it using your mouse and click the **Secure** button. This obfuscates the variable's value, helping prevent accidental exposure of sensitive credentials.
 3. Inside the Postman, create the COLLECTIONS for GreenLake API data services exploration in the COLLECTIONS menu of the the Postman. 
 4. On the top level of this COLLECTIONS, you will create the Authorization which then will be inherited by any REST API that are allocated under this COLLECTIONS tree. The Authorization in Postman enables the creation of the Access Token and the embedding of these Token as Bearer for every REST API loaded up in this COLLECTIONS.
 5. Continue with the proper configuration
