@@ -75,7 +75,7 @@ For customers using X10000, the Greenlake Developer Portal provides API document
 2. **[File Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public):** Manage file shares, filesystems, and client access configurations.
 3. **[Object Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public):** Manage S3-compatible object storage buckets, users, groups, and access policies.
 
-In this blog series, we'll walk you through getting started with **GreenLake REST APIs** using **[Postman](https://www.postman.com)**&copy, a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
+In this blog series, we'll walk you through getting started with **GreenLake REST APIs** using **[Postman](https://www.postman.com)**&copy; , a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
 ### Step 1: Download and Install Postman
 
