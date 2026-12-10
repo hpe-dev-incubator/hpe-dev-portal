@@ -287,12 +287,10 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
 Instead of manually creating every individual API request, Postman can import API definitions of Greenlake services in OpenAPI JSON format. The HPE GreenLake Developer Portal provides documentation for three services relevant to X10000 and the link to download the Greenlake API definition in both json and yaml format.
 
-| **Name**          | **URL to download API definition**                                                                                                                                              |  **Capabilities**                                                                                                          |
+| **Name**          | **URL to download API definition**                                                                                                                                              |  **Capabilities**                                                                                                       |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Storage Fleet API | [Greenlake REST APIs for Storage Fleet](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/v1/storage-fleet-api)     | Discovering storage systems, retrieving system information, managing system settings , monitoring capacity and performance |
-| File Storage API  | [Greenlake REST APIs for Object Storage](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public/openapi/object-storage-latest/v1/object-storage-api) | Creating & managing buckets, storage user/groups, access policies, and managing bucket settings                            |
-
-\| 
+| Object Storage API  | [Greenlake REST APIs for Object Storage](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public/openapi/object-storage-latest/v1/object-storage-api) | Creating & managing buckets, storage user/groups, access policies, and managing bucket settings |                           | Fleet Storage API | [Greenlake REST APIs for File Storage](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api) | Creating, listing, updating file shares, file properties and managing filesystems |
 
 
 
