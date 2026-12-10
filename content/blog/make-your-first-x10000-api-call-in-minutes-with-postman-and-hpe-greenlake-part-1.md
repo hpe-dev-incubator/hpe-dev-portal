@@ -1,6 +1,5 @@
 ---
-title: Make Your First X10000 API Call in Minutes with Postman and HPE GreenLake
-  Part 1
+title: Make Your First DSCC X10000 API Call in Minutes with Postman Part 1
 date: 2026-12-11T14:47:00.000Z
 featuredBlog: false
 author: Ron Dharma
@@ -313,7 +312,7 @@ Repeat these steps for Storage Fleet, File Storage, and Object Storage.
 
 ![import json ](/img/import-the-json-definition-file-for-storage-fleet.png "Figure 12. Enable the import of Greenlake Storage Fleet API")
 
-
+![1st api call](/img/api-call-to-display-list-of-storage-type.png "Figure 13. First X10000 fleet storage API request for identifying deviceType for X10000 (deviceType7) ")
 
 **NOTE:** The documentation links above are confirmed, but the availability and exact location of downloadable OpenAPI JSON files have not been verified. If the portal doesn't offer a download, you can create the requests manually using the documented endpoints.
 
