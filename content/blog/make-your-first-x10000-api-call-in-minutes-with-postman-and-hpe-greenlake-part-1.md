@@ -284,15 +284,13 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
 ### Step 3. Download and Import the Greenlake Data Services REST API Definitions
 
-In this section, we will use the HPE GreenLake Storage Fleet REST API to perform a few simple API requests and discover whether HPE Alletra Storage MP X10000 systems are registered in our designated HPE GreenLake workspace. Rather than manually creating individual API requests, we will import the Storage Fleet OpenAPI specification into Postman and use the collection and authentication settings configured in the previous sections.
+In this section, we will use the HPE GreenLake Storage Fleet REST API to perform a few simple API requests and discover whether HPE Alletra Storage MP X10000 systems are registered in our designated HPE Greenlake workspace. Rather than manually creating individual API requests, we will import the Storage Fleet OpenAPI specification into Postman and use the collection and authentication settings configured in the previous sections.
 
 | **Name**           | **URL to download API definition**                                                                                                                                              | **Capabilities**                                                                                                           |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Storage Fleet API  | [Greenlake REST APIs for Storage Fleet](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/v1/storage-fleet-api)     | Discovering storage systems, retrieving system information, managing system settings , monitoring capacity and performance |
 | Object Storage API | [Greenlake REST APIs for Object Storage](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public/openapi/object-storage-latest/v1/object-storage-api) | Creating & managing buckets, storage user/groups, access policies, and managing bucket settings                            |
 | Fleet Storage API  | [Greenlake REST APIs for File Storage](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api)   | Creating, listing, updating file shares, file properties and managing filesystems                                          |
-
-
 
 For this blog posting, we are going to exercise a couple of simple API requests by using Greenlake REST API for Storage Fleet to discover the existence of X10000 in the designated workspace
 
@@ -306,24 +304,11 @@ For this blog posting, we are going to exercise a couple of simple API requests 
 
 In the previous section, we created a collection named **A HPE Greenlake API for Data Services** and configured OAuth 2.0 authentication using the client credentials grant. To reuse these authentication settings:
 
-* Expand the newly imported HPE Greenlake for Storage Fleet REST API collection.
-* Locate the folder named storage-fleet, which contains the imported API requests.
-* Left-click and drag the storage-fleet folder into the previously prepared A HPE GreenLake API for Data Services collection, as shown in Figure 13.
+* Expand the newly imported **HPE Greenlake for Storage Fleet REST API collection**.
+* Locate the folder named **storage-fleet**, which contains the imported API requests.
+* Left-click and drag the **storage-fleet folder** into the previously prepared **A HPE GreenLake API for Data Services collection**, as shown in **Figure 13**.
 * Allow approximately five seconds for Postman to complete the transfer.
-* Verify that the storage-fleet folder now appears under the prepared collection.
-
-
-
-Transfer the folder that contains the bundle of the Storage Fleet API named storage-fleet to the prepared collection such shown in Figure 13. Using the mouse migrate the folder storage-fleet by left clicking on the folder and drag this folder to the "A HPE Greenlake API for data services COLLECTION" that we have prepared in the above.
-
-* The transfer can take about up to 5 seconds and it will complete with storage-fleet folder under our prepared COLLECTION.
-* Once the folder is available under the prepared COLLECTION, access tokens from the client-credentials for the my workspace will be automatically inserted to the header of each REST API requests from the Storage Fleet API.
-
-
-
-
-
-Repeat these steps for Storage Fleet, File Storage, and Object Storage.
+* Verify that the **storage-fleet folder** now appears under the prepared collection.
 
 ![Importing REST API](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import button")
 
@@ -333,97 +318,19 @@ Repeat these steps for Storage Fleet, File Storage, and Object Storage.
 
 ![import json ](/img/import-the-json-definition-file-for-storage-fleet.png "Figure 12. Enable the import of Greenlake Storage Fleet API")
 
-
-
 ![](/img/transfer-folder-under-the-prepared-collection.png "Figure 13. Migrate the imported folder of Storage REST API bundle to the prepared collection")
 
+### Step 4. Execute your first API requests against X10000
 
 
-![found x10000](/img/discovery-of-x1000-in-my-workspace.png "Figure 14. Discover the X10000 inside my workspace using Greenlake storage fleet REST API")
 
-**NOTE:** The documentation links above are confirmed, but the availability and exact location of downloadable OpenAPI JSON files have not been verified. If the portal doesn't offer a download, you can create the requests manually using the documented endpoints.
+![display deviceType](/img/api-call-to-display-list-of-storage-type.png "Figure 14. Discover the all available storage types in by Greenlake Storage Fleet REST API")
 
-5. Configure Your Postman Environment
 
-Before executing requests, configure environment variables.
 
-Create a Postman environment named GreenLake-X10000.
+![display the X10000](/img/discovery-of-x1000-in-my-workspace.png "Figure 15.  Discover the X10000 inside my workspace using Greenlake Storage Fleet REST API")
 
-Variable	Example
 
-base_url	https://us-west.api.greenlake.hpe.com
-
-access_token	Your generated token
-
-system_id	Your X10000 system identifier
-
-HPE GreenLake provides regional API endpoints for US West, EU West, EU Central, and AP Northeast.
-
-Select the region associated with your GreenLake environment.
-
-6. Run Your First API Requests
-
-Let's verify that Postman can communicate with GreenLake.
-
-Test 1: Discover X10000 systems
-
-Create a new GET request in Postman:
-
-GET {{base_url}}/storage-fleet/v1alpha1/devtype7-storage-systems
-
-Set Authorization to Inherit auth from parent.
-
-Click Send.
-
-A successful response should return information about the X10000 systems accessible to your account.
-
-Identify the system ID and save it as the system_id environment variable.
-
-Test 2: List X10000 file shares
-
-Create another GET request:
-
-GET {{base_url}}/file-storage/v1alpha1/devtype7-storage-systems/{{system_id}}/file-shares
-
-Click Send.
-
-The response should contain the file shares accessible through the specified X10000 system.
-
-Test 3: List X10000 object storage buckets
-
-Create a third GET request:
-
-GET {{base_url}}/object-storage/v1/devtype7-storage-systems/{{system_id}}/buckets
-
-Click Send.
-
-The response should contain information about the buckets available on the selected X10000 system.
-
-These examples use read-only operations, making them a useful starting point before testing configuration changes. \[developer....ke.hpe.com], \[developer....ke.hpe.com], \[developer....ke.hpe.com]
-
-7. Authentication vs. Authorization
-
-Successfully obtaining an access token does not necessarily mean every API operation will be permitted.
-
-HPE GreenLake evaluates API permissions based on the roles assigned to the user who owns the API client.
-
-For example:
-
-API operation	Required permission
-
-List storage systems	storage-fleet.storage-system.read
-
-List file shares	file-storage.file-share.read
-
-Create file shares	file-storage.file-share.create
-
-List buckets	object-storage.bucket.read
-
-Create buckets	object-storage.bucket.create
-
-If an API request returns an authorization error, verify the user's assigned permissions.
-
-Also check workspace IP access rules, which can block requests even when the access token is valid. \[developer....ke.hpe.com], \[developer....ke.hpe.com], \[developer....ke.hpe.com], \[developer....ke.hpe.com]
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -488,7 +395,3 @@ Resources
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Editorial approach: This shorter version focuses on getting customers connected and running three read-only requests in Postman. It reserves detailed configuration, provisioning, and automation examples for the next three blogs, giving the series a clear progression without overwhelming first-time API users.
-
-```
-
-```
