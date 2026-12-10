@@ -311,7 +311,7 @@ Repeat these steps for Storage Fleet, File Storage, and Object Storage.
 
 ![select json file](/img/selecting-file-for-importing-json.png "Figure 11. Select the API definition for Greenlake Storage Fleet API")
 
-
+![import json ](/img/import-the-json-definition-file-for-storage-fleet.png "Figure 12. Enable the import of Greenlake Storage Fleet API")
 
 
 
