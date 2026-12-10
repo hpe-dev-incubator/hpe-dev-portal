@@ -298,12 +298,22 @@ For each service: Open its documentation page in the GreenLake Developer Portal.
 * Navigate to the [API reference for the Storage Fleet](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public) website.
 * Locate the [OpenAPI specification download](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/v1/storage-fleet-api) from the section that provides both json and yaml.
 * Download [the JSON specification](https://developer.greenlake.hpe.com/_bundle/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/@v1/storage-fleet-api.json?download).
-* Open Postman and select Import.
+* In Postman, click on the button to import the API definition.
 * Select the downloaded JSON file.
 * Follow the import prompts to generate the API collection.
 * Configure the collection to use your GreenLake Bearer token.
 
 Repeat these steps for Storage Fleet, File Storage, and Object Storage.
+
+![Importing REST API](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import button")
+
+![import file](/img/select-options-to-import-definition-file.png "Figure 10. Select option to load files for the API definition")
+
+![select json file](/img/selecting-file-for-importing-json.png "Figure 11. Select the API definition for Greenlake Storage Fleet API")
+
+
+
+
 
 **NOTE:** The documentation links above are confirmed, but the availability and exact location of downloadable OpenAPI JSON files have not been verified. If the portal doesn't offer a download, you can create the requests manually using the documented endpoints.
 
