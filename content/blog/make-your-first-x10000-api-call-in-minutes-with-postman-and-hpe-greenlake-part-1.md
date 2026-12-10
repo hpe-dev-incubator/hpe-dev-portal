@@ -292,15 +292,23 @@ Instead of manually creating every individual API request, Postman can import AP
 | Object Storage API | [Greenlake REST APIs for Object Storage](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public/openapi/object-storage-latest/v1/object-storage-api) | Creating & managing buckets, storage user/groups, access policies, and managing bucket settings                            |
 | Fleet Storage API  | [Greenlake REST APIs for File Storage](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api)   | Creating, listing, updating file shares, file properties and managing filesystems                                          |
 
-For each service: Open its documentation page in the GreenLake Developer Portal. For this blog posting, we are going to exercise the Greenlake REST API for Storage Fleet.
+
+
+For this blog posting, we are going to exercise a couple of simple API requests by using Greenlake REST API for Storage Fleet to discover the existence of X10000 in the designated workspace
 
 * Navigate to the [API reference for the Storage Fleet](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public) website.
 * Locate the [OpenAPI specification download](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/v1/storage-fleet-api) from the section that provides both json and yaml.
-* Download [the JSON specification](https://developer.greenlake.hpe.com/_bundle/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/@v1/storage-fleet-api.json?download).
-* In Postman, click on the button to import the API definition.
-* Select the downloaded JSON file.
-* Follow the import prompts to generate the API collection.
-* Configure the collection to use your GreenLake Bearer token.
+* Download [the JSON specification](https://developer.greenlake.hpe.com/_bundle/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/@v1/storage-fleet-api.json?download) into the a folder in your workstation.
+* In Postman, click on the button to import the API definition as shown in Figure 9. 
+* Select the downloaded JSON file using the files option from import as shown in Figure 10 and Figure 11.
+* Follow the import prompts to generate the API collection from the Storage Fleet API such as shown in Figure 12 to stage the newly imported HPE GreenLake For Storage Fleet REST APIs collection into the COLLECTIONS pane as shown in Figure 13.
+* Transfer the folder that contains the bundle of the Storage Fleet API named storage-fleet to the prepared collection such shown in Figure 13. Using the mouse migrate the folder storage-fleet by left clicking on the folder and drag this folder to the "A HPE Greenlake API for data services COLLECTION" that we have prepared in the above.
+* The transfer can take about up to 5 seconds and it will complete with storage-fleet folder under our prepared COLLECTION.
+* Once the folder is available under the prepared COLLECTION, access tokens from the client-credentials for the my workspace will be automatically inserted to the header of each REST API requests from the Storage Fleet API.
+
+
+
+
 
 Repeat these steps for Storage Fleet, File Storage, and Object Storage.
 
@@ -308,11 +316,15 @@ Repeat these steps for Storage Fleet, File Storage, and Object Storage.
 
 ![import file](/img/select-options-to-import-definition-file.png "Figure 10. Select option to load files for the API definition")
 
-![select json file](/img/selecting-file-for-importing-json.png "Figure 11. Select the API definition for Greenlake Storage Fleet API")
+![select json file](/img/selecting-file-for-importing-json.png "Figure 11. Select the API definition json file for Greenlake Storage Fleet API")
 
 ![import json ](/img/import-the-json-definition-file-for-storage-fleet.png "Figure 12. Enable the import of Greenlake Storage Fleet API")
 
-![1st api call](/img/api-call-to-display-list-of-storage-type.png "Figure 13. First X10000 fleet storage API request for identifying deviceType for X10000 (deviceType7) ")
+
+
+![](/img/transfer-folder-under-the-prepared-collection.png "Figure 13. Migrate the imported folder of Storage REST API bundle to the prepared collection")
+
+
 
 ![found x10000](/img/discovery-of-x1000-in-my-workspace.png "Figure 14. Discover the X10000 inside my workspace using Greenlake storage fleet REST API")
 
