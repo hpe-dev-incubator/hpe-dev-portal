@@ -6,6 +6,9 @@ author: Ron Dharma
 authorimage: /img/face-portrait.bmp
 thumbnailimage: /img/x10000-functions.png
 disable: false
+tags:
+  - hpe-greenlake-api
+  - hpe-alletra-x10000
 ---
 <style>
 table {
