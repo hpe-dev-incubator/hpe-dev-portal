@@ -263,7 +263,7 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
    **IMPORTANT:** Postman allows sensitive variables, such as the Client Secret, to be hidden from view. To protect a variable, select it using your mouse and click the **Secure** button. This obfuscates the variable's value, helping prevent accidental exposure of sensitive credentials.
 3. **Create the COLLECTIONS for GreenLake API data services exploration** 
-   In the COLLECTIONS menu of the the Postman, create the collection (**A Greenlake API for data services**) in the COLLECTIONS field (top left) as shown in Figure 7. In the Authorization menu, populate the fields required for OAuth2.0 access token facility using the grant type of Client Credentials. For simple operation of Greenlake API exploration, enable the Auto-Refresh Token button to automatically refresh the expired Access Token. Please enter the following parameters in the Authorization menu as shown in Figure 7.
+   In the COLLECTIONS menu of the the Postman, create the collection (**A Greenlake API for data services**) in the COLLECTIONS field (top left) as shown in Figure 7. In the Authorization menu, populate the fields required for OAuth2.0 access token facility using the grant type of Client Credentials. Please enter the following parameters in the Authorization menu as shown in Figure 7.
 
    | **Variables**             | **Contents**                            |
    | ------------------------- | --------------------------------------- |
@@ -276,12 +276,10 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
    | Client ID                 | variable: {{GlobalAPI-clientId}}        |
    | Client Secret             | variable: {{GlobalAPI-secret}}          |
    | Client Authentication     | select: Send client credentials in body |
-4. On the top level of this COLLECTIONS, you will create the Authorization which then will be inherited by any REST API that are allocated under this COLLECTIONS tree. The Authorization in Postman enables the creation of the Access Token and the embedding of these Token as Bearer for every REST API loaded up in this COLLECTIONS.
-5. Continue with the proper configuration
-6. Click Actions > Generate access token.
-7. Enter your client secret.
-8. Click Generate access token.
-9. Copy the token.
+4. **Generate new access token and enable auto-refresh token** 
+   After parameters are populated, click on the Get new access token button at the bottom of this authorization menu as shown in Figure 8. The Token field will be populated with AccessToken which contains the JWT for authentication that will be embedded in all of REST API https request header using prefix Bearer. The field underneath the AccessToken contains the JWT that will be automatically embedded with all of the REST API HTTPs. Enable the auto-refresh Token to automatically obtain the AccessToken when it expires.
+
+
 
 
 
