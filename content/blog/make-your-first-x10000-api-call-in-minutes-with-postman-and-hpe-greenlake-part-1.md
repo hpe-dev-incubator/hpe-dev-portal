@@ -284,7 +284,7 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
 ### Step 3. Download and Import the Greenlake Data Services REST API Definitions
 
-Instead of manually creating every individual API request, Postman can import API definitions of Greenlake services in OpenAPI JSON format. The HPE GreenLake Developer Portal provides documentation for three services relevant to X10000 and the link to download the Greenlake API definition in both json and yaml format.
+In this section, we will use the HPE GreenLake Storage Fleet REST API to perform a few simple API requests and discover whether HPE Alletra Storage MP X10000 systems are registered in our designated HPE GreenLake workspace. Rather than manually creating individual API requests, we will import the Storage Fleet OpenAPI specification into Postman and use the collection and authentication settings configured in the previous sections.
 
 | **Name**           | **URL to download API definition**                                                                                                                                              | **Capabilities**                                                                                                           |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -297,12 +297,25 @@ Instead of manually creating every individual API request, Postman can import AP
 For this blog posting, we are going to exercise a couple of simple API requests by using Greenlake REST API for Storage Fleet to discover the existence of X10000 in the designated workspace
 
 * Navigate to the [API reference for the Storage Fleet](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public) website.
-* Locate the [OpenAPI specification download](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/v1/storage-fleet-api) from the section that provides both json and yaml.
-* Download [the JSON specification](https://developer.greenlake.hpe.com/_bundle/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/@v1/storage-fleet-api.json?download) into the a folder in your workstation.
-* In Postman, click on the button to import the API definition as shown in Figure 9. 
-* Select the downloaded JSON file using the files option from import as shown in Figure 10 and Figure 11.
-* Follow the import prompts to generate the API collection from the Storage Fleet API such as shown in Figure 12 to stage the newly imported HPE GreenLake For Storage Fleet REST APIs collection into the COLLECTIONS pane as shown in Figure 13.
-* Transfer the folder that contains the bundle of the Storage Fleet API named storage-fleet to the prepared collection such shown in Figure 13. Using the mouse migrate the folder storage-fleet by left clicking on the folder and drag this folder to the "A HPE Greenlake API for data services COLLECTION" that we have prepared in the above.
+* Locate the [OpenAPI specification download](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/v1/storage-fleet-api) section, which provides API definitions in both JSON and YAML formats.
+* Download [the JSON specification](https://developer.greenlake.hpe.com/_bundle/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/@v1/storage-fleet-api.json?download) and save it to a folder on your workstation.
+* Open Postman and click the import button, as shown in **Figure 9.** 
+* Select Files and browse to the downloaded JSON specification, as illustrated in in **Figure 10** and **Figure 11**.
+* Follow the import prompts to generate a Postman collection containing the Storage Fleet REST API requests, as shown in **Figure 12**. 
+* Once the import is complete, the newly generated HPE GreenLake for Storage Fleet REST APIs collection will appear in the COLLECTIONS pane, as illustrated in **Figure 13**.
+
+In the previous section, we created a collection named **A HPE Greenlake API for Data Services** and configured OAuth 2.0 authentication using the client credentials grant. To reuse these authentication settings:
+
+* Expand the newly imported HPE Greenlake for Storage Fleet REST API collection.
+* Locate the folder named storage-fleet, which contains the imported API requests.
+* Left-click and drag the storage-fleet folder into the previously prepared A HPE GreenLake API for Data Services collection, as shown in Figure 13.
+* Allow approximately five seconds for Postman to complete the transfer.
+* Verify that the storage-fleet folder now appears under the prepared collection.
+
+
+
+Transfer the folder that contains the bundle of the Storage Fleet API named storage-fleet to the prepared collection such shown in Figure 13. Using the mouse migrate the folder storage-fleet by left clicking on the folder and drag this folder to the "A HPE Greenlake API for data services COLLECTION" that we have prepared in the above.
+
 * The transfer can take about up to 5 seconds and it will complete with storage-fleet folder under our prepared COLLECTION.
 * Once the folder is available under the prepared COLLECTION, access tokens from the client-credentials for the my workspace will be automatically inserted to the header of each REST API requests from the Storage Fleet API.
 
