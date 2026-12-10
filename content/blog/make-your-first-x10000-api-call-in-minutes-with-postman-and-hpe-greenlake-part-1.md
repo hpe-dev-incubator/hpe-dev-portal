@@ -314,6 +314,8 @@ Repeat these steps for Storage Fleet, File Storage, and Object Storage.
 
 ![1st api call](/img/api-call-to-display-list-of-storage-type.png "Figure 13. First X10000 fleet storage API request for identifying deviceType for X10000 (deviceType7) ")
 
+![found x10000](/img/discovery-of-x1000-in-my-workspace.png "Figure 14. Discover the X10000 inside my workspace using Greenlake storage fleet REST API")
+
 **NOTE:** The documentation links above are confirmed, but the availability and exact location of downloadable OpenAPI JSON files have not been verified. If the portal doesn't offer a download, you can create the requests manually using the documented endpoints.
 
 5. Configure Your Postman Environment
