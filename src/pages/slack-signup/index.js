@@ -1,21 +1,93 @@
 import React, { useState, useContext } from 'react';
-// import '../../css/style.css';
 import Swal from 'sweetalert2';
-import { Box, Image, Button, TextInput, Text } from 'grommet';
+import { Button, TextInput } from 'grommet';
 import PropTypes from 'prop-types';
 import { graphql } from 'gatsby';
+import styled from 'styled-components';
 import { Layout, SEO } from '../../components';
+import {
+  SignupSection,
+  SignupGrid,
+  SignupIntro,
+  SignupEyebrow,
+  SignupHeading,
+  SignupForm,
+} from '../../components/SignupPage/styles';
 import { AppContext } from '../../providers/AppProvider';
 
-const image = '/images/hero-pic2.png';
-const buttonStyle = {
-  backgroundColor: '#dcdcdc',
-  borderRadius: '100px',
-  align: 'center',
-  height: '50px',
-  fontSize: '15px',
-  fontFamily: 'sans-serif',
-};
+const SlackForm = styled(SignupForm)`
+  max-width: 520px;
+
+  form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  form > div {
+    width: 100%;
+  }
+`;
+
+const SlackVisual = styled.div`
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+`;
+
+const CommunityPhoto = styled.img`
+  display: block;
+  width: 100%;
+  aspect-ratio: 464 / 310;
+  object-fit: cover;
+`;
+
+const SlackIdentity = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #292d3a;
+  font-size: 18px;
+  font-weight: 500;
+
+  img {
+    width: 40px;
+    height: 40px;
+    flex: none;
+  }
+`;
+
+const CommunityStats = styled.ul`
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 20px 24px;
+    background: #f7f7f7;
+    color: #292d3a;
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 500;
+  }
+
+  @media (max-width: 767px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 32px;
+  }
+`;
+
 export default function Slacksignup() {
   const slackInviteApi = `${process.env.GATSBY_WORKSHOPCHALLENGE_API_ENDPOINT}/api/slack/invite`;
   const { user: userDetails } = useContext(AppContext);
@@ -84,105 +156,70 @@ export default function Slacksignup() {
     setEmail(event.target.value);
   };
   return (
-    <Layout>
+    <Layout fullWidth>
       <SEO title="Slack-signup" />
-      <Box direction="row-responsive" pad="xlarge" gap="xlarge" align="center">
-        <Box>
-          <Box style={{ marginTop: '-30px' }}>
-            <Text size="xlarge" style={{ margingTop: '-10px', color: 'grey' }}>
-              Sign up for
-            </Text>
-            <h1
-              style={{
-                fontFamily: 'sans-serif',
-                color: '#220',
-                fontWeight: 550,
-                letterSpacing: '0.5px',
-                fontSize: '63px',
-                lineHeight: '5rem',
-              }}
-            >
-              HPE Developer Community <br /> Slack
-            </h1>
-            <Image
-              style={{
-                height: '80px',
-                width: '100px',
-                float: 'right',
-                marginTop: '-120px',
-                marginLeft: '170px',
-              }}
-              src="/img/community/slack.svg"
-              alt="slack logo"
-            />
-            <p style={{ fontWeight: 400, fontSize: '22px' }}>
-
-              <b>Unlock Your Developer Potential with the HPE Developer Community Slack!</b><br /><br />
-              Join a vibrant, dynamic space where innovation, collaboration, and learning thrive! The HPE Developer Community Slack workspace is your go-to hub for connecting with fellow developers, sharing ideas, and staying ahead of the latest technologies. <br />
-              <br />
-
-              Don’t miss out on the power of community. Get involved today and elevate your development journey!
+      <SignupSection>
+        <SignupGrid>
+          <SignupIntro>
+            <SignupEyebrow>Sign up for</SignupEyebrow>
+            <SignupHeading>HPE Developer Community Slack</SignupHeading>
+            <p>
+              <strong>
+                Unlock your developer potential with the HPE Developer Community
+                Slack!
+              </strong>
             </p>
-          </Box>
-          <Text size="large">Email</Text>
-          <form className="form" id="join-form" onSubmit={onsubmit}>
-            <Box align="center" border={{ side: 'bottom', size: 'small' }}>
-              <TextInput
-                type="email"
-                placeholder="example@my.com"
-                value={email}
-                name="email"
-                onChange={handleChange}
-                style={{ position: 'relative', marginLeft: '-10px' }}
-                required
-                plain
-              />
-            </Box>
-            <br />
-            <Button
-              label="Join us on Slack"
-              primary
-              reverse
-              type="submit"
-              onSubmit={onsubmit}
-              icon={
-            <Image
-              style={{
-                height: '20px',
-                width: '25px',
-                float: 'right',
-              }}
-              src="/img/community/slack.svg"
-              alt="slack logo"
+            <p>
+              Join a vibrant, dynamic space where innovation, collaboration, and
+              learning thrive! The HPE Developer Community Slack workspace is
+              your go-to hub for connecting with fellow developers, sharing
+              ideas, and staying ahead of the latest technologies.
+            </p>
+            <p>
+              Don’t miss out on the power of community. Get involved today and
+              elevate your development journey!
+            </p>
+            <SlackForm>
+              <form id="join-form" onSubmit={onsubmit}>
+                <div>
+                  <label htmlFor="slack-email">Email *</label>
+                  <TextInput
+                    id="slack-email"
+                    type="email"
+                    placeholder="example@my.com"
+                    value={email}
+                    name="email"
+                    autoComplete="email"
+                    onChange={handleChange}
+                    required
+                  />
+                </div>
+                <Button
+                  label="Join us on Slack"
+                  primary
+                  size="large"
+                  type="submit"
+                />
+              </form>
+            </SlackForm>
+          </SignupIntro>
+          <SlackVisual>
+            <CommunityPhoto
+              src="/images/hero-pic2.png"
+              alt="Developers working together at their computers"
             />
-              }
-              style={{
-                backgroundColor: '#ffffff',
-                border: '1px solid #0cb135',
-                borderRadius: '200px',
-                color: '#000200',
-                width: '250px',
-                position: 'relative',
-                height: '40px',
-              }}
-            />
-          </form>
-        </Box>
-        <Box align="center">
-          <Image src={image} alt="hpedev logo" />
-        </Box>
-      </Box>
-      <Box
-        direction="row-responsive"
-        pad="xlarge"
-        gap="medium"
-        align="center"
-        style={{ marginTop: '-120px' }}
-      >
-        <Button label="50+ Channels" style={buttonStyle} />
-        <Button label="Over 9,000 members" style={buttonStyle} />
-        <Button label="8 Years+ Community" style={buttonStyle} />
-      </Box>
+            <SlackIdentity>
+              <img src="/img/community/slack.svg" alt="" />
+              <span>HPE Developer Community on Slack</span>
+            </SlackIdentity>
+          </SlackVisual>
+        </SignupGrid>
+        <CommunityStats aria-label="Community at a glance">
+          <li>50+ Channels</li>
+          <li>Over 9,000 members</li>
+          <li>8 Years+ Community</li>
+        </CommunityStats>
+      </SignupSection>
     </Layout>
   );
 }
