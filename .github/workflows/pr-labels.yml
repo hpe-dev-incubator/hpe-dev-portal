@@ -1,7 +1,7 @@
 name: Label pull requests
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize, edited]
 
 permissions:
@@ -13,6 +13,8 @@ concurrency:
 
 jobs:
   label:
+    # Fork PRs get a read-only token under pull_request, so only label same-repo branches.
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - name: Update target and work-type labels
