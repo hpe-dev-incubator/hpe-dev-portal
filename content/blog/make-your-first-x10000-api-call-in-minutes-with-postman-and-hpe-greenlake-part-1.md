@@ -268,19 +268,10 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 **Figure 3:** Create Personal API Client
 7. Click Create personal API client as shown in Figure 4.
 
-
-
-
-
 ![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 4. Setup the name and the service to create personal API client")
 
 **Figure 4:** Setup the name and the service to create personal API client
-
-![ClientID and Secret](/img/generate-access-token-using-clientid-and-secret.png "Figure 5. Obtaining the cientID and client Secret")
-
-**Figure 5:** Obtaining the cientID and client Secret
-
-Save the following information from the menu "Personal API client created" in Figure 5.
+Save the following information from the menu "Personal API client created" in **Figure 5**.
 
 | **Credential** | **Description**                       |
 | -------------- | ------------------------------------- |
@@ -290,9 +281,13 @@ Save the following information from the menu "Personal API client created" in Fi
 
 **IMPORTANT:** Store your client secret securely because Greenlake does not retain it for later retrieval. If the Client secret is lost, you can only regenerate it afterward.
 
+![ClientID and Secret](/img/generate-access-token-using-clientid-and-secret.png "Figure 5. Obtaining the cientID and client Secret")
+
+**Figure 5:** Obtaining the cientID and client Secret
+
 For detailed instructions, see [Creating a Personal API Client Authentication at HPE developer Greenlake section](https://developer.greenlake.hpe.com/docs/greenlake/guides/public/authentication/authentication#creating-a-personal-api-client).
 
-Now that we have our API credentials, let's configure my favorite tool to explore Greenlake API for X10000 using Postman.
+Now that we have our API credentials, let's configure Postman to explore Greenlake Storage Fleet REST API for X10000.
 
 ### Step 2. Configure the Oauth 2.0 authentication with automatic refresh
 
