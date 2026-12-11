@@ -236,36 +236,41 @@ Before getting started, you'll need:
 
 * An active Greenlake cloud user account.
 * Access to an Greenlake workspace with the required storage services.
-* Appropriate administrator permissions associated with your username and password as shown in Figure 1. which consist of:
+* Appropriate administrator permissions associated with your username and password as shown in **Figure 1**. which consist of:
 
   * Data Ops Manager Administrator
   * Data Services Administrator
-* An HPE Alletra Storage MP X10000 system registered and accessible through GreenLake.
-* Latest version for the Postman (12.40.1 or later)
 
 ![Required ACL](/img/greenlake-role-assignments.png "Figure 1. The required permissions to perform all of REST API request")
 
 **Figure 1:** The required permissions to perform all of REST API request
+
+* An HPE Alletra Storage MP X10000 system registered and accessible through GreenLake.
+* Latest version for the Postman (12.40.1 or later)
 
 ### Step 1. Create Your GreenLake API Client
 
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
 
 1. Sign in to Greenlake  using the username and password of administrator account.
-2. Open the Global navigation menu (top left of the Greenlake main menu as shown in Figure 2.
-3. Navigate to IAM & administration > API access as shown in Figure 2.
-4. Click on Create personal API client button as shown in Figure 2.
-5. Enter a name, such as X10000-Postman as shown in Figure 3.
-6. Select Greenlake platform and most services, where applicable as shown in Figure 3.
-7. Click Create personal API client as shown in Figure 4.
+2. Open the Global navigation menu (top left of the Greenlake main menu as shown in **Figure 2**.
+3. Navigate to IAM & administration > API access as shown in **Figure 2**.
+4. Click on Create personal API client button as shown in **Figure 2**.
 
 ![Accessing Greenlake API](/img/slecting-api-access.png "Figure 2. Accessing Greenlake API from the Greenlake main menu (top left)")
 
 **Figure 2:** Accessing Greenlake API from the Greenlake main menu (top left) 
+5. Enter a name, such as X10000-Postman as shown in **Figure 3**.
+6. Select Greenlake platform and most services, where applicable as shown in **Figure 3**.
 
 ![Create personal API client](/img/create-personal-api-client.png "Figure 3. Create personal API client")
 
 **Figure 3:** Create Personal API Client
+7. Click Create personal API client as shown in Figure 4.
+
+
+
+
 
 ![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 4. Setup the name and the service to create personal API client")
 
@@ -416,6 +421,7 @@ An HPE GreenLake workspace can contain multiple storage platforms. In this secti
 #### 4.2  Discover X10000 Systems in Your Workspace
 
 Now that we have identified the device type associated with X10000, we can query the Storage Fleet inventory to discover registered X10000 systems.
+
 1. In the same COLLECTIONS pane, locate and select the following REST API request: 
    `GET /storage-fleet/v1/storage-systems`.
 2. The request opens in Postman's main pane. Select the Params tab to display the available query parameters.
