@@ -328,9 +328,15 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
 ![Collections and environments](/img/create-collections-and-environments-in-postman.png "Figure 6. Creating Collections and Environments for X10000")
 
+**Figure 6:** Creating Collections and Environments for X10000
+
 ![Collections and authorization](/img/postman-prepare-for-access-token.png "Figure 7. Creation of the OAuth2 access token using Client Credentials")
 
+**Figure 7:** Creation of the OAuth2 access token using Client Credentials
+
 ![Access Token generation](/img/postman-generate-access-token-with-enable-refresh.png "Figure 8. Generate access token and enable automatic refresh token")
+
+**Figure 8:** Generate access token and enable automatic refresh token
 
 ### Step 3. Download and Import the Greenlake Data Services REST API Definitions
 
@@ -366,13 +372,23 @@ By moving the storage-fleet folder into our previously configured collection, we
 
 ![Importing REST API](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import button")
 
+**Figure 9:** Click on the import button
+
 ![import file](/img/select-options-to-import-definition-file.png "Figure 10. Select option to load files for the API definition")
+
+**Figure 10:** Select option to load files for the API definition
 
 ![select json file](/img/selecting-file-for-importing-json.png "Figure 11. Select the API definition json file for Greenlake Storage Fleet API")
 
+**Figure 11:** Select the API definition json file for Greenlake Storage Fleet API
+
 ![import json ](/img/import-the-json-definition-file-for-storage-fleet.png "Figure 12. Enable the import of Greenlake Storage Fleet API")
 
+**Figure 12:** Enable the import of Greenlake Storage Fleet API
+
 ![](/img/transfer-folder-under-the-prepared-collection.png "Figure 13. Migrate the imported folder of Storage REST API bundle to the prepared collection")
+
+**Figure 13:** Migrate the imported folder of Storage REST API bundle to the prepared collection
 
 ### Step 4. Execute your first API requests against X10000
 
@@ -420,7 +436,11 @@ In our example, the response returned one HPE Alletra Storage MP X10000 system, 
 
 ![display deviceType](/img/api-call-to-display-list-of-storage-type.png "Figure 14. Discover the all available storage types in by Greenlake Storage Fleet REST API")
 
-![display the X10000](/img/discovery-of-x1000-in-my-workspace.png "Figure 15.  Discover the X10000 inside my workspace using Greenlake Storage Fleet REST API")
+**Figure 14.** Discover the all available storage types in by Greenlake Storage Fleet REST API
+
+![display the X10000](/img/discovery-of-x1000-in-my-workspace.png "Figure 15. Discover the X10000 inside my workspace using Greenlake Storage Fleet REST API")
+
+**Figure 15.** Discover the X10000 inside my workspace using Greenlake Storage Fleet REST API
 
 ## What have we accomplished?
 
