@@ -56,6 +56,11 @@ ul li{
  font-size:27px;
 }
 
+/* Make hyperlinks match surrounding text */
+a {
+    font-size: inherit;
+    line-height: inherit;
+}
 </style>
 
 ## Part 1: Authentication and Your First HPE Alletra Storage MP X10000 API Calls
