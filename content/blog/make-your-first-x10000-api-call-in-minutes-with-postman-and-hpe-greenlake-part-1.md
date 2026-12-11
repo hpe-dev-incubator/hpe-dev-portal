@@ -245,13 +245,6 @@ Before getting started, you'll need:
 
 **Figure 1:** The required permissions to perform all of REST API request
 
-<figure>
-  <img src="/img/greenlake-role-assignments.png" alt="GreenLake role assignments">
-  <figcaption>Figure 1: GreenLake API authentication using Postman.</figcaption>
-</figure>
-
-
-
 * An HPE Alletra Storage MP X10000 system registered and accessible through GreenLake.
 * Latest version for the Postman (12.40.1 or later)
 
