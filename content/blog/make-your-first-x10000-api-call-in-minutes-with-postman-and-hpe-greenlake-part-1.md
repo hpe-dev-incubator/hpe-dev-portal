@@ -294,7 +294,7 @@ Now that we have our API credentials, let's configure Postman to explore Greenla
 Postman 12.40.1 and later introduces an important enhancement that simplifies authentication when exploring HPE GreenLake REST APIs. HPE GreenLake uses the OAuth 2.0 Client Credentials flow, with access tokens valid up to 120 minutes. When an access token expires, Postman can automatically request a new token using the configured client credentials, eliminating the need for manual reauthentication.
 
 1. **Create a Postman Environment for Greenlake APIs In Postman**
-   Navigate to Environments and create a new environment named DSCC API to explore HPE GreenLake Data Services Cloud Console (DSCC) APIs, as shown in Figure 6.  Postman environments provide a centralized location for storing and managing variables used in API requests, including authentication parameters such as:
+   Navigate to Environments and create a new environment named DSCC API to explore HPE GreenLake Data Services Cloud Console (DSCC) APIs, as shown in **Figure 6**.  Postman environments provide a centralized location for storing and managing variables used in API requests, including authentication parameters such as:
 
    * **Access Token Issuer URL:** The endpoint used to obtain an OAuth 2.0 access token.
    * **Client ID:** The unique identifier assigned to your API client.
@@ -309,6 +309,11 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
    | GlobalAPI-secret       | Client Secret |
 
    **IMPORTANT:** Postman allows sensitive variables, such as the Client Secret, to be hidden from view. To protect a variable, select it using your mouse and click the **Secure** button. This obfuscates the variable's value, helping prevent accidental exposure of sensitive credentials.
+
+![Collections and environments](/img/create-collections-and-environments-in-postman.png "Figure 6. Creating Collections and Environments for X10000")
+
+
+**Figure 6:** Creating Collections and Environments for X10000
 3. **Create the COLLECTIONS for GreenLake API data services exploration** 
    In Postman, navigate to the Collections menu in the upper-left corner and create a new collection named (**A HPE Greenlake API for data services**) in the COLLECTIONS field (top left) as shown in **Figure 7**. Select the collection to display the Authorization tab in the middle menu, populate the fields required for OAuth 2.0 access token facility using the grant type of Client Credentials using the following parameters in the Authorization menu as shown in **Figure 7**. This configuration allows Postman to authenticate with Greenlake data services API using the OAuth 2.0 Client Credentials flow, enabling API requests without requiring users to manually generate access tokens.
 
@@ -326,9 +331,7 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 4. **Generate new access token and enable auto-refresh token** 
    After entering the required authentication parameters, click Get New Access Token at the bottom of the Authorization tab, as shown in **Figure 8**. Postman will authenticate with Greenlake cloud management platform and retrieve an Access Token containing a JSON Web Token (JWT). The token will be displayed in the Token field and automatically included in the HTTP Authorization header of subsequent REST API requests using the Bearer prefix. Enable Auto-refresh Token to allow Postman to automatically request a new access token when the current token expires, eliminating the need for manual token renewal.
 
-![Collections and environments](/img/create-collections-and-environments-in-postman.png "Figure 6. Creating Collections and Environments for X10000")
 
-**Figure 6:** Creating Collections and Environments for X10000
 
 ![Collections and authorization](/img/postman-prepare-for-access-token.png "Figure 7. Creation of the OAuth2 access token using Client Credentials")
 
