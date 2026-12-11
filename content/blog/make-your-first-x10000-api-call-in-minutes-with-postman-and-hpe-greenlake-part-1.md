@@ -252,11 +252,11 @@ Before getting started, you'll need:
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
 
 1. Sign in to Greenlake  using the username and password of administrator account.
-2. Open the Global navigation menu (top left of the Greenlake main menu as shown in Figure2. 
+2. Open the Global navigation menu (top left of the Greenlake main menu as shown in Figure 2. 
 3. Navigate to IAM & administration > API access as shown in Figure 2.
 4. Click on Create personal API client button as shown in Figure 2.
 5. Enter a name, such as X10000-Postman as shown in Figure 3.
-6. Select GreenLake platform and most services, where applicable as shown in Figure 3.
+6. Select Greenlake platform and most services, where applicable as shown in Figure 3.
 7. Click Create personal API client as shown in Figure 4.
 
 ![Accessing Greenlake API](/img/slecting-api-access.png "Figure 2. Accessing Greenlake API from the Greenlake main menu (top left)")
@@ -446,7 +446,7 @@ In our example, the response returned one HPE Alletra Storage MP X10000 system, 
 
 With just two REST API requests, we have successfully:
 
-1. Retrieved the storage types available through the HPE GreenLake Storage Fleet API.
+1. Retrieved the storage types available through Greenlake Storage Fleet API.
 2. Identified `deviceType7` as the product family associated with X10000.
 3. Applied the `productFamily eq deviceType7` filter to discover X10000 systems.
 4. Retrieved the identity and configuration information of our registered X10000 system.
