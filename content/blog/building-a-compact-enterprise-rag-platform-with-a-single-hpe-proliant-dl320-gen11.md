@@ -74,9 +74,9 @@ reranking, response generation, metadata filtering, and optional multimodal proc
 ![Figure 3: Sizing summary](/img/alokrag3.png "Figure 3: Sizing summary")
 
 **Important:** 
-`Two L40S GPUs provide 96 GB of aggregate GPU memory, but not one contiguous 96 GB
+_Two L40S GPUs provide 96 GB of aggregate GPU memory, but not one contiguous 96 GB
 memory pool. A model must explicitly support multi-GPU execution to span both
-devices.`
+devices._
 
 # Deployment prerequisites
 
