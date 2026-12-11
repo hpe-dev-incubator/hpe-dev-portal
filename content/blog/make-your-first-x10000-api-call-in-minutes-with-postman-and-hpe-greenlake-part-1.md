@@ -78,7 +78,7 @@ a {
 figure {
     display: block;
     text-align: center;
-    margin: 20px auto;
+    margin: 18px auto;
 }
 
 figure img {
@@ -114,7 +114,7 @@ For customers using X10000, the Greenlake Developer Portal provides API document
 2. **[File Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public):** Manage file shares, filesystems, and client access configurations.
 3. **[Object Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public):** Manage S3-compatible object storage buckets, users, groups, and access policies.
 
-In this blog series, we'll walk you through getting started with **GreenLake REST APIs** using [Postman](https://www.postman.com)©; a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
+In this blog series, we'll walk you through getting started with **Greenlake REST APIs** using [Postman](https://www.postman.com)©; a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
 ### Step 1: Download and Install Postman
 
@@ -252,7 +252,7 @@ Before getting started, you'll need:
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
 
 1. Sign in to Greenlake  using the username and password of administrator account.
-2. Open the Global navigation menu (top left of the Greenlake main menu as shown in Figure 2. 
+2. Open the Global navigation menu (top left of the Greenlake main menu as shown in Figure 2.
 3. Navigate to IAM & administration > API access as shown in Figure 2.
 4. Click on Create personal API client button as shown in Figure 2.
 5. Enter a name, such as X10000-Postman as shown in Figure 3.
@@ -310,7 +310,7 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
    **IMPORTANT:** Postman allows sensitive variables, such as the Client Secret, to be hidden from view. To protect a variable, select it using your mouse and click the **Secure** button. This obfuscates the variable's value, helping prevent accidental exposure of sensitive credentials.
 3. **Create the COLLECTIONS for GreenLake API data services exploration** 
-   In Postman, navigate to the Collections menu in the upper-left corner and create a new collection named (**A HPE Greenlake API for data services**) in the COLLECTIONS field (top left) as shown in **Figure 7**. Select the collection to display the Authorization tab in the middle menu, populate the fields required for OAuth 2.0 access token facility using the grant type of Client Credentials using the following parameters in the Authorization menu as shown in **Figure 7**. This configuration allows Postman to authenticate with GreenLake data services API using the OAuth 2.0 Client Credentials flow, enabling API requests without requiring users to manually generate access tokens.
+   In Postman, navigate to the Collections menu in the upper-left corner and create a new collection named (**A HPE Greenlake API for data services**) in the COLLECTIONS field (top left) as shown in **Figure 7**. Select the collection to display the Authorization tab in the middle menu, populate the fields required for OAuth 2.0 access token facility using the grant type of Client Credentials using the following parameters in the Authorization menu as shown in **Figure 7**. This configuration allows Postman to authenticate with Greenlake data services API using the OAuth 2.0 Client Credentials flow, enabling API requests without requiring users to manually generate access tokens.
 
    | **Variables**             | **Contents**                            |
    | ------------------------- | --------------------------------------- |
@@ -324,7 +324,7 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
    | Client Secret             | variable: {{GlobalAPI-secret}}          |
    | Client Authentication     | select: Send client credentials in body |
 4. **Generate new access token and enable auto-refresh token** 
-   After entering the required authentication parameters, click Get New Access Token at the bottom of the Authorization tab, as shown in **Figure 8**. Postman will authenticate with HPE GreenLake and retrieve an Access Token containing a JSON Web Token (JWT). The token will be displayed in the Token field and automatically included in the HTTP Authorization header of subsequent REST API requests using the Bearer prefix. Enable Auto-refresh Token to allow Postman to automatically request a new access token when the current token expires, eliminating the need for manual token renewal.
+   After entering the required authentication parameters, click Get New Access Token at the bottom of the Authorization tab, as shown in **Figure 8**. Postman will authenticate with Greenlake cloud management platform and retrieve an Access Token containing a JSON Web Token (JWT). The token will be displayed in the Token field and automatically included in the HTTP Authorization header of subsequent REST API requests using the Bearer prefix. Enable Auto-refresh Token to allow Postman to automatically request a new access token when the current token expires, eliminating the need for manual token renewal.
 
 ![Collections and environments](/img/create-collections-and-environments-in-postman.png "Figure 6. Creating Collections and Environments for X10000")
 
@@ -410,14 +410,12 @@ An HPE GreenLake workspace can contain multiple storage platforms. In this secti
 5. Click Send to execute the API request, as illustrated **in Figure 14**.
 6. A successful request returns the HTTP status:
    **200 OK**
-7. In the response Body, Postman displays a JSON document containing the available storage types. In our example, the response identifies storage types 1, 2, 4, and 7.
-   The HPE Alletra Storage MP X10000 corresponds to:
+7. In the response Body, Postman displays a JSON document containing the available storage types. In our example, the response identifies storage types 1, 2, 4, and 7. The HPE Alletra Storage MP X10000 corresponds to:
    `deviceType7`
 
 #### 4.2  Discover X10000 Systems in Your Workspace
 
 Now that we have identified the device type associated with X10000, we can query the Storage Fleet inventory to discover registered X10000 systems.
-
 1. In the same COLLECTIONS pane, locate and select the following REST API request: 
    `GET /storage-fleet/v1/storage-systems`.
 2. The request opens in Postman's main pane. Select the Params tab to display the available query parameters.
