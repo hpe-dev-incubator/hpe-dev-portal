@@ -363,7 +363,7 @@ For this blog posting, we are going to exercise a couple of simple API requests 
 3. Download [the JSON specification](https://developer.greenlake.hpe.com/_bundle/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/@v1/storage-fleet-api.json?download) and save it to a folder on your workstation.
 4. Open Postman and click the import button, as shown in **Figure 9.** 
 
-!\[start importing](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import REST API definition"
+![start importing](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import REST API definition"
 
 **Figure 9:** Click on the import button
 
