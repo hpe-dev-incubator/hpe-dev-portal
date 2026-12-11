@@ -43,7 +43,7 @@ thead tr:first-child td {
 }
 
 li {
-   font-size: 27px;
+   font-size: 27px !important;
    line-height: 1.4;
    max-width: none;
 }
@@ -53,7 +53,7 @@ ol li{
  font-size:25px !important;
 }
 
-/* Make bulleted list font of 27 pt */
+/* Make bulleted list font of 23 pt */
 ul li{
  font-size:27px !important;
 }
