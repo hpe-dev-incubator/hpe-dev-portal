@@ -48,12 +48,14 @@ li {
    max-width: none;
 }
 
+/* Make numbered list font of 25 pt */
 ol li{
- font-size:25px;
+ font-size:25px !important;
 }
 
+/* Make bulleted list font of 27 pt */
 ul li{
- font-size:27px;
+ font-size:27px !important;
 }
 
 /* Make hyperlinks match surrounding text */
