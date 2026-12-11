@@ -48,7 +48,7 @@ thead tr:first-child td {
   box-shadow: none;
   border:1px solid grey;
   text-align: center !important;
-  padding: 20px !important;
+  padding: 10px !important;
   font-weight: bold !important;
 }
 
@@ -131,7 +131,7 @@ Cloud based Greenlake for HPE provides API endpoints for authentication and regi
    | ---------- | ------------------------------------ |
    | Global     | https://global.api.greenlake.hpe.com |
 2. **Regional API Endpoints**
-   Greenlake by HPE APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed. HPE continues to expand its GreenLake cloud infrastructure, with additional regions becoming available over time.
+   Greenlake by HPE APIs are accessible through regional endpoints. Select the appropriate region based on where your HPE Alletra Storage MP X10000 systems are deployed and managed. HPE continues to expand its Greenlake cloud infrastructure, with additional regions becoming available over time.
 
    | **Region**   | **API Base URL**                            |
    | ------------ | ------------------------------------------- |
@@ -211,7 +211,7 @@ If connectivity tests fail, verify the following:
 * Firewall access: Ensure outbound TCP port 443 is permitted.
 * Proxy configuration: If your organization uses an HTTP proxy, configure Postman accordingly.
 * TLS certificates: Verify that the workstation trusts the certificates presented by the API endpoints.
-* Regional endpoint: Confirm that you are using the correct HPE GreenLake region.
+* Regional endpoint: Confirm that you are using the correct HPE Greenlake region.
 
 #### Security recommendation
 
