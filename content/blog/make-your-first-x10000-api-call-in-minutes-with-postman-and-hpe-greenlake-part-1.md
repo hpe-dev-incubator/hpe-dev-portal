@@ -418,7 +418,8 @@ An HPE GreenLake workspace can contain multiple storage platforms. In this secti
 
 Now that we have identified the device type associated with X10000, we can query the Storage Fleet inventory to discover registered X10000 systems.
 
-1. In the same COLLECTIONS pane, locate and select the following REST API request: `GET /storage-fleet/v1/storage-systems`.
+1. In the same COLLECTIONS pane, locate and select the following REST API request: 
+   `GET /storage-fleet/v1/storage-systems`.
 2. The request opens in Postman's main pane. Select the Params tab to display the available query parameters.
 3. Locate the `filter` query parameter and enable it by selecting its checkbox, as illustrated in **Figure 15**.
 4. Enter the following filtering expression in the Value field: `productFamily eq deviceType7`. This filter instructs the Storage Fleet API to return only storage systems whose product family matches the X10000 device type.
@@ -463,11 +464,11 @@ We've now established the foundation for interacting with HPE Alletra Storage MP
 
 This article is the starting point for a series of hands-on technical blogs.
 
-* Part 2: Automating X10000 Storage Management
+**Part 2:** Automating X10000 Storage Management
 
-* Part 3: Automating X10000 File Storage
+**Part 3:** Automating X10000 File Storage
 
-* Part 4: Automating X10000 Object Storage
+**Part 4:** Automating X10000 Object Storage
 
 Each article will provide practical Postman examples and step-by-step instructions that customers can reproduce in their own environments.
 
