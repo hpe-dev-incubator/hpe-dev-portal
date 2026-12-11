@@ -424,6 +424,9 @@ An HPE GreenLake workspace can contain multiple storage platforms. In this secti
 7. In the response Body, Postman displays a JSON document containing the available storage types. In our example, the response identifies storage types 1, 2, 4, and 7. The HPE Alletra Storage MP X10000 corresponds to:
    `deviceType7`
 
+![display deviceType](/img/api-call-to-display-list-of-storage-type.png "Figure 14. Discover the all available storage types in by Greenlake Storage Fleet REST API")
+
+**Figure 14.** Discover the all available storage types in by Greenlake Storage Fleet REST API
 #### 4.2  Discover X10000 Systems in Your Workspace
 
 Now that we have identified the device type associated with X10000, we can query the Storage Fleet inventory to discover registered X10000 systems.
@@ -443,11 +446,7 @@ Now that we have identified the device type associated with X10000, we can query
    * `Name`: The registered name of the X10000 system.
    * Additional information: Other available storage system attributes and configuration details.
 
-In our example, the response returned one HPE Alletra Storage MP X10000 system, confirming that an X10000 is registered and discoverable within our designated HPE GreenLake workspace.
-
-![display deviceType](/img/api-call-to-display-list-of-storage-type.png "Figure 14. Discover the all available storage types in by Greenlake Storage Fleet REST API")
-
-**Figure 14.** Discover the all available storage types in by Greenlake Storage Fleet REST API
+   In our example, the response returned one HPE Alletra Storage MP X10000 system, confirming that an X10000 is registered and discoverable within our designated GreenLake workspace.
 
 ![display the X10000](/img/discovery-of-x1000-in-my-workspace.png "Figure 15. Discover the X10000 inside my workspace using Greenlake Storage Fleet REST API")
 
