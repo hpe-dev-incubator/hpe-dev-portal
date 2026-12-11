@@ -16,19 +16,20 @@ quickLinks:
     url: '/platform/hpe-alletra-X10000/home/'
   - label: 'HPE Zerto Software'
     url: '/platform/hpe-zerto-software/home/'
-  - label: 'HPE Legacy Products'
-    url: '#legacy-and-adjacent-storage-products'
+  - label: 'HPE SimpliVity PC1000'
+    url: '/platform/hpe-simplivity/home/'
 tags:
   - hpe-storage
   - data platforms
   - hpe-alletra
-  - hpe-ezmeral-data-fabric
+  - hpe-ezmeral-data-fabric- 
   - zerto
   - block storage
   - file storage
   - object storage
   - backup and recovery
   - HPE CSI driver for Kubernetes
+  - hpe-simplivity
 ---
 HPE storage and data platform solutions span the modern hybrid cloud estate, from cloud-managed data services to enterprise storage arrays, data protection, and software-defined data platforms. Whether you are modernizing applications, managing large-scale workloads, or protecting business-critical data, HPE offers a portfolio designed to simplify operations and help data move with less friction.
 
@@ -49,7 +50,6 @@ HPE storage and data platform solutions span the modern hybrid cloud estate, fro
 
 ## Legacy and adjacent storage products
 
-* [HPE SimpliVity](/platform/hpe-simplivity/home/) — hyperconverged infrastructure with native data protection for virtualized workloads.
 * [HPE Alletra 5000/6000 and Nimble Storage](/platform/hpe-nimble-storage/home/) — enterprise storage solutions for mixed workloads and modern application environments.
 * [HPE Alletra 9000, Primera and 3PAR](/platform/hpe-3par-and-primera/home/) — high-end enterprise storage families for performance-sensitive, mission-critical deployments.
 * HPE GreenLake for File Storage — file-centric storage offerings delivered through the HPE GreenLake service model.

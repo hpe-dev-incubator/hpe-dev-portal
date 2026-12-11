@@ -1,5 +1,5 @@
 ---
-title: HPE SimpliVity
+title: HPE SimpliVity PC1000
 version: v 6.01.8964
 description: An enterprise-grade hyperconverged platform uniting best-in-class
   data services with the world’s bestselling server.
@@ -7,30 +7,23 @@ image: /img/platforms/simplivity-logo.svg
 width: medium
 priority: 18
 frontpage: true
-date: 2022-06-24T17:01:59+02:00
+date: 2026-12-11T17:01:59+02:00
 active: true
 quickLinks:
-  - label: 'For Kubernetes'
-    url: 'https://scod.hpedev.io/welcome/index.html'
-  - label: 'Analytics'
-    url: '/platform/hpe-ezmeral-data-fabric/home/'
-  - label: 'B10000'
-    url: '/platform/hpe-alletra/home/'
-  - label: 'X10000'
-    url: '/platform/hpe-alletra-X10000/home/'
-  - label: 'SimpliVity'
-    url: '/platform/hpe-simplivity/home/'
-  - label: 'Nimble'
-    url: '/platform/hpe-nimble-storage/home/'
-  - label: '3PAR'
-    url: '/platform/hpe-3par-and-primera/home/'
-  - label: 'Zerto'
-    url: '/platform/zerto/home/'
+  - label: 'Getting started'
+    url: '#platform-content'
+  - label: 'HPE OmniStack REST API'
+    url: '#hpe-omnistack-rest-api'
+  - label: 'Language bindings'
+    url: '#language-bindings'
+  - label: 'Slack channel'
+    url: 'https://hpedev.slack.com/archives/C9151MU8Y'
 tags:
   - hpe-simplivity
 ---
 
 ## HPE OmniStack REST API
+![](/img/platforms/SimpliVity-380-Gen11-F.avif)
 
 The HPE OmniStack REST API enables tool developers and integrators to manage HPE OmniStack assets efficiently, intuitively, and securely. Anyone can use the REST API to gather information about, analyze, configure, and troubleshoot HPE OmniStack hosts and federations. Moreover, tools developers can use the REST API to automate these tasks.
 
@@ -161,3 +154,23 @@ Learn how to host and administer any Citrix service on HPE SimpliVity
 ### [Ansible Library ![](Github)](https://github.com/HewlettPackard/simplivity-ansible)
 
 - [Download the library from GitHub](https://github.com/HewlettPackard/simplivity-ansible/releases/tag/v1.0.0)
+
+## Training
+
+### Workshops-on-Demand
+
+Take advantage of our free, Jupyter-Notebook based Workshops-on-Demand available in the [Hack Shack](/hackshack/). These technical workshops provide you with an in-depth, hands-on learning experience where you can interact with and learn from the experts. Designed to fit your schedule, these workshops are available 24/7 – any time, from anywhere.
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<div class="w3-container w3-center w3-margin-bottom">
+  <a href="/hackshack/workshops"><button type="button" class="button">Try now!</button></a>
+</div>
+
+
+## Community
+
+### Any questions on HPE SimpliVity PC1000?
+
+Join the [HPE DEV Slack Workspace](https://developer.hpe.com/slack-signup) and start a discussion in the [\#simplivity](https://hpedev.slack.com/archives/C9151MU8Y) channel.
+
+- - -
