@@ -113,11 +113,15 @@ For business-critical production, the next scale-out step should add at least on
 
 **Recommended baseline:** 
 
-<p>
 
-<mark>1 × HPE ProLiant DL320 Gen11, 24–32 CPU cores, 512 GB RAM, 2 × NVIDIA L40S, 4 TB enterprise NVMe, K3s, a compact LLM NIM, NVIDIA embedding and reranker NIMs, Elasticsearch, and SeaweedFS provides a balanced compact enterprise RAG platform.</mark>
+* 1 × HPE ProLiant DL320 Gen11 
+* 24–32 CPU cores
+* 512 GB RAM
+* 2 × NVIDIA L40S
+4 TB enterprise NVMe
+* K3s
 
-</p>
+A compact LLM NIM, NVIDIA embedding and reranker NIMs, Elasticsearch, and SeaweedFS provides a balanced compact enterprise RAG platform.
 
 
 # Conclusion
