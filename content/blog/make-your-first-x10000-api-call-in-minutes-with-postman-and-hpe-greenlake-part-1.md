@@ -260,12 +260,14 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 ![Accessing Greenlake API](/img/slecting-api-access.png "Figure 2. Accessing Greenlake API from the Greenlake main menu (top left)")
 
 **Figure 2:** Accessing Greenlake API from the Greenlake main menu (top left) 
+
 5. Enter a name, such as X10000-Postman as shown in **Figure 3**.
 6. Select Greenlake platform and most services, where applicable as shown in **Figure 3**.
 
 ![Create personal API client](/img/create-personal-api-client.png "Figure 3. Create personal API client")
 
 **Figure 3:** Create Personal API Client
+
 7. Click Create personal API client as shown in **Figure 4**.
 
 ![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 4. Setup the name and the service to create personal API client")
@@ -315,8 +317,9 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 ![Collections and environments](/img/create-collections-and-environments-in-postman.png "Figure 6. Creating Collections and Environments for X10000")
 
 **Figure 6:** Creating Collections and Environments for X10000
+
 3. **Create the COLLECTIONS for GreenLake API data services exploration** 
-   
+
    In Postman, navigate to the Collections menu in the upper-left corner and create a new collection named (**A HPE Greenlake API for data services**) in the COLLECTIONS field (top left) as shown in **Figure 7**. Select the collection to display the **Authorization** tab in the middle pane, populate the fields required for OAuth 2.0 access token facility using the grant type of Client Credentials using the following parameters in the Authorization menu as shown in **Figure 7**. This configuration allows Postman to authenticate with Greenlake data services API using the OAuth 2.0 Client Credentials flow, enabling API requests without requiring users to manually generate access tokens.
 
    | **Variables**             | **Contents**                            |
@@ -334,8 +337,9 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 ![Collections and authorization](/img/postman-prepare-for-access-token.png "Figure 7. Creation of the OAuth2 access token using Client Credentials")
 
 **Figure 7:** Populate parameters required to automatically generate OAUTH2 acces token
+
 4. **Generate new access token and enable auto-refresh token** 
-   
+
    After entering the required authentication parameters, click Get New Access Token at the bottom of the Authorization tab, as shown in **Figure 8**. Postman will authenticate with Greenlake cloud management platform and retrieve an Access Token containing a JSON Web Token (JWT). The token will be displayed in the Token field and automatically included in the HTTP Authorization header of subsequent REST API requests using the Bearer prefix. Enable Auto-refresh Token to allow Postman to automatically request a new access token when the current token expires, eliminating the need for manual token renewal.
 
 ![Access Token generation](/img/postman-generate-access-token-with-enable-refresh.png "Figure 8. Generate access token and enable automatic refresh token")
@@ -359,10 +363,13 @@ For this blog posting, we are going to exercise a couple of simple API requests 
 3. Download [the JSON specification](https://developer.greenlake.hpe.com/_bundle/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/@v1/storage-fleet-api.json?download) and save it to a folder on your workstation.
 4. Open Postman and click the import button, as shown in **Figure 9.** 
 
-![import file](/img/select-options-to-import-definition-file.png "Figure 9. Select option to load files for the API definition")
+![start importing](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import REST API definition"
 
 **Figure 9:** Click on the import button
+
 5. Select Files and browse to the downloaded JSON specification, as illustrated in in **Figure 10** and **Figure 11**.
+
+![import file](/img/select-options-to-import-definition-file.png "Figure 10. Select option to load files for the API definition")
 
 **Figure 10:** Select option to load files for the API definition
 
@@ -375,6 +382,7 @@ For this blog posting, we are going to exercise a couple of simple API requests 
 ![import json ](/img/import-the-json-definition-file-for-storage-fleet.png "Figure 12. Enable the import of Greenlake Storage Fleet API")
 
 **Figure 12:** Enable the import of Greenlake Storage Fleet API
+
 7. Once the import is complete, the newly generated HPE GreenLake for Storage Fleet REST APIs collection will appear in the COLLECTIONS pane, as illustrated in **Figure 13**.
 
 In the previous section, we created a collection named **A HPE Greenlake API for Data Services** and configured OAuth 2.0 authentication using the client credentials grant. To reuse these authentication settings:
@@ -390,12 +398,6 @@ By moving the storage-fleet folder into our previously configured collection, we
 **IMPORTANT:** The access token must be valid and associated with an API client that has the required permissions for the designated HPE GreenLake workspace. Postman will include the token in the HTTP Authorization header for requests that inherit the collection's authentication settings.
 
 ![Importing REST API](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import button")
-
-
-
-
-
-
 
 ![](/img/transfer-folder-under-the-prepared-collection.png "Figure 13. Migrate the imported folder of Storage REST API bundle to the prepared collection")
 
