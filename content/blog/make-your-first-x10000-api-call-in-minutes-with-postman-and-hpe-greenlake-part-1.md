@@ -266,7 +266,7 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 ![Create personal API client](/img/create-personal-api-client.png "Figure 3. Create personal API client")
 
 **Figure 3:** Create Personal API Client
-7. Click Create personal API client as shown in Figure 4.
+7. Click Create personal API client as shown in **Figure 4**.
 
 ![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 4. Setup the name and the service to create personal API client")
 
@@ -293,13 +293,15 @@ Now that we have our API credentials, let's configure Postman to explore Greenla
 
 Postman 12.40.1 and later introduces an important enhancement that simplifies authentication when exploring HPE GreenLake REST APIs. HPE GreenLake uses the OAuth 2.0 Client Credentials flow, with access tokens valid up to 120 minutes. When an access token expires, Postman can automatically request a new token using the configured client credentials, eliminating the need for manual reauthentication.
 
-1. **Create a Postman Environment for Greenlake APIs In Postman**
+1. **Create a Postman Environment for Greenlake APIs In Postman** 
+
    Navigate to Environments and create a new environment named DSCC API to explore HPE GreenLake Data Services Cloud Console (DSCC) APIs, as shown in **Figure 6**.  Postman environments provide a centralized location for storing and managing variables used in API requests, including authentication parameters such as:
 
    * **Access Token Issuer URL:** The endpoint used to obtain an OAuth 2.0 access token.
    * **Client ID:** The unique identifier assigned to your API client.
    * **Client Secret:** The confidential credential used to authenticate your API client.
 2. **Configure Authentication Variables in Postman**
+
    After creating the three authentication variables in the DSCC API environment, populate their values using the information obtained when creating your **HPE GreenLake Personal API Client** as shown in **Figure 6**.
 
    | **Variables**          | **Contents**  |
@@ -314,7 +316,8 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
 **Figure 6:** Creating Collections and Environments for X10000
 3. **Create the COLLECTIONS for GreenLake API data services exploration** 
-   In Postman, navigate to the Collections menu in the upper-left corner and create a new collection named (**A HPE Greenlake API for data services**) in the COLLECTIONS field (top left) as shown in **Figure 7**. Select the collection to display the Authorization tab in the middle menu, populate the fields required for OAuth 2.0 access token facility using the grant type of Client Credentials using the following parameters in the Authorization menu as shown in **Figure 7**. This configuration allows Postman to authenticate with Greenlake data services API using the OAuth 2.0 Client Credentials flow, enabling API requests without requiring users to manually generate access tokens.
+   
+   In Postman, navigate to the Collections menu in the upper-left corner and create a new collection named (**A HPE Greenlake API for data services**) in the COLLECTIONS field (top left) as shown in **Figure 7**. Select the collection to display the **Authorization** tab in the middle pane, populate the fields required for OAuth 2.0 access token facility using the grant type of Client Credentials using the following parameters in the Authorization menu as shown in **Figure 7**. This configuration allows Postman to authenticate with Greenlake data services API using the OAuth 2.0 Client Credentials flow, enabling API requests without requiring users to manually generate access tokens.
 
    | **Variables**             | **Contents**                            |
    | ------------------------- | --------------------------------------- |
@@ -332,11 +335,8 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
 **Figure 7:** Populate parameters required to automatically generate OAUTH2 acces token
 4. **Generate new access token and enable auto-refresh token** 
+   
    After entering the required authentication parameters, click Get New Access Token at the bottom of the Authorization tab, as shown in **Figure 8**. Postman will authenticate with Greenlake cloud management platform and retrieve an Access Token containing a JSON Web Token (JWT). The token will be displayed in the Token field and automatically included in the HTTP Authorization header of subsequent REST API requests using the Bearer prefix. Enable Auto-refresh Token to allow Postman to automatically request a new access token when the current token expires, eliminating the need for manual token renewal.
-
-
-
-
 
 ![Access Token generation](/img/postman-generate-access-token-with-enable-refresh.png "Figure 8. Generate access token and enable automatic refresh token")
 
@@ -344,7 +344,7 @@ Postman 12.40.1 and later introduces an important enhancement that simplifies au
 
 ### Step 3. Download and Import the Greenlake Data Services REST API Definitions
 
-In this section, we will use the HPE GreenLake Storage Fleet REST API to perform a few simple API requests and discover whether HPE Alletra Storage MP X10000 systems are registered in our designated HPE Greenlake workspace. Rather than manually creating individual API requests, we will import the Storage Fleet OpenAPI specification into Postman and use the collection and authentication settings configured in the previous sections.
+In this section, we will use the GreenLake Storage Fleet REST API to perform a few simple API requests and discover whether HPE Alletra Storage MP X10000 systems are registered in our designated HPE Greenlake workspace. Rather than manually creating individual API requests, we will import the Storage Fleet OpenAPI specification into Postman and use the collection and authentication settings configured in the previous sections. The subsequent table provides information and URL to download for the available set of Greenlake data services API for X10000. 
 
 | **Name**               | **URL to download API definition**                                                                                                                                              | **Capabilities**                                                                                                           |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -352,14 +352,29 @@ In this section, we will use the HPE GreenLake Storage Fleet REST API to perform
 | **Object Storage API** | [Greenlake REST APIs for Object Storage](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public/openapi/object-storage-latest/v1/object-storage-api) | Creating & managing buckets, storage user/groups, access policies, and managing bucket settings                            |
 | **Fleet Storage API**  | [Greenlake REST APIs for File Storage](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api)   | Creating, listing, updating file shares, file properties and managing filesystems                                          |
 
-For this blog posting, we are going to exercise a couple of simple API requests by using Greenlake REST API for Storage Fleet to discover the existence of X10000 in the designated workspace
+For this blog posting, we are going to exercise a couple of simple API requests by using Greenlake REST API for Storage Fleet to **discover the existence of X10000 in the designated workspace**.
 
 1. Navigate to the [API reference for the Storage Fleet](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public) website.
 2. Locate the [OpenAPI specification download](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/v1/storage-fleet-api) section, which provides API definitions in both JSON and YAML formats.
 3. Download [the JSON specification](https://developer.greenlake.hpe.com/_bundle/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/@v1/storage-fleet-api.json?download) and save it to a folder on your workstation.
 4. Open Postman and click the import button, as shown in **Figure 9.** 
+
+![import file](/img/select-options-to-import-definition-file.png "Figure 9. Select option to load files for the API definition")
+
+**Figure 9:** Click on the import button
 5. Select Files and browse to the downloaded JSON specification, as illustrated in in **Figure 10** and **Figure 11**.
+
+**Figure 10:** Select option to load files for the API definition
+
+![select json file](/img/selecting-file-for-importing-json.png "Figure 11. Select the API definition json file for Greenlake Storage Fleet API")
+
+**Figure 11:** Select the API definition json file for Greenlake Storage Fleet API
+
 6. Follow the import prompts to generate a Postman collection containing the Storage Fleet REST API requests, as shown in **Figure 12**. 
+
+![import json ](/img/import-the-json-definition-file-for-storage-fleet.png "Figure 12. Enable the import of Greenlake Storage Fleet API")
+
+**Figure 12:** Enable the import of Greenlake Storage Fleet API
 7. Once the import is complete, the newly generated HPE GreenLake for Storage Fleet REST APIs collection will appear in the COLLECTIONS pane, as illustrated in **Figure 13**.
 
 In the previous section, we created a collection named **A HPE Greenlake API for Data Services** and configured OAuth 2.0 authentication using the client credentials grant. To reuse these authentication settings:
@@ -376,19 +391,11 @@ By moving the storage-fleet folder into our previously configured collection, we
 
 ![Importing REST API](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import button")
 
-**Figure 9:** Click on the import button
 
-![import file](/img/select-options-to-import-definition-file.png "Figure 10. Select option to load files for the API definition")
 
-**Figure 10:** Select option to load files for the API definition
 
-![select json file](/img/selecting-file-for-importing-json.png "Figure 11. Select the API definition json file for Greenlake Storage Fleet API")
 
-**Figure 11:** Select the API definition json file for Greenlake Storage Fleet API
 
-![import json ](/img/import-the-json-definition-file-for-storage-fleet.png "Figure 12. Enable the import of Greenlake Storage Fleet API")
-
-**Figure 12:** Enable the import of Greenlake Storage Fleet API
 
 ![](/img/transfer-folder-under-the-prepared-collection.png "Figure 13. Migrate the imported folder of Storage REST API bundle to the prepared collection")
 
