@@ -109,7 +109,7 @@ devices._
 
 The two-GPU design provides strong service isolation, but the platform remains a single physical failure domain. A server outage, local storage failure, GPU failure, or maintenance event can interrupt the complete service. Protect the deployment with off-server backups, Elasticsearch snapshots, replicated source documents, Git-managed Helm values, HPE iLO monitoring, and documented rebuild procedures.
 
-For business-critical production, The next scale-out step should add at least one Kubernetes compute node and resilient external or replicated storage. The logical RAG workflow can remain unchanged while compute, storage, and inference services are distributed across additional infrastructure.
+For business-critical production, the next scale-out step should add at least one Kubernetes compute node and resilient external or replicated storage. The logical RAG workflow can remain unchanged while compute, storage, and inference services are distributed across additional infrastructure.
 
 **Recommended baseline:** 
 
