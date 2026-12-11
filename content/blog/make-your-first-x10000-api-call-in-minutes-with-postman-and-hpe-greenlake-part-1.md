@@ -215,6 +215,8 @@ Before getting started, you'll need:
 
 ![Required ACL](/img/greenlake-role-assignments.png "Figure 1. The required permissions to perform all of REST API request")
 
+**Figure 1:** The required permissions to perform all of REST API request
+
 ### Step 1. Create Your GreenLake API Client
 
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
@@ -229,12 +231,19 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 
 ![Accessing Greenlake API](/img/slecting-api-access.png "Figure 2. Accessing Greenlake API from the Greenlake main menu (top left)")
 
-Figure 1: Accessing Greenlake API from the Greenlake main menu (top left) 
+**Figure 2:** Accessing Greenlake API from the Greenlake main menu (top left) 
+
 ![Create personal API client](/img/create-personal-api-client.png "Figure 3. Create personal API client")
+
+**Figure 3:** Create Personal API Client
 
 ![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 4. Setup the name and the service to create personal API client")
 
+**Figure 4:** Setup the name and the service to create personal API client
+
 ![ClientID and Secret](/img/generate-access-token-using-clientid-and-secret.png "Figure 5. Obtaining the cientID and client Secret")
+
+**Figure 5:** Obtaining the cientID and client Secret
 
 Save the following information from the menu "Personal API client created" in Figure 5.
 
