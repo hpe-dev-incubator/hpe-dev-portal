@@ -59,12 +59,12 @@ li {
    max-width: none;
 }
 
-/* Make numbered list font of 25 pt */
+/* Make numbered list font of 18 pt */
 ol li{
  font-size:18px !important;
 }
 
-/* Make bulleted list font of 23 pt */
+/* Make bulleted list font of 18 pt */
 ul li{
  font-size:18px !important;
 }
@@ -91,7 +91,7 @@ figcaption {
     font-size: 18px;
     font-style: italic;
     text-align: center;
-    margin-top: 8px;
+    margin-top: 4px;
 }
 </style>
 
