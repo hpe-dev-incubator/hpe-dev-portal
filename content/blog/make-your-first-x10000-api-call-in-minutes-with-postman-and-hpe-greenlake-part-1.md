@@ -385,6 +385,9 @@ For this blog posting, we are going to exercise a couple of simple API requests 
 
 7. Once the import is complete, the newly generated HPE GreenLake for Storage Fleet REST APIs collection will appear in the COLLECTIONS pane, as illustrated in **Figure 13**.
 
+![transfer from folder](/img/transfer-folder-under-the-prepared-collection.png "Figure 13. Migrate the imported folder of Storage REST API bundle to the prepared collection")
+
+**Figure 13:** Migrate the imported folder of Storage REST API bundle to the prepared collection
 In the previous section, we created a collection named **A HPE Greenlake API for Data Services** and configured OAuth 2.0 authentication using the client credentials grant. To reuse these authentication settings:
 
 1. Expand the newly imported **HPE Greenlake for Storage Fleet REST API collection**.
@@ -397,11 +400,7 @@ By moving the storage-fleet folder into our previously configured collection, we
 
 **IMPORTANT:** The access token must be valid and associated with an API client that has the required permissions for the designated HPE GreenLake workspace. Postman will include the token in the HTTP Authorization header for requests that inherit the collection's authentication settings.
 
-![Importing REST API](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import button")
 
-![](/img/transfer-folder-under-the-prepared-collection.png "Figure 13. Migrate the imported folder of Storage REST API bundle to the prepared collection")
-
-**Figure 13:** Migrate the imported folder of Storage REST API bundle to the prepared collection
 
 ### Step 4. Execute your first API requests against X10000
 
