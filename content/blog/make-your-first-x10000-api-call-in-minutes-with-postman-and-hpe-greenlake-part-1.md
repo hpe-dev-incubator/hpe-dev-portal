@@ -469,15 +469,13 @@ For organizations managing multiple X10000 systems across their infrastructure, 
 
 ## What's next?
 
-We've now established the foundation for interacting with HPE Alletra Storage MP X10000 through HPE GreenLake REST APIs using Postman. With authentication configured and the API definitions imported, customers can begin exploring storage automation without building an application from scratch.
+We've now established the foundation for interacting with HPE Alletra Storage MP X10000 through HPE GreenLake REST APIs using Postman. With authentication configured and the Greenlake Storage Fleet REST API definitions imported, customers can begin exploring storage automation without building an application from scratch.
 
 This article is the starting point for a series of hands-on technical blogs.
 
-**Part 2:** Automating X10000 Storage Management
+* **Part 2:** Automating X10000 Object Storage
 
-**Part 3:** Automating X10000 File Storage
-
-**Part 4:** Automating X10000 Object Storage
+* **Part 3:** Automating X10000 File Storage
 
 Each article will provide practical Postman examples and step-by-step instructions that customers can reproduce in their own environments.
 
