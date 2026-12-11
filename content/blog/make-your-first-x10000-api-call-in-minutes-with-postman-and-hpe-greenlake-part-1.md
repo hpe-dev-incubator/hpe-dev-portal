@@ -11,6 +11,14 @@ tags:
   - hpe-alletra-x10000
 ---
 <style>
+/* Base article font */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333333;
+}
+
 table {
     display: block;
     width: max-content !important;
@@ -46,19 +54,19 @@ thead tr:first-child td {
 
 /* All list item */
 li {
-   font-size: 27px !important;
+   font-size: 18px !important;
    line-height: 1.4;
    max-width: none;
 }
 
 /* Make numbered list font of 25 pt */
 ol li{
- font-size:25px !important;
+ font-size:18px !important;
 }
 
 /* Make bulleted list font of 23 pt */
 ul li{
- font-size:27px !important;
+ font-size:18px !important;
 }
 
 /* Make hyperlinks match surrounding text */
