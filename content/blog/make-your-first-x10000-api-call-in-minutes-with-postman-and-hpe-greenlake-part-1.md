@@ -32,6 +32,8 @@ td {
     padding: 10px !important;
 }
 
+/* Format table headers */
+th,
 thead tr:first-child td {
   -webkit-box-shadow: none;
   -moz-box-shadow: none;
@@ -42,6 +44,7 @@ thead tr:first-child td {
   font-weight: bold !important;
 }
 
+/* All list item */
 li {
    font-size: 27px !important;
    line-height: 1.4;
@@ -62,6 +65,25 @@ ul li{
 a {
     font-size: inherit;
     line-height: inherit;
+}
+
+figure {
+    display: block;
+    text-align: center;
+    margin: 20px auto;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    display: block;
+    font-size: 18px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 8px;
 }
 </style>
 
@@ -253,7 +275,7 @@ Save the following information from the menu "Personal API client created" in Fi
 | Client ID      | Identifies your API client            |
 | Client Secret  | Secret used to generate access tokens |
 
-**IMPORTANT:** Store your client secret securely because GreenLake does not retain it for later retrieval. If the Client secret is lost, you can only regenerate it afterward
+**IMPORTANT:** Store your client secret securely because Greenlake does not retain it for later retrieval. If the Client secret is lost, you can only regenerate it afterward.
 
 For detailed instructions, see [Creating a Personal API Client Authentication at HPE developer Greenlake section](https://developer.greenlake.hpe.com/docs/greenlake/guides/public/authentication/authentication#creating-a-personal-api-client).
 
