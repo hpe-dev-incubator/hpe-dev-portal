@@ -1,5 +1,5 @@
 ---
-title: Make Your First DSCC X10000 API Call in Minutes with Postman Part 1
+title: Make your first X10000 Greenlake API Call in minutes with Postman Part 1
 date: 2026-12-11T14:47:00.000Z
 featuredBlog: false
 author: Ron Dharma
@@ -44,7 +44,7 @@ thead tr:first-child td {
 
 li {
    font-size: 27px;
-   line-height: 33px;
+   line-height: 1.4;
    max-width: none;
 }
 
