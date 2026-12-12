@@ -255,19 +255,17 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 1. Sign in to Greenlake  using the username and password of administrator account.
 2. Open the Global navigation menu (top left of the Greenlake main menu as shown in **Figure 2**.
 3. Navigate to IAM & administration > API access as shown in **Figure 2**.
-4. Click on Create personal API client button as shown in **Figure 2**.
 
 ![Accessing Greenlake API](/img/slecting-api-access.png "Figure 2. Accessing Greenlake API from the Greenlake main menu (top left)")
 
 **Figure 2:** Accessing Greenlake API from the Greenlake main menu (top left) 
-
-5. Enter a name, such as X10000-Postman as shown in **Figure 3**.
-6. Select Greenlake platform and most services, where applicable as shown in **Figure 3**.
+4. Click on Create personal API client button as shown in **Figure 3**.
 
 ![Create personal API client](/img/create-personal-api-client.png "Figure 3. Create personal API client")
 
 **Figure 3:** Create Personal API Client
-
+5. Enter a name, such as X10000-Postman as shown in **Figure 4**.
+6. Select Greenlake platform and most services, where applicable as shown in **Figure 4**.
 7. Click Create personal API client as shown in **Figure 4**.
 
 ![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 4. Setup the name and the service to create personal API client")
@@ -363,7 +361,7 @@ For this blog posting, we are going to exercise a couple of simple API requests 
 3. Download [the JSON specification](https://developer.greenlake.hpe.com/_bundle/docs/greenlake/services/storage-fleet/public/openapi/storage-fleet-latest/@v1/storage-fleet-api.json?download) and save it to a folder on your workstation.
 4. Open Postman and click the import button, as shown in **Figure 9.** 
 
-![start importing](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import REST API definition"
+!\[start importing](/img/clicking-import-of-the-rest-api-definition.png "Figure 9. Click on the import REST API definition"
 
 **Figure 9:** Click on the import button
 
