@@ -271,6 +271,7 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 ![Setup name of API client](/img/creation-of-personal-api-client.png "Figure 4. Setup the name and the service to create personal API client")
 
 **Figure 4:** Setup the name and the service to create personal API client
+
 Save the following information from the menu "Personal API client created" in **Figure 5**.
 
 | **Credential** | **Description**                       |
