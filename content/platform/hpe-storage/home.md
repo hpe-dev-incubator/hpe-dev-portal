@@ -21,7 +21,7 @@ tags:
   - hpe-storage
   - data platforms
   - hpe-alletra
-  - hpe-ezmeral-data-fabric- 
+  - hpe-ezmeral-data-fabric
   - zerto
   - block storage
   - file storage
