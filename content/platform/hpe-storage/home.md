@@ -9,10 +9,9 @@ date: 2026-08-17T00:00:00+00:00
 active: true
 quickLinks:
   - label: 'HPE Data Fabric Software'
-    url: '/platform/hpe-data-fabric-software/home/'
-  - label: 'HPE Alletra Storage MP B10000'
+  - label: 'HPE Alletra MP B10000'
     url: '/platform/hpe-alletra-B10000/home/'
-  - label: 'HPE Alletra Storage MP X10000'
+  - label: 'HPE Alletra MP X10000'
     url: '/platform/hpe-alletra-X10000/home/'
   - label: 'HPE Zerto Software'
     url: '/platform/hpe-zerto-software/home/'
