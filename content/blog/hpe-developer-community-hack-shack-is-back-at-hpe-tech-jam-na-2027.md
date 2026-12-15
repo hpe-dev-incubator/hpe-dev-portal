@@ -12,7 +12,7 @@ tags:
 ---
 ![](/img/techjamna2027.png)
 
-Calling all technologists, developers, AI practitionners, and  engineers! The HPE Developer Community is excited to welcome you to Nashvile (Tenessee), January 11-15, 2027 at the Hack Shack at HPE Tech Jam 2027. The Hack Shack is a place specifically focused on software – from development, to design, to use. There, you can connect with our experts in whiteboard sessions, try our unique workshops-on-demand, and go on a treasure hunt to discover a wealth of resources for open source and HPE technologies. It’s a fun place to collaborate, learn, expand your technology skills, and win prizes!
+Calling all technologists, developers, AI practitionners, and  engineers! The HPE Developer Community is excited to welcome you to Nashvile (Tenessee), January 11-15, 2027 at the Hack Shack at HPE Tech Jam 2027. The Hack Shack is a place specifically focused on software – from development, to design, to use. There, you can connect with our experts in whiteboard sessions, try our unique workshops-on-demand, and go on a treasure hunt to discover a wealth of resources for open source and HPE technologies. You could become a contributor too by participating to our blog-a-thon. It’s a fun place to collaborate, learn, expand your technology skills, and win prizes!
 
 Come and learn with fun!
 
@@ -21,8 +21,8 @@ As always,the HPE Developer Community team brings in new ways to learn in a fun 
 Two winners will be selected. The winners will receive their prizes on Friday, May 15th on the show floor at the HackShack booth at 12:15pm USCT. Please read the Terms and Conditions for participation in the HPE Developer Community Treasure Hunt found [here](https://developer.hpe.com/hackshack/hpetechjam2027NA-treasurehunt-terms-conditions/).
 
 
+If you are going to HPE Tech Jam 2027, make sure to sign up for the HPE Developer Community sessions.
 
-If you are going to HPE Tech Jam 2027 NA, make sure to sign up for the HPE Developer Community sessions. As you know, we value the importance of this technical event. We expect you do as well and appreciate that you have regularly rated our sessions highly. We look forward to reconnecting with you there. 
-
-* [theater Sessions]()
-* [Breakout Session - }()
+**Demo Theater Sessions - SOL1496DEM_N - What can the HPE Developer Community do for your next customer conversation? January 13, 2027 | 01:30 PM CST
+**Breakout Session - SOL1444COM_N - Unlocking the HPE Developer Community: turning technical assets into customer value January 14, 2027 | 05:20 PM CST
+As you know, we value the importance of this technical event. We expect you do as well and appreciate that you have regularly rated our sessions highly. We look forward to reconnecting with you there.
