@@ -10,6 +10,8 @@ active: true
 quickLinks:
   - label: 'Web Services API'
     url: '#hpe-alletra-storage-mp-b10000-web-service-api-v3'
+  - label: 'MCP Server'
+    url: '#hpe-alletra-storage-mp-b10000-mcp-server'
   - label: 'CSI'
     url: '#csi-driver'
   - label: 'SCOD Portal'
@@ -98,10 +100,23 @@ The HPE Alletra Storage MP B10000 platform offers a rich set of REST APIs to man
 * [doc] [Web Services API Documentation](/ws/api-spec) HPE Alletra Storage MP B10000: WSAPI OpenAPI specification
 * [faq] [Web Services API FAQ](https://www.hpe.com/psnow/doc/a00148521enw) HPE Alletra Storage MP B10000: WSAPI Frequently Asked Questions
 
+## HPE Alletra Storage MP B10000 MCP Server 
+
+The HPE Alletra Storage MP B10000 MCP Server is a lightweight service deployed in the customer environment, enabling compatible AI assistants to access storage system/s information through controlled, secure, read-only operations using the WSAPI v3 REST API.
+ 
+* [doc] [HPE Alletra Storage MP B10000 MCP Server - Blog](https://community.hpe.com/t5/around-the-storage-block/from-questions-to-insights-introducing-the-hpe-alletra-storage/ba-p/7276272) HPE Alletra Storage MP B10000 MCP Server
+* [doc] [HPE Alletra Storage MP B10000 MCP Server - user guide](www.hpe.com/support/AlletraMP-B10000-MCP-UG) HPE Alletra Storage MP B10000 MCP Server - user guide
+* [faq] [HPE Alletra Storage MP B10000 MCP Server Frequently asked questions](https://www.hpe.com/psnow/doc/a00164763enw) HPE Alletra Storage MP B10000 MCP Server - Frequently asked questions
+
+* [HPE Alletra Storage MP B10000 MCP Server - GitHub repository![](Github)](https://github.com/hpe-storage/hpe-b10k-mcp-server)
+
+* HPE Alletra Storage MP B10000 MCP Server - Demonstation video
+
 
 # Projects
 
 Plugins, SDKs and documentation.
+
 
 ## CSI Driver
 
