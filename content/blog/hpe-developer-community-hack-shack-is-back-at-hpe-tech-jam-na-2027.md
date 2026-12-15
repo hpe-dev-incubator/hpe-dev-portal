@@ -6,7 +6,20 @@ priority: 1
 author: Frederic Passeron
 authorimage: /img/frederic-passeron-hpedev-192.jpg
 disable: false
+tags:
+  - HPE DEV
+  - HPE Tech Jam
 ---
 ![](/img/techjamna2027.png)
 
 Calling all technologists, developers, AI practitionners, and  engineers! The HPE Developer Community is excited to welcome you to Nashvile (Tenessee), January 11-15, 2027 at the Hack Shack at HPE Tech Jam 2027. The Hack Shack is a place specifically focused on software – from development, to design, to use. There, you can connect with our experts in whiteboard sessions, try our unique workshops-on-demand, and go on a treasure hunt to discover a wealth of resources for open source and HPE technologies. It’s a fun place to collaborate, learn, expand your technology skills, and win prizes!
+
+Come and learn with fun!
+
+As always,the HPE Developer Community team brings in new ways to learn in a fun way. This year at Tech Jam 2027 NA in Nashville, we propose you to participate to a treasure hunt. Do not worry, no long walking needed there, we won't be sending you looking for clues in the city of Nashville. All you will be needing is an internet browser and a few minutes. The treasure hunt will be available from our HackShack. Comne and scan the associated QR code and start the hunt! It will start on Monday the 11th of January at 12.00 pm USCT and end on Friday the 15th of January at 10.00 USCT.
+
+Two winners will be selected. The winners will receive their prizes on Friday, May 15th on the show floor at the HackShack booth at 12:15pm USCT. Please read the Terms and Conditions for participation in the HPE Developer Community Treasure Hunt found [here](https://developer.hpe.com/hackshack/hpetechjam2027NA-treasurehunt-terms-conditions/).
+
+
+
+If you are going to TSS 2023, make sure to sign up for the HPE Developer Community sessions. As you know, we value the importance of this technical event. We expect you do as well and appreciate that you have regularly rated our sessions highly. We look forward to reconnecting with you there. As does Mathieu :-).
