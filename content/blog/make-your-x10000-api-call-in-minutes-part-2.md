@@ -1,5 +1,5 @@
 ---
-title: Make your X10000 API call in minutes Part 2
+title: Make your first X10000 GreenLake API Call in minutes with Postman Part 2
 date: 2026-12-18T11:53:00.000Z
 author: Ron Dharma
 authorimage: /img/rondbust.jpg
