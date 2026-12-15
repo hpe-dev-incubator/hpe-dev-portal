@@ -100,8 +100,18 @@ We'll demonstrate how to:
 * Configure Access Policy
 * Get performance charts for X10000
 
-Following the 1st part of this blog series (link) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000. This quick validation opens up opportunity for developing automation for use cases that involve X10000 prior to development of the plugin or the code. 
+Following the first part of this blog series (link) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000. This quick validation opens up opportunity for developing automation for use cases that involve X10000 prior to development of automation harness and codes.
+
+Deploying Object service REST API
+1. To load this REST API, download the json spec for Object Service from the GreenLake API
+2. Import this json spec into the current POSTMAN and migrate the object folder under the configured COLLECTIONS as described in Part 1 from this blog series. (link)
 
 
+ 
 
 Required Permissions for object service is documented in developer.greenlake.hpe.com: https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions
+
+### Create S3 user for X10000 S3 access
+
+Today, one the first phase of the lifecycle of the object storage in X10000 is the creation of S3 client user credential. GreenLake object storage service provide this capabilty
+
