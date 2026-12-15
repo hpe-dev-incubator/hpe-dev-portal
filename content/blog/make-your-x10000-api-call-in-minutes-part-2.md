@@ -91,13 +91,14 @@ figcaption {
 }
 </style>
 
-## This is the 2nd part of the blog series about X10000 API
+## Part 2: REST API calls for HPE Alletra Storage MP X10000 Object Service
 
-Part 3: Automating X10000 File Storage
+Automating X10000 Object Service
 We'll demonstrate how to:
 •	Create IAM user for X10000 S3 buckets
 •	Configure Access Policy
 •	Get performance charts for X10000
 
+Following the 1st part of this blog series (link) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000. The validation opens up opportunity for developing automation for use cases that involve X10000 prior to development of the code
 
 Required Permissions for object service is documented in developer.greenlake.hpe.com: https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions
