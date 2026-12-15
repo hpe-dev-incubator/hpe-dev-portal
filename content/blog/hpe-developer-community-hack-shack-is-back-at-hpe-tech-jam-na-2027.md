@@ -26,7 +26,7 @@ Two winners will be selected. The winners will receive their prizes on Friday, M
 
 ![HPE DEV Blog-a-thon](/img/screenshot-2026-12-15-at-15.11.27.png "HPE DEV Blog-a-thon Tech Jam 27 NA")
 
-We will also propose a Blog-a-thon allowing you to propose blog subjects. The HPE Developer Community Jury will select the best two sujects and make sure they get published soon after the event.The two selected winners will receive their prizes on Friday, May 15th on the show floor at the HackShack booth at 12:15pm USCT. To particpate to this Blog-a-thon, join us on the show floor in the Hack Shack and scan the Blog-a-thon QR Code to enter your subjects.
+We will also propose a Blog-a-thon allowing you to propose blog subjects. The HPE Developer Community Jury will select the best two sujects and make sure they get published soon after the event. The two selected winners will receive their prizes on Friday, May 15th on the show floor at the HackShack booth at 12:15pm USCT. To particpate to this Blog-a-thon, join us on the show floor in the Hack Shack and scan the Blog-a-thon QR Code to enter your subjects.
 
 If you are going to HPE Tech Jam 2027, make sure to sign up for the HPE Developer Community sessions.
 
