@@ -449,7 +449,7 @@ Now that we have identified the device type associated with X10000, we can query
 
    In our example, the response returned one HPE Alletra Storage MP X10000 system, confirming that an X10000 is registered and discoverable within our designated GreenLake workspace.
 
-![display the X10000](/img/discovery-of-x1000-in-my-workspace.png "Figure 15. Discover the X10000 inside my workspace using Greenlake Storage Fleet REST API")
+![display the X10000](/img/discovery-of-x1000-in-my-workspace.png "Figure 15. Discover the X10000 inside my workspace using GreenLake Storage Fleet REST API")
 
 **Figure 15.** Discover the X10000 inside my workspace using Greenlake Storage Fleet REST API
 
