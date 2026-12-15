@@ -2,8 +2,9 @@
 title: "From questions to insights: Introducing the hpe alletra storage"
 date: 2026-12-16T09:53:00.000Z
 externalLink: https://community.hpe.com/t5/around-the-storage-block/from-questions-to-insights-introducing-the-hpe-alletra-storage/ba-p/7276272
-author: Douglas Lamoureux
-authorimage: /img/doug-lamoureux.jpeg
+author: "Chandan Gupta "
+authorimage: /img/chandan.gupta.png
+thumbnailimage: /img/chandan.gupta.png
 disable: false
 tags:
   - AI
