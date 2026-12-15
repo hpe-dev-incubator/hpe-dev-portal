@@ -1,5 +1,5 @@
 ---
-title: Make your first X10000 Greenlake API Call in minutes with Postman Part 1
+title: Make your first X10000 GreenLake API Call in minutes with Postman Part 1
 date: 2026-12-15T08:34:00.000Z
 featuredBlog: false
 author: Ron Dharma
@@ -99,22 +99,22 @@ figcaption {
 
 For a managed service provider (MSP), running enterprise storage for many customers rarely means managing a single system from a single console. It more often means operating multiple HPE Alletra Storage MP X10000 systems across several regions, each serving different tenants, service levels, and compliance requirements. Logging into a separate management interface for every system and region does not scale. 
 
-**[Greenlake REST APIs](https://developer.greenlake.hpe.com/)** address this challenge by enabling Managed Service Providers (MSPs) to discover, monitor, and manage their HPE Alletra Storage MP X10000 fleets programmatically through a consistent interface. Built on Representational State Transfer (REST) principles, these APIs integrate with existing automation tools, including orchestration platforms, configuration management systems, continuous integration and continuous delivery (CI/CD) pipelines, and customer-facing portals. This enables MSPs to automate routine operations such as onboarding new tenants, provisioning file shares and S3 buckets, and monitoring capacity and performance across multiple regions. By standardizing these workflows, MSPs can reduce manual administration, improve operational consistency, and minimize operational risk.
+**[GreenLake REST APIs](https://developer.greenlake.hpe.com/)** address this challenge by enabling Managed Service Providers (MSPs) to discover, monitor, and manage their HPE Alletra Storage MP X10000 fleets programmatically through a consistent interface. Built on Representational State Transfer (REST) principles, these APIs integrate with existing automation tools, including orchestration platforms, configuration management systems, continuous integration and continuous delivery (CI/CD) pipelines, and customer-facing portals. This enables MSPs to automate routine operations such as onboarding new tenants, provisioning file shares and S3 buckets, and monitoring capacity and performance across multiple regions. By standardizing these workflows, MSPs can reduce manual administration, improve operational consistency, and minimize operational risk.
 
-Greenlake management platform offers both cloud-based and on-premises deployment options. In this blog post, we'll focus on accessing and using cloud-based HPE GreenLake APIs for HPE Alletra Storage MP X10000. Stay tuned for future posts covering API integration with on-premises HPE GreenLake deployments.
+GreenLake management platform offers both cloud-based and on-premises deployment options. In this blog post, we'll focus on accessing and using cloud-based HPE GreenLake APIs for HPE Alletra Storage MP X10000. Stay tuned for future posts covering API integration with on-premises HPE GreenLake deployments.
 
-* **[Cloud-based Greenlake by HPE](https://common.cloud.hpe.com):** Customers access GreenLake services through HPE's cloud-hosted platform, enabling centralized management, monitoring, and automation of their storage infrastructure through published APIs.
+* **[Cloud-based GreenLake by HPE](https://common.cloud.hpe.com):** Customers access GreenLake services through HPE's cloud-hosted platform, enabling centralized management, monitoring, and automation of their storage infrastructure through published APIs.
 * **[On-premises GreenLake by HPE:](https://support.hpe.com/km/document/sd00008749en_us)** Organizations with specific data sovereignty, security, regulatory, or operational requirements can deploy Greenlake capabilities on-premises using the HPE GreenLake Dedicated Cloud platform. This approach provides a cloud operating experience within the customer's data center while maintaining greater control over infrastructure and data location.
 
-Both deployment approaches support the broader goal of delivering a consistent, API-driven management experience. However, API availability, authentication endpoints, and supported operations may differ depending on Greenlake deployment and services enabled. Customers should verify which APIs are exposed in their environment.
+Both deployment approaches support the broader goal of delivering a consistent, API-driven management experience. However, API availability, authentication endpoints, and supported operations may differ depending on GreenLake deployment and services enabled. Customers should verify which APIs are exposed in their environment.
 
-For customers using X10000, the Greenlake Developer Portal provides API documentation covering **three key storage management areas**:
+For customers using X10000, the GreenLake Developer Portal provides API documentation covering **three key storage management areas**:
 
 1. **[Storage Fleet API](https://developer.greenlake.hpe.com/docs/greenlake/services/storage-fleet/public):** Discover X10000 systems, retrieve system information, monitor capacity and performance, and manage supported configurations. 
 2. **[File Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public):** Manage file shares, filesystems, and client access configurations.
 3. **[Object Storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public):** Manage S3-compatible object storage buckets, users, groups, and access policies.
 
-In this blog series, we'll walk you through getting started with **Greenlake REST APIs** using [Postman](https://www.postman.com)©; a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
+In this blog series, we'll walk you through getting started with **GreenLake REST APIs** using [Postman](https://www.postman.com)©; a popular API development and testing tool that makes it easy to explore, test, and interact with APIs without writing code.
 
 ### Step 1: Download and Install Postman
 
@@ -122,7 +122,7 @@ Begin by downloading the free version of Postman from the <https://www.postman.c
 
 ### Step 2: Identify the HPE GreenLake API Endpoints
 
-Cloud based Greenlake for HPE provides API endpoints for authentication and regional service access.
+Cloud based GreenLake for HPE provides API endpoints for authentication and regional service access.
 
 1. **Global Authentication Endpoint**
    The global endpoint is used to obtain or to refresh an access token for authenticating subsequent API requests.
@@ -142,7 +142,7 @@ Cloud based Greenlake for HPE provides API endpoints for authentication and regi
 
 ### Step 3: Validate Connectivity to the GreenLake API Endpoints
 
-Before configuring Postman, verify that your desktop or workstation can communicate with the Greenlake API endpoints over HTTPS (TCP port 443).
+Before configuring Postman, verify that your desktop or workstation can communicate with the GreenLake API endpoints over HTTPS (TCP port 443).
 
 You can use several tools to validate connectivity.
 
@@ -211,7 +211,7 @@ If connectivity tests fail, verify the following:
 * Firewall access: Ensure outbound TCP port 443 is permitted.
 * Proxy configuration: If your organization uses an HTTP proxy, configure Postman accordingly.
 * TLS certificates: Verify that the workstation trusts the certificates presented by the API endpoints.
-* Regional endpoint: Confirm that you are using the correct HPE Greenlake region.
+* Regional endpoint: Confirm that you are using the correct HPE GreenLake region for the workspace that host the X10000
 
 #### Security recommendation
 
@@ -219,11 +219,11 @@ Do not disable SSL certificate verification to work around certificate errors. I
 
 ## What's Next?
 
-Once connectivity to the global authentication and regional API endpoints is verified, the next step is to configure Postman to authenticate with Greenlake by HPE cloud management platform.
+Once connectivity to the global authentication and regional API endpoints is verified, the next step is to configure Postman to authenticate with GreenLake by HPE cloud management platform.
 
 We'll walk through four steps:
 
-1. Create an HPE Greenlake API client-credentials.
+1. Create an HPE GreenLake API client-credentials.
 2. Authenticate using Postman.
 3. Download and import the REST API definitions in JSON format.
 4. Execute your first API requests against X10000.
@@ -259,11 +259,13 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 ![Accessing Greenlake API](/img/slecting-api-access.png "Figure 2. Accessing Greenlake API from the Greenlake main menu (top left)")
 
 **Figure 2:** Accessing Greenlake API from the Greenlake main menu (top left) 
+
 4. Click on Create personal API client button as shown in **Figure 3**.
 
 ![Create personal API client](/img/create-personal-api-client.png "Figure 3. Create personal API client")
 
 **Figure 3:** Create Personal API Client
+
 5. Enter a name, such as X10000-Postman as shown in **Figure 4**.
 6. Select Greenlake platform and most services, where applicable as shown in **Figure 4**.
 7. Click Create personal API client as shown in **Figure 4**.
