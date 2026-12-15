@@ -23,6 +23,9 @@ Two winners will be selected. The winners will receive their prizes on Friday, M
 
 If you are going to HPE Tech Jam 2027, make sure to sign up for the HPE Developer Community sessions.
 
-**Demo Theater Sessions - SOL1496DEM_N - What can the HPE Developer Community do for your next customer conversation? January 13, 2027 | 01:30 PM CST
-**Breakout Session - SOL1444COM_N - Unlocking the HPE Developer Community: turning technical assets into customer value January 14, 2027 | 05:20 PM CST
+* **Demo Theater Sessions - SOL1496DEM_N - What can the HPE Developer Community do for your next customer conversation? January 13, 2027 | 01:30 PM CST**
+
+* **Breakout Session - SOL1444COM_N - Unlocking the HPE Developer Community: turning technical assets into customer value January 14, 2027 | 05:20 PM CST**
+
 As you know, we value the importance of this technical event. We expect you do as well and appreciate that you have regularly rated our sessions highly. We look forward to reconnecting with you there.
+
