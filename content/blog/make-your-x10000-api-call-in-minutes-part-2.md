@@ -8,10 +8,11 @@ disable: false
 ---
 ## This is the 2nd part of the blog series about X10000 API
 
-
 Part 3: Automating X10000 File Storage
 We'll demonstrate how to:
-•	Create NFS file shares.
-•	Configure client access.
-•	Modify file share settings.
-•	Monitor file storage resources.
+•	Create IAM user for X10000 S3 buckets
+•	Configure Access Policy
+•	Get performance charts for X10000
+
+
+Required Permissions for object service is documented in developer.greenlake.hpe.com: https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions
