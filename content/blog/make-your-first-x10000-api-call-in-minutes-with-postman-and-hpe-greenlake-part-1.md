@@ -228,14 +228,14 @@ We'll walk through four steps:
 3. Download and import the REST API definitions in JSON format.
 4. Execute your first API requests against X10000.
 
-This is the first article in a series. Future articles will explore X10000 system management, file storage, and object storage automation in greater detail.
+This is the first article in a series for introduction to X10000 REST API. Future articles will explore X10000 system management, file storage, and object storage automation in greater detail.
 
 ### Prerequisites
 
 Before getting started, you'll need:
 
-* An active Greenlake cloud user account.
-* Access to an Greenlake workspace with the required storage services.
+* An active GreenLake cloud user account.
+* Access to an GreenLake workspace with the required storage services.
 * Appropriate administrator permissions associated with your username and password as shown in **Figure 1**. which consist of:
 
   * Data Ops Manager Administrator
@@ -245,14 +245,14 @@ Before getting started, you'll need:
 
 **Figure 1:** The required permissions to perform all of REST API request
 
-* An HPE Alletra Storage MP X10000 system registered and accessible through GreenLake.
-* Latest version for the Postman (12.40.1 or later)
+* An HPE Alletra Storage MP X10000 system registered and accessible through the workspace with your GreenLake user login.
+* Latest version for the Postman (12.40.1 or later).
 
 ### Step 1. Create Your GreenLake API Client
 
 HPE GreenLake uses an API client to generate the access tokens required for API authentication.
 
-1. Sign in to Greenlake  using the username and password of administrator account.
+1. Sign in to GreenLake  using your username and password with administrator's permission.
 2. Open the Global navigation menu (top left of the Greenlake main menu as shown in **Figure 2**.
 3. Navigate to IAM & administration > API access as shown in **Figure 2**.
 
