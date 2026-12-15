@@ -1,6 +1,6 @@
 ---
 title: Make your first X10000 Greenlake API Call in minutes with Postman Part 1
-date: 2026-12-11T14:47:00.000Z
+date: 2026-12-15T08:34:00.000Z
 featuredBlog: false
 author: Ron Dharma
 authorimage: /img/face-portrait.bmp
