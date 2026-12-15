@@ -16,10 +16,20 @@ Calling all technologists, developers, AI practitionners, and  engineers! The HP
 
 Come and learn with fun!
 
-As always,the HPE Developer Community team brings in new ways to learn in a fun way. This year at Tech Jam 2027 NA in Nashville, we propose you to participate to a treasure hunt. Do not worry, no long walking needed there, we won't be sending you looking for clues in the city of Nashville. All you will be needing is an internet browser and a few minutes. The treasure hunt will be available from our HackShack. Comne and scan the associated QR code and start the hunt! It will start on Monday the 11th of January at 12.00 pm USCT and end on Friday the 15th of January at 10.00 USCT.
-
+As always,the HPE Developer Community team brings in new ways to learn in a fun way. This year at Tech Jam 2027 NA in Nashville, we propose you to participate to a simple treasure hunt. Do not worry, no long walking needed there, we won't be sending you looking for clues in the city of Nashville. All you will be needing is an internet browser and a few minutes. The treasure hunt will be available from our HackShack. Comne and scan the associated QR code and start the hunt! It will start on Monday the 11th of January at 12.00 pm USCT and end on Friday the 15th of January at 10.00 USCT.
 Two winners will be selected. The winners will receive their prizes on Friday, May 15th on the show floor at the HackShack booth at 12:15pm USCT. Please read the Terms and Conditions for participation in the HPE Developer Community Treasure Hunt found [here](https://developer.hpe.com/hackshack/hpetechjam2027NA-treasurehunt-terms-conditions/).
 
+We will also prose a Blog-a-thon allowing you to propose blog subjects. The HPE Developer Community Jury will select the best two sujects and make sure they get published soon after the event.The two selected winners will receive their prizes on Friday, May 15th on the show floor at the HackShack booth at 12:15pm USCT. To particpate to this Blog-a-thon, join us on the show floor in the Hack Shack and scan the Blog-a-thon QR Code to enter your subjects.
+
+If you are going to HPE Tech Jam 2027, make sure to sign up for the HPE Developer Community sessions.
+
+* ** Demo Theater Sessions - SOL1496DEM_N - What can the HPE Developer Community do for your next customer conversation?
+January 13, 2027 | 01:30 PM CST**
+
+* **Breakout Session - SOL1444COM_N - Unlocking the HPE Developer Community: turning technical assets into customer value
+January 14, 2027 | 05:20 PM CST**
 
 
-If you are going to TSS 2023, make sure to sign up for the HPE Developer Community sessions. As you know, we value the importance of this technical event. We expect you do as well and appreciate that you have regularly rated our sessions highly. We look forward to reconnecting with you there. As does Mathieu :-).
+
+
+As you know, we value the importance of this technical event. We expect you do as well and appreciate that you have regularly rated our sessions highly. We look forward to reconnecting with you there.
