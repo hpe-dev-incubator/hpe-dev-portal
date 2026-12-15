@@ -16,12 +16,12 @@ Calling all technologists, developers, AI practitionners, and  engineers! The HP
 
 Come and learn with fun!
 
-![](/img/screenshot-2026-12-15-at-15.16.28.png)
+![HPE Dev Community Treasure Hunt Tech Jam 2027 NA](/img/screenshot-2026-12-15-at-15.16.28.png "HPE Dev treasure Hunt")
 
 As always,the HPE Developer Community team brings in new ways to learn in a fun way. This year at Tech Jam 2027 NA in Nashville, we propose you to participate to a simple treasure hunt. Do not worry, no long walking needed there, we won't be sending you looking for clues in the city of Nashville. All you will be needing is an internet browser and a few minutes. The treasure hunt will be available from our HackShack. Comne and scan the associated QR code and start the hunt! It will start on Monday the 11th of January at 12.00 pm USCT and end on Friday the 15th of January at 10.00 USCT.
 Two winners will be selected. The winners will receive their prizes on Friday, May 15th on the show floor at the HackShack booth at 12:15pm USCT. Please read the Terms and Conditions for participation in the HPE Developer Community Treasure Hunt found [here](https://developer.hpe.com/hackshack/hpetechjam2027NA-treasurehunt-terms-conditions/).
 
-![](/img/screenshot-2026-12-15-at-15.11.27.png)
+![HPE Dev Community  Blog-a-thon Jam 2027 NA](/img/screenshot-2026-12-15-at-15.11.27.png "HPE DEV Blog-a-thon")
 
 We will also propose a Blog-a-thon allowing you to propose blog subjects. The HPE Developer Community Jury will select the best two sujects and make sure they get published soon after the event.The two selected winners will receive their prizes on Friday, May 15th on the show floor at the HackShack booth at 12:15pm USCT. To particpate to this Blog-a-thon, join us on the show floor in the Hack Shack and scan the Blog-a-thon QR Code to enter your subjects.
 
