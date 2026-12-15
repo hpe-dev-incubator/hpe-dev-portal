@@ -99,6 +99,8 @@ We'll demonstrate how to:
 •	Configure Access Policy
 •	Get performance charts for X10000
 
-Following the 1st part of this blog series (link) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000. The validation opens up opportunity for developing automation for use cases that involve X10000 prior to development of the code
+Following the 1st part of this blog series (link) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000. This quick validation opens up opportunity for developing automation for use cases that involve X10000 prior to development of the plugin or the code. 
+
+
 
 Required Permissions for object service is documented in developer.greenlake.hpe.com: https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions
