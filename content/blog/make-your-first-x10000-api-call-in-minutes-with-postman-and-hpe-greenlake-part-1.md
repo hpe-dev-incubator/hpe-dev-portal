@@ -256,9 +256,9 @@ HPE GreenLake uses an API client to generate the access tokens required for API 
 2. Open the Global navigation menu (top left of the GreenLake main menu as shown in **Figure 2**.
 3. Navigate to IAM & administration > API access as shown in **Figure 2**.
 
-![Accessing Greenlake API](/img/slecting-api-access.png "Figure 2. Accessing Greenlake API from the Greenlake main menu (top left)")
+![Accessing Greenlake API](/img/slecting-api-access.png "Figure 2. Accessing Greenlake API from the GreenLake main menu (top left)")
 
-**Figure 2:** Accessing GreenLake API from the Greenlake main menu (top left) 
+**Figure 2:** Accessing GreenLake API from the GreenLake main menu (top left) 
 
 4. Click on Create personal API client button as shown in **Figure 3**.
 
