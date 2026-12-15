@@ -457,12 +457,12 @@ Now that we have identified the device type associated with X10000, we can query
 
 With just two REST API requests, we have successfully:
 
-1. Retrieved the storage types available through Greenlake Storage Fleet REST API.
+1. Retrieved the storage types available through GreenLake Storage Fleet REST API.
 2. Identified `deviceType7` as the product family associated with X10000.
 3. Applied the `productFamily eq deviceType7` filter to discover X10000 systems.
 4. Retrieved the identity and configuration information of our registered X10000 system.
 
-This demonstrates how Greenlake Storage Fleet REST APIs simplify storage discovery and inventory management without requiring administrators to navigate through multiple management interfaces.
+This demonstrates how GreenLake Storage Fleet REST APIs simplify storage discovery and inventory management without requiring administrators to navigate through multiple management interfaces.
 
 For organizations managing multiple X10000 systems across their infrastructure, the same API requests can be incorporated into automation scripts, monitoring tools, or custom management applications.
 
@@ -470,7 +470,7 @@ For organizations managing multiple X10000 systems across their infrastructure, 
 
 ## What's next?
 
-We've now established the foundation for interacting with HPE Alletra Storage MP X10000 through HPE GreenLake REST APIs using Postman. With authentication configured and the Greenlake Storage Fleet REST API definitions imported, customers can begin exploring storage automation without building an application from scratch.
+We've now established the foundation for interacting with HPE Alletra Storage MP X10000 through HPE GreenLake REST APIs using Postman. With authentication configured and the GreenLake Storage Fleet REST API definitions imported, customers can begin exploring storage automation without building an application from scratch.
 
 This article is the starting point for a series of hands-on technical blogs.
 
