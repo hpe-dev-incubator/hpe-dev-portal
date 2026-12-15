@@ -6,6 +6,91 @@ authorimage: /img/rondbust.jpg
 thumbnailimage: /img/x10000-functions.png
 disable: false
 ---
+<style>
+/* Base article font */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333333;
+}
+
+table {
+    display: block;
+    width: max-content !important;
+    max-width: 100%;
+    overflow: auto;
+     -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    border:1px solid grey;
+}
+
+td {
+   -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    border:1px solid grey;
+    text-align: left !important;
+     font-weight: normal !important;
+    padding: 10px !important;
+}
+
+/* Format table headers */
+th,
+thead tr:first-child td {
+  -webkit-box-shadow: none;
+  -moz-box-shadow: none;
+  box-shadow: none;
+  border:1px solid grey;
+  text-align: center !important;
+  padding: 10px !important;
+  font-weight: bold !important;
+}
+
+/* All list item */
+li {
+   font-size: 18px !important;
+   line-height: 1.4;
+   max-width: none;
+}
+
+/* Make numbered list font of 18 pt */
+ol li{
+ font-size:18px !important;
+}
+
+/* Make bulleted list font of 18 pt */
+ul li{
+ font-size:18px !important;
+}
+
+/* Make hyperlinks match surrounding text */
+a {
+    font-size: inherit;
+    line-height: inherit;
+}
+
+figure {
+    display: block;
+    text-align: center;
+    margin: 18px auto;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    display: block;
+    font-size: 18px;
+    font-style: italic;
+    text-align: left;
+    margin-top: 1px;
+}
+</style>
+
 ## This is the 2nd part of the blog series about X10000 API
 
 Part 3: Automating X10000 File Storage
