@@ -20,7 +20,7 @@ export const HeroGradient = styled.div`
   inset: 0;
   background: linear-gradient(
     -42.143deg,
-    rgba(41, 45, 58, 0) 10.197%,
+    rgba(41, 45, 58, 0.75) 10.197%,
     rgb(41, 45, 58) 89.615%
   );
   pointer-events: none;
@@ -46,6 +46,11 @@ export const HeroContent = styled.div`
   flex-direction: column;
   gap: 36px;
   justify-content: flex-end;
+
+  @media (max-width: 768px) {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
 `;
 
 export const HeroBody = styled.div`

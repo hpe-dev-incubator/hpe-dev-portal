@@ -1,0 +1,9 @@
+{
+  "skill": "keyboard-navigator",
+  "scope": ["src/components/Layout/", "src/components/LayoutSideBar/theme.js", "src/components/Markdown/", "src/css/", "gatsby-browser.js"],
+  "findings": [],
+  "notes": [
+    "Static review only; the planned typography change was not yet present.",
+    "Verify paragraph and control reflow at high zoom, with text-spacing overrides, and check keyboard access to scrollable tables."
+  ]
+}

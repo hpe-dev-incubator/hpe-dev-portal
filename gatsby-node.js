@@ -52,6 +52,29 @@ const paginatedCollectionQuery = (paginatedName) => {
 exports.createPages = async ({ graphql, actions }) => {
   const { createPage } = actions;
 
+  const tagSuggestions = await graphql(`
+    {
+      allMarkdownRemark {
+        group(field: { frontmatter: { tags: SELECT } }) {
+          fieldValue
+        }
+      }
+    }
+  `);
+  if (tagSuggestions.errors) {
+    throw tagSuggestions.errors;
+  }
+  const tags = tagSuggestions.data.allMarkdownRemark.group
+    .map(({ fieldValue }) => fieldValue)
+    .filter((tag) => typeof tag === 'string' && tag.length > 0)
+    .sort((a, b) => a.localeCompare(b));
+  const adminDir = path.join(__dirname, 'public', 'admin');
+  fs.mkdirSync(adminDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(adminDir, 'tag-suggestions.json'),
+    JSON.stringify(tags),
+  );
+
   // Try to fetch special badges, but continue if service is unavailable
   try {
     // eslint-disable-next-line
@@ -171,6 +194,10 @@ exports.createPages = async ({ graphql, actions }) => {
   const greenLakeQueryResult = await graphql(
     paginatedCollectionQuery('greenlake-posts'),
   );
+  const aiQueryResult = await graphql(paginatedCollectionQuery('ai-posts'));
+  const featuredQueryResult = await graphql(
+    paginatedCollectionQuery('featured-posts'),
+  );
   const chapelQueryResult = await graphql(
     paginatedCollectionQuery('chapel-posts'),
   );
@@ -248,6 +275,8 @@ exports.createPages = async ({ graphql, actions }) => {
   setPagination(ezmeralRuntimeQueryResult);
   setPagination(spiffeQueryResult);
   setPagination(greenLakeQueryResult);
+  setPagination(aiQueryResult);
+  setPagination(featuredQueryResult);
   setPagination(chapelQueryResult);
   setPagination(grommetQueryResult);
   setPagination(alletraQueryResult);

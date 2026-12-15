@@ -1,0 +1,40 @@
+{
+  "skill": "tables-data-specialist",
+  "scope": ["src/components/Markdown/Markdown.js", "src/components/AgendaTable/index.js", "src/components/HeroContent/index.js", "content/campaign/munch-and-learn.md"],
+  "findings": [
+    {
+      "rule": "TABLE-HEADER-ASSOCIATION",
+      "wcag": "1.3.1 A",
+      "severity": "serious",
+      "location": "src/components/Markdown/Markdown.js:145",
+      "summary": "Markdown column headers are rendered through Grommet TableCell without scope, so they become data cells rather than semantic headers.",
+      "fix": "Render header cells as native th elements or pass an appropriate scope through the Grommet TableCell overrides."
+    },
+    {
+      "rule": "TABLE-MOBILE-SCROLL",
+      "wcag": "1.4.10 AA",
+      "severity": "moderate",
+      "location": "src/components/AgendaTable/index.js:7",
+      "summary": "Campaign tables lack localized scrolling and are squeezed into the available mobile width.",
+      "fix": "Wrap each table in a keyboard-focusable horizontal scrolling region with a visible focus indicator, retaining native table semantics."
+    },
+    {
+      "rule": "MOBILE-CONTENT-PADDING",
+      "wcag": "1.4.10 AA",
+      "severity": "serious",
+      "location": "src/components/HeroContent/index.js:6",
+      "summary": "Hero content keeps at least 160px horizontal padding at every viewport width.",
+      "fix": "Reduce horizontal padding at narrow breakpoints so content fits the viewport."
+    },
+    {
+      "rule": "TABLE-CAPTION",
+      "wcag": "n/a",
+      "severity": "minor",
+      "location": "content/campaign/munch-and-learn.md:10",
+      "summary": "The Munch and Learn table has no caption to identify its contents during direct table navigation.",
+      "fix": "Provide a descriptive, localizable caption."
+    }
+  ],
+  "passed": ["Campaign tables contain data rather than interactive grid controls; retain native table semantics."],
+  "notes": ["Static source review only; rendered behavior and screen-reader output were not tested."]
+}

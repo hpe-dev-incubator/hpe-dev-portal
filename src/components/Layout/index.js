@@ -1,8 +1,29 @@
 import { Box, Grommet, Main } from 'grommet';
 import React from 'react';
 import PropTypes from 'prop-types';
+import styled, { css } from 'styled-components';
 import theme from './theme';
 import './reset.css';
+
+const PageMain = styled(Main)`
+  min-width: 0;
+
+  ${({ $fullWidth }) =>
+    !$fullWidth &&
+    css`
+      @media (max-width: 768px) {
+        padding-left: 32px;
+        padding-right: 32px;
+
+        & > * {
+          margin-left: 0;
+          margin-right: 0;
+          padding-left: 0;
+          padding-right: 0;
+        }
+      }
+    `}
+`;
 
 const Layout = ({ children, fullWidth = false }) => {
   return (
@@ -13,9 +34,14 @@ const Layout = ({ children, fullWidth = false }) => {
           flex="shrink"
           fill={fullWidth ? 'horizontal' : undefined}
         >
-          <Main flex={false} fill={undefined} overflow="visible">
+          <PageMain
+            $fullWidth={fullWidth}
+            flex={false}
+            fill={undefined}
+            overflow="visible"
+          >
             {children}
-          </Main>
+          </PageMain>
         </Box>
       </Box>
     </Grommet>

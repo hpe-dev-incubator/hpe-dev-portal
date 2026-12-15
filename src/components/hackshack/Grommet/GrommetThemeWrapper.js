@@ -1,10 +1,10 @@
 import React from 'react';
 import { Grommet } from 'grommet';
-import { hpe } from 'grommet-theme-hpe';
 import { deepMerge } from 'grommet/utils';
 import PropTypes from 'prop-types';
+import { hpeTheme } from '../../Layout/theme';
 
-const customHpe = deepMerge(hpe, {
+const customHpe = deepMerge(hpeTheme, {
   global: {
     breakpoints: {
       small: {

@@ -12,6 +12,7 @@ import {
 } from 'grommet';
 import Markdown from 'markdown-to-jsx';
 import React, { forwardRef, Fragment } from 'react';
+import PropTypes from 'prop-types';
 import styled from 'styled-components';
 
 const isObject = (item) =>
@@ -114,10 +115,71 @@ const StyledMarkdownTableHeaderCell = styled(TableCell)`
 `;
 
 const MarkdownContainer = styled.div`
+  min-width: 0;
+
   strong {
     font-weight: 700;
   }
 `;
+
+const TableScroll = styled.div`
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+
+  &:focus-visible {
+    outline: 2px solid #006750;
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 768px) {
+    table {
+      width: max-content;
+      min-width: 100%;
+      table-layout: auto;
+    }
+
+    th,
+    td {
+      min-width: 160px;
+      max-width: 320px;
+    }
+  }
+`;
+
+const TableHint = styled.p`
+  display: none;
+
+  @media (max-width: 768px) {
+    display: block;
+    margin: 0 0 8px;
+    font-size: 14px;
+  }
+`;
+
+const ResponsiveTable = ({ tableComponent: TableComponent, ...props }) => (
+  <>
+    <TableHint>Scroll horizontally if needed.</TableHint>
+    <TableScroll role="region" aria-label="Scrollable table" tabIndex={0}>
+      <TableComponent {...props} />
+    </TableScroll>
+  </>
+);
+
+ResponsiveTable.propTypes = {
+  tableComponent: PropTypes.elementType.isRequired,
+};
+
+const MarkdownHeaderCell = ({
+  cellComponent: CellComponent,
+  scope = 'col',
+  ...props
+}) => <CellComponent scope={scope} {...props} />;
+
+MarkdownHeaderCell.propTypes = {
+  cellComponent: PropTypes.elementType.isRequired,
+  scope: PropTypes.string,
+};
 
 const GrommetMarkdown = forwardRef(
   ({ children, components, options, theme, ...rest }, ref) => {
@@ -153,6 +215,25 @@ const GrommetMarkdown = forwardRef(
       components,
       options && options.overrides,
     );
+
+    const tableOverride = overrides.table;
+    overrides.table = {
+      ...tableOverride,
+      component: ResponsiveTable,
+      props: {
+        ...tableOverride.props,
+        tableComponent: tableOverride.component,
+      },
+    };
+    const headerOverride = overrides.th;
+    overrides.th = {
+      ...headerOverride,
+      component: MarkdownHeaderCell,
+      props: {
+        ...headerOverride.props,
+        cellComponent: headerOverride.component,
+      },
+    };
 
     // we use Fragment as the wrapper so we can assign the ref with the div
     // wrapper can still be overridden with the options.

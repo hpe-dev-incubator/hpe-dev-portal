@@ -1,0 +1,24 @@
+{
+  "skill": "keyboard-navigator",
+  "scope": ["src/components/Markdown/Markdown.js", "src/components/AgendaTable/index.js", "src/components/PlatformHeroSectionGrommet/index.js"],
+  "findings": [
+    {
+      "rule": "KEY-001",
+      "wcag": "2.4.7 AA",
+      "severity": "moderate",
+      "location": "src/components/PlatformHeroSectionGrommet/index.js:80",
+      "summary": "Platform quick links suppress focus outlines without a visible keyboard-focus alternative.",
+      "fix": "Add a clear focus-visible indicator, retaining active-link styling separately."
+    },
+    {
+      "rule": "KEY-002",
+      "wcag": "2.1.1 A",
+      "severity": "moderate",
+      "confidence": "medium",
+      "location": "src/components/Markdown/Markdown.js:72",
+      "summary": "A horizontally scrolling table wrapper needs a keyboard-accessible way to pan its content.",
+      "fix": "Make each horizontal scroll wrapper keyboard focusable and provide a visible focus indicator."
+    }
+  ],
+  "notes": ["Static review; the scrolling wrapper is a proposed change, not an existing regression."]
+}
