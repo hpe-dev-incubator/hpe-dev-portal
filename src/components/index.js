@@ -4,16 +4,20 @@ import BlogTabs from './BlogTabs';
 import CommunityCard from './CommunityCard';
 import Content from './Content';
 import EventCard from './EventCard';
+import FeaturedBlogsSection from './FeaturedBlogsSection';
+import FeaturedEventsSection from './FeaturedEventsSection';
 import FeaturedTopicsSection from './FeaturedTopicsSection';
 import Footer from './Footer';
 import Header from './Header';
 import Hero from './Hero';
+import HeroContent from './HeroContent';
 import HighlightedText from './HighlightedText';
 import Layout from './Layout';
 import LayoutSideBar from './LayoutSideBar';
 import NewsletterCard from './NewsletterCard';
 import OpenSourceCard from './OpenSourceCard';
 import PageDescription from './PageDescription';
+import PastEventsSection from './PastEventsSection';
 import PlatformCard from './PlatformCard';
 import Questions from './Questions';
 import ResponsiveGrid from './ResponsiveGrid';
@@ -23,10 +27,12 @@ import SEO from './Seo';
 import Share from './Share';
 import SocialMedia from './SocialMedia';
 
+export * from './AgendaTable';
 export * from './BlogCard';
 export * from './Card';
 export * from './Link';
 export * from './Markdown';
+export * from './ReusableHeroSection';
 
 export {
   Aside,
@@ -35,16 +41,20 @@ export {
   CommunityCard,
   Content,
   EventCard,
+  FeaturedBlogsSection,
+  FeaturedEventsSection,
   FeaturedTopicsSection,
   Footer,
   Header,
   Hero,
+  HeroContent,
   HighlightedText,
   Layout,
   LayoutSideBar,
   NewsletterCard,
   OpenSourceCard,
   PageDescription,
+  PastEventsSection,
   PlatformCard,
   Questions,
   ResponsiveGrid,

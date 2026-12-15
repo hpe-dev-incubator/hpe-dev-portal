@@ -1,0 +1,15 @@
+{
+  "skill": "keyboard-navigator",
+  "scope": [
+    "/Users/lucasspeyer/Documents/HPE/Repos/hpe-dev-portal/src/pages/OSScontribute/index.js",
+    "/Users/lucasspeyer/Documents/HPE/Repos/hpe-dev-portal/src/components/PageDescription/index.js"
+  ],
+  "findings": [],
+  "passed": [
+    "The heading is noninteractive and does not enter the tab order, so its typography does not directly affect keyboard navigation or focus visibility.",
+    "No focus styles or interactive behavior change as part of this styling adjustment."
+  ],
+  "notes": [
+    "Visually check responsive sizes to confirm the positioned heading does not overlap adjacent focusable controls."
+  ]
+}

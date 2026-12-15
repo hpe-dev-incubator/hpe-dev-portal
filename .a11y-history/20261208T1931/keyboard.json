@@ -1,0 +1,10 @@
+{
+  "skill": "keyboard-navigator",
+  "scope": ["src/components/ReusableHeroSection/index.js", "src/templates/topic.js", "src/templates/campaign.js", "src/pages/skillup/index.js"],
+  "findings": [],
+  "notes": [
+    "Static review only; focus-indicator contrast was not measured across viewports.",
+    "Topic breadcrumbs use a white focus outline over an image and partially transparent gradients. Verify its contrast after gradient changes.",
+    "The campaign and training hero instances contain no focusable hero content."
+  ]
+}

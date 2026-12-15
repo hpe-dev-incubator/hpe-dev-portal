@@ -52,6 +52,29 @@ const paginatedCollectionQuery = (paginatedName) => {
 exports.createPages = async ({ graphql, actions }) => {
   const { createPage } = actions;
 
+  const tagSuggestions = await graphql(`
+    {
+      allMarkdownRemark {
+        group(field: { frontmatter: { tags: SELECT } }) {
+          fieldValue
+        }
+      }
+    }
+  `);
+  if (tagSuggestions.errors) {
+    throw tagSuggestions.errors;
+  }
+  const tags = tagSuggestions.data.allMarkdownRemark.group
+    .map(({ fieldValue }) => fieldValue)
+    .filter((tag) => typeof tag === 'string' && tag.length > 0)
+    .sort((a, b) => a.localeCompare(b));
+  const adminDir = path.join(__dirname, 'public', 'admin');
+  fs.mkdirSync(adminDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(adminDir, 'tag-suggestions.json'),
+    JSON.stringify(tags),
+  );
+
   // Try to fetch special badges, but continue if service is unavailable
   try {
     // eslint-disable-next-line
@@ -171,6 +194,10 @@ exports.createPages = async ({ graphql, actions }) => {
   const greenLakeQueryResult = await graphql(
     paginatedCollectionQuery('greenlake-posts'),
   );
+  const aiQueryResult = await graphql(paginatedCollectionQuery('ai-posts'));
+  const featuredQueryResult = await graphql(
+    paginatedCollectionQuery('featured-posts'),
+  );
   const chapelQueryResult = await graphql(
     paginatedCollectionQuery('chapel-posts'),
   );
@@ -248,6 +275,8 @@ exports.createPages = async ({ graphql, actions }) => {
   setPagination(ezmeralRuntimeQueryResult);
   setPagination(spiffeQueryResult);
   setPagination(greenLakeQueryResult);
+  setPagination(aiQueryResult);
+  setPagination(featuredQueryResult);
   setPagination(chapelQueryResult);
   setPagination(grommetQueryResult);
   setPagination(alletraQueryResult);
@@ -271,6 +300,79 @@ exports.createPages = async ({ graphql, actions }) => {
   // setPagination(hpeOpsrampQueryResult);
   // setPagination(hpeMorpheusQueryResult);
   setPagination(othersQueryResult);
+
+  // Build a folder -> subheader config map from category landing pages
+  // (e.g. HPE Storage, HPE Compute, HPE Networking) whose quickLinks are
+  // flagged subNav: true. Every platform page whose folder is either the
+  // category page itself or one of its subNav siblings picks up the same
+  // subheader config, so it persists across product detail pages too.
+  const subNavQueryResult = await graphql(`
+    {
+      allMarkdownRemark(
+        filter: {
+          fields: { sourceInstanceName: { eq: "platform" } }
+          frontmatter: { quickLinks: { elemMatch: { subNav: { eq: true } } } }
+        }
+      ) {
+        edges {
+          node {
+            fields {
+              slug
+            }
+            frontmatter {
+              title
+              quickLinks {
+                label
+                url
+                subNav
+              }
+            }
+          }
+        }
+      }
+    }
+  `);
+
+  if (subNavQueryResult.errors) {
+    throw subNavQueryResult.errors;
+  }
+
+  const folderToSubNav = {};
+  const ownCategoryFolders = new Set();
+
+  // Pass 1: every category page always keeps its own subheader config, even
+  // if another category page also lists it as one of its subNav siblings.
+  subNavQueryResult.data.allMarkdownRemark.edges.forEach(({ node }) => {
+    const categoryFolder = node.fields.slug.split('/')[1];
+    const siblings = (node.frontmatter.quickLinks || [])
+      .filter((link) => link.subNav)
+      .map((link) => ({ title: link.label, href: link.url }));
+
+    if (!siblings.length) return;
+
+    folderToSubNav[categoryFolder] = {
+      title: node.frontmatter.title,
+      parentHref: '/platforms',
+      homeHref: `/platform${node.fields.slug}`,
+      navLinks: siblings,
+    };
+    ownCategoryFolders.add(categoryFolder);
+  });
+
+  // Pass 2: have each sibling inherit its category's subheader, unless that
+  // sibling is itself a category page with its own config from pass 1.
+  Object.keys(folderToSubNav).forEach((categoryFolder) => {
+    const subNavConfig = folderToSubNav[categoryFolder];
+    subNavConfig.navLinks.forEach((sibling) => {
+      // Siblings can live under either /platform/ or /greenlake/ (e.g. HPE
+      // Compute Ops Management is sourced from content/greenlake but still
+      // needs to inherit the HPE Compute subheader).
+      const match = sibling.href.match(/^\/(?:platform|greenlake)\/([^/]+)\//);
+      if (match && !ownCategoryFolders.has(match[1])) {
+        folderToSubNav[match[1]] = subNavConfig;
+      }
+    });
+  });
 
   return graphql(`
     {
@@ -347,6 +449,7 @@ exports.createPages = async ({ graphql, actions }) => {
             context: {
               slug: post.node.fields.slug,
               tagRE: arrayToRE(post.node.frontmatter.tags),
+              subNavConfig: folderToSubNav[slug.split('/')[1]] || null,
             },
           });
         } else if (post.node.fields.sourceInstanceName === 'greenlake') {
@@ -361,6 +464,7 @@ exports.createPages = async ({ graphql, actions }) => {
             context: {
               slug: post.node.fields.slug,
               tagRE: arrayToRE(post.node.frontmatter.tags),
+              subNavConfig: folderToSubNav[slug.split('/')[1]] || null,
             },
           });
         } else if (post.node.fields.sourceInstanceName === 'event') {

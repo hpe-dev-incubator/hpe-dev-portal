@@ -13,6 +13,7 @@ quickLinks:
     url: '/platform/hpe-alletra-B10000/home/'
   - label: 'HPE Alletra MP X10000'
     url: '/platform/hpe-alletra-X10000/home/'
+    subNav: true
   - label: 'HPE Zerto Software'
     url: '/platform/hpe-zerto-software/home/'
   - label: 'HPE SimpliVity PC1000'

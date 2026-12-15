@@ -1,0 +1,17 @@
+{
+  "skill": "tables-data-specialist",
+  "scope": [
+    "src/components/Markdown/Markdown.js",
+    "src/pages/OSScontribute/index.js",
+    "content/osscontribute/osscontribute.md",
+    "src/templates/campaign.js"
+  ],
+  "findings": [],
+  "notes": [
+    "Preserve the OSS contribution table's existing wide-table behavior: its content CSS uses display:block, max-width:100%, and overflow:auto. The page renders that Markdown directly.",
+    "Border styling is locally customized: core Markdown tables suppress cell borders and use row separators; campaign agenda tables suppress table and cell borders; the OSS table explicitly sets grey borders on its table and cells."
+  ],
+  "passed": [
+    "Reviewed in-scope table rendering and existing horizontal overflow behavior for border-change constraints."
+  ]
+}
