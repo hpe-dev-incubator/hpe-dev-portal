@@ -119,20 +119,23 @@ Today, one the first phase of the lifecycle of the object storage in X10000 is t
 
 ### Create access policy for X10000 buckets
 
-```{
+```json
+  {
   "name":"read-from-bucket-a",
-  "Version": "2012-10-17",
-  "Statement": [
+  "version": "2012-10-17",
+  "statement": [
     {
-      "Sid": "ListAllBuckets",
-      "Effect": "Allow",
-      "Action": "s3:ListAllMyBuckets",
-      "Resource": "*"
+      "sid": "ListAllBuckets",
+      "effect": "ALLOW",
+      "action": [
+        "s3:ListAllMyBuckets"
+      ],
+      "resource": "*"
     },
     {
-      "Sid": "S3BucketAndObjectReadAccess",
-      "Effect": "Allow",
-      "Action": [
+      "sid": "S3BucketAndObjectReadAccess",
+      "effect": "ALLOW",
+      "action": [
         "s3:GetBucketLocation",
         "s3:GetBucketTagging",
         "s3:GetObjectTagging",
@@ -146,7 +149,7 @@ Today, one the first phase of the lifecycle of the object storage in X10000 is t
         "s3:GetBucketObjectLockConfiguration",
         "s3:GetObjectRetention"
       ],
-      "Resource": [
+      "resource": [
         "arn:aws:s3:::bucket-a/",
         "arn:aws:s3:::bucket-a/*"
       ]
@@ -154,4 +157,3 @@ Today, one the first phase of the lifecycle of the object storage in X10000 is t
   ]
 }
 ```
-
