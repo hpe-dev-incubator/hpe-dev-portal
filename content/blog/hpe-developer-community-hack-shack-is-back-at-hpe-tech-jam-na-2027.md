@@ -25,7 +25,7 @@ Come and learn with fun!
 
 As always,the HPE Developer Community team brings in new ways to learn in a fun way. This year at Tech Jam 2027 NA in Nashville, we propose you to participate to a treasure hunt. Do not worry, no long walk needed there, we won't be sending you looking for clues in the city of Nashville. All you need is an internet browser and a few minutes. The treasure hunt will be available from our Hack Shack. Come and scan the associated QR code and start the hunt! It will start on Monday the 11th of January at 12.00 pm USCT and end on Friday the 15th of January at 10.00 am USCT.
 
-Two winners will be selected. The winners will receive their prizes on Friday, May 15th on the show floor at the HackShack booth at 12:15pm USCT. Please read the Terms and Conditions for participation in the HPE Developer Community Treasure Hunt found [here](https://developer.hpe.com/hackshack/hpetechjam2027NA-treasurehunt-terms-conditions/).
+Two winners will be selected. The winners will receive their prizes on Friday, January 15th on the show floor at the HackShack booth at 12:15pm USCT. Please read the Terms and Conditions for participation in the HPE Developer Community Treasure Hunt found [here](https://developer.hpe.com/hackshack/hpetechjam2027NA-treasurehunt-terms-conditions/).
 
 ![HPE DEV Blog-a-thon](/img/screenshot-2026-12-15-at-15.11.27.png "HPE DEV Blog-a-thon Tech Jam 27 NA")
 
