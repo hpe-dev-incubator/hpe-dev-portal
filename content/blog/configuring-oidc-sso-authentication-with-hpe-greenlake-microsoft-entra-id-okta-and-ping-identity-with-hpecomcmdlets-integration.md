@@ -8,6 +8,7 @@ authorimage: https://gravatar.com/avatar/860078c878ca0391edea34a9631842b4c4effbf
 thumbnailimage: ""
 disable: false
 tags:
+  - hpe-greenlake
   - GreenLake
   - oidc
   - sso
