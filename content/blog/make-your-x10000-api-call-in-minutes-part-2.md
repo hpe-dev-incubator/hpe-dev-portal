@@ -121,16 +121,15 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 
 1. Create variable called `{{oldUrl}}` in the DSCC API Environments that is associated with the A HPE GreenLake API for data services Collection.
 2. Add the following `URL:https://us1.data.greenlake.hpe.com` into the value. Please ensure that this end-point is reachable from the Postman desktop that you use using techniques that were discussed in Part 1 of this blog posting series.
-3. Create another variable called `{{taskId}}` that is associated with the response from the PUT or PATCH API REST API that will be covered below.
+3. Create another variable called `{{taskId}}` that is associated with the response from the PUT or PATCH API REST API that will be covered later in this blog posting.
 
+![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
 
-4. Add a folder called `common` at the this collection to share the access token for GreenLake API.
-5. Add a folder called {Id} under the folder `common`.
-6. At the base of the `common` folder, create the task request API for generic query for tasks called `GET {{oldUrl}}/api/v1/tasks`.  
-7. Add the following keys: offset, limit and filter where values of numbers for offset and limit, and filter example: rootTask.id eq `{{TaskId}}`.
-8. At the base of the `{Id}`folder, create the task request API for specific query for task given a `{{TaskId}}`called `GET {{oldUrl}}/api/v1/tasks/{{taskId}}`.
-
-
+1. Add a folder called `common` at the this collection to share the access token for GreenLake API.
+2. Add a folder called {Id} under the folder `common`.
+3. At the base of the `common` folder, create the task request API for generic query for tasks called `GET {{oldUrl}}/api/v1/tasks`.  
+4. Add the following keys: offset, limit and filter where values of numbers for offset and limit, and filter example: rootTask.id eq `{{TaskId}}`.
+5. At the base of the `{Id}`folder, create the task request API for specific query for task given a `{{TaskId}}`called `GET {{oldUrl}}/api/v1/tasks/{{taskId}}`.
 
 ### Create S3 user for X10000 S3 access
 
@@ -181,3 +180,5 @@ Some of the syntax requirements for X10K in comparison to AWS S3 access list jso
 \* All keys must be lower case
 
 \* The effects must be UPPER CASE e.g. ALLOW
+
+![]()
