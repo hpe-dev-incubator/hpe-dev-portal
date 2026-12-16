@@ -9,6 +9,7 @@ disable: false
 tags:
   - HPE DEV
   - HPE Tech Jam
+  - community
 ---
 ![Nashville convention center](/img/techjamna2027.png "HPE TechJam NA 2027 - Nashville Convention Center")
 
