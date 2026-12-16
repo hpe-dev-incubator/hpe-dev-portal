@@ -96,22 +96,62 @@ figcaption {
 Automating X10000 Object Service
 
 We'll demonstrate how to:
+
 * Create IAM user for X10000 S3 buckets
 * Configure Access Policy
 * Get performance charts for X10000
 
-Following the first part of this blog series (link) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000. This quick validation opens up opportunity for developing automation for use cases that involve X10000 prior to development of automation harness and codes.
+Following the first part of this blog series (link) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000 by using Postman. This effortless validation opens up opportunity for developing automation for X10000 use cases prior to development of automation harness and codes.
 
 Deploying Object service REST API
+
 1. To load this REST API, download the json spec for Object Service from the GreenLake API
-2. Import this json spec into the current POSTMAN and migrate the object folder under the configured COLLECTIONS as described in Part 1 from this blog series. (link)
+2. Import this json spec into the configured collections
+3. migrate the object folder under the configured COLLECTIONS as described in Part 1 from this blog series. (link)
 
-
- 
+![Import object store API for X10000](/img/import-and-migrate-object-store-collection.png "Figure X. Setup of the postman collection for X10000 object store API")
 
 Required Permissions for object service is documented in developer.greenlake.hpe.com: https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions
 
 ### Create S3 user for X10000 S3 access
 
 Today, one the first phase of the lifecycle of the object storage in X10000 is the creation of S3 client user credential. GreenLake object storage service provide this capabilty
+
+### Create access policy for X10000 buckets
+
+```{
+  "name":"read-from-bucket-a",
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ListAllBuckets",
+      "Effect": "Allow",
+      "Action": "s3:ListAllMyBuckets",
+      "Resource": "*"
+    },
+    {
+      "Sid": "S3BucketAndObjectReadAccess",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetBucketLocation",
+        "s3:GetBucketTagging",
+        "s3:GetObjectTagging",
+        "s3:GetObject",
+        "s3:ListBucket",
+        "s3:ListMultipartUploadParts",
+        "s3:GetBucketVersioning",
+        "s3:GetObjectVersion",
+        "s3:GetObjectVersionTagging",
+        "s3:ListBucketVersions",
+        "s3:GetBucketObjectLockConfiguration",
+        "s3:GetObjectRetention"
+      ],
+      "Resource": [
+        "arn:aws:s3:::bucket-a/",
+        "arn:aws:s3:::bucket-a/*"
+      ]
+    }
+  ]
+}
+```
 
