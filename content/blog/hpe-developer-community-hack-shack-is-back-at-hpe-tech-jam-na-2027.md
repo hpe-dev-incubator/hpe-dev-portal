@@ -10,7 +10,7 @@ tags:
   - HPE DEV
   - HPE Tech Jam
 ---
-![](/img/techjamna2027.png)
+![Nashville convention center](/img/techjamna2027.png)
 
 Calling all technologists, developers, AI practitionners, and  engineers! The HPE Developer Community is excited to welcome you to Nashville (Tenessee), January 11-15, 2027 at the Hack Shack at HPE Tech Jam 2027. The Hack Shack is a place specifically focused on software – from development, to design, to use. There, you can connect with our experts in whiteboard sessions, try our unique workshops-on-demand, and go on a treasure hunt to discover a wealth of resources for open source and HPE technologies. You could become a contributor too by participating to our blog-a-thon. It’s a fun place to collaborate, learn, expand your technology skills, and win prizes!
 
