@@ -103,7 +103,7 @@ We'll demonstrate how to:
 
 Following the first part of this blog series (link) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000 by using Postman. This effortless validation opens up opportunity for developing automation for X10000 use cases prior to development of automation harness and codes.
 
-Deploying Object service REST API
+### Deploying Object service REST API
 
 1. To load this REST API, download the json spec for Object Service from the GreenLake API
 2. Import this json spec into the configured collections
@@ -112,6 +112,16 @@ Deploying Object service REST API
 ![Import object store API for X10000](/img/import-and-migrate-object-store-collection.png "Figure X. Setup of the postman collection for X10000 object store API")
 
 Required Permissions for object service is documented in developer.greenlake.hpe.com: https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions
+
+### Additional REST API request for POST (creation API)
+
+NOTE: This is currently manually added as a workaround and I will update this posting once there is json definition API available and can be easily imported like object store API.
+
+For every API request that is asynchronously executed, (e.g. POST, PATCH), GreenLake API will return Task Id. User will use the Task Id to figure out if the submitted REST API completed successfully
+
+1. Create variable called `{{oldUrl}}` in the DSCC API Environments that is associated with the A HPE GreenLake API for data services Collection.
+2. Add the following `URL:https://us1.data.greenlake.hpe.com` into the value. Please ensure that this end-point is reachable from the Postman desktop that you use using techniques that were discussed in Part 1 of this blog posting series.
+3. Add a folder called `common `at the  
 
 ### Create S3 user for X10000 S3 access
 
@@ -150,10 +160,15 @@ Today, one the first phase of the lifecycle of the object storage in X10000 is t
         "s3:GetObjectRetention"
       ],
       "resource": [
-        "arn:aws:s3:::bucket-a/",
-        "arn:aws:s3:::bucket-a/*"
+        "arn:aws:s3:::bucket-a/"
       ]
     }
   ]
 }
 ```
+
+Some of the syntax requirements for X10K in comparison to AWS S3 access list json:
+
+\* All keys must be lower case
+
+\* The effects must be UPPER CASE e.g. ALLOW
