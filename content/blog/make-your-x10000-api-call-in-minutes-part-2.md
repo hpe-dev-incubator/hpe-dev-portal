@@ -101,7 +101,7 @@ We'll demonstrate how to:
 * Configure Access Policy
 * Get performance charts for X10000
 
-Following the first part of this blog series (link) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000 by using Postman. This effortless validation opens up opportunity for developing automation for X10000 use cases prior to development of automation harness and codes.
+Following the first part of this blog series called [Make your first X10000 GreenLake API Call in minutes with Postman Part 1 | HPE Developer Portal ](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000 by using Postman. This effortless validation opens up opportunity for developing automation for X10000 use cases prior to development of automation harness and codes.
 
 ### Deploying Object service REST API
 
@@ -121,7 +121,7 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 
 1. Create variable called `{{oldUrl}}` in the DSCC API Environments that is associated with the A HPE GreenLake API for data services Collection.
 2. Add the following `URL:https://us1.data.greenlake.hpe.com` into the value. Please ensure that this end-point is reachable from the Postman desktop that you use using techniques that were discussed in Part 1 of this blog posting series.
-3. Add a folder called `common `at the  
+3. Add a folder called `common`at the  
 
 ### Create S3 user for X10000 S3 access
 
