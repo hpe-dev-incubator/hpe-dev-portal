@@ -24,11 +24,13 @@ Two winners will be selected. The winners will receive their prizes on Friday, M
 
 ![HPE DEV Blog-a-thon](/img/screenshot-2026-12-15-at-15.11.27.png "HPE DEV Blog-a-thon Tech Jam 27 NA")
 
-We will also offer a Blog-a-thon where you can propose blog subjects. The HPE Developer Community Jury will select the best two subjects and make sure they get published soon after the event. The two selected winners will receive their prizes on Friday, May 15th on the show floor at the Hack Shack booth at 12:15 pm USCT. To participate in this Blog-a-thon, join us on the show floor in the Hack Shack and scan the Blog-a-thon QR code to enter your subjects.(A maximum of 2 subjects per participant)
+We will also offer a Blog-a-thon where you can propose blog subjects. The HPE Developer Community Jury will select the best two subjects and make sure they get published soon after the event. 
 
+To participate in this Blog-a-thon, join us on the show floor in the Hack Shack and  scan the associated Blog-a-thon QR code and start your submission! It will start on Monday the 11th of January at 12.00 pm USCT and end on Friday the 15th of January at 10.00 am USCT. A maximum of 2 subjects per participant.
 
+The two selected winners will receive their prizes on Friday, January 15th on the show floor at the Hack Shack booth at 12:15 pm USCT. 
 
-If you are going to HPE Tech Jam 2027, make sure to sign up for the HPE Developer Community sessions.
+If you are going to HPE Tech Jam 2027, make sure to sign up for the HPE Developer Community sessions. They are avaible in the [agenda](https://static.rainfocus.com/hpenterprises/27techjamams/static/staticfile/staticfile/UPDATED%2030356_HPE_TechJam27_NASHVILLE_Agenda_07_01%20with%20lockup_1793375663103001IWwF.pdf). You can already register for them.
 
 * **Demo Theater Sessions - SOL1496DEM_N - What can the HPE Developer Community do for your next customer conversation? January 13, 2027 | 01:30 PM CST**
 * **Breakout Session - SOL1444COM_N - Unlocking the HPE Developer Community: turning technical assets into customer value January 14, 2027 | 05:20 PM CST**
