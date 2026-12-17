@@ -125,11 +125,14 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 
 ![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
 
-1. Add a folder called `common` at the this collection to share the access token for GreenLake API.
-2. Add a folder called {Id} under the folder `common`.
-3. At the base of the `common` folder, create the task request API for generic query for tasks called `GET {{oldUrl}}/api/v1/tasks`.  
-4. Add the following keys: offset, limit and filter where values of numbers for offset and limit, and filter example: rootTask.id eq `{{TaskId}}`.
-5. At the base of the `{Id}`folder, create the task request API for specific query for task given a `{{TaskId}}`called `GET {{oldUrl}}/api/v1/tasks/{{taskId}}`.
+4. Add a folder called `common` at the this collection to share the access token for GreenLake API.
+5. Add a folder called {Id} under the folder `common`.
+6. At the base of the `common` folder, create the task request API for generic query for tasks called `GET {{oldUrl}}/api/v1/tasks`.  
+7. Add the following keys: offset, limit and filter where values of numbers for offset and limit, and filter example: rootTask.id eq `{{TaskId}}`.
+
+
+
+8. At the base of the `{Id}`folder, create the task request API for specific query for task given a `{{TaskId}}`called `GET {{oldUrl}}/api/v1/tasks/{{taskId}}`.
 
 ### Create S3 user for X10000 S3 access
 
