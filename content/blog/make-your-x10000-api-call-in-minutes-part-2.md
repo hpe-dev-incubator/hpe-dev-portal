@@ -132,7 +132,7 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 
 ![Get task general](/img/get-task-with-id.png "Figure Y. The general task request")
 
-4. At the base of the `{Id}`folder, create the task request API for specific query for task given a `{{TaskId}}`called `GET {{oldUrl}}/api/v1/tasks/{{taskId}}`.
+8. At the base of the `{Id}`folder, create the task request API for specific query for task given a `{{TaskId}}`called `GET {{oldUrl}}/api/v1/tasks/{{taskId}}`.
 
 ![Get task Id](/img/get-task-with-id.png "Figure Z. The specific task request")
 
