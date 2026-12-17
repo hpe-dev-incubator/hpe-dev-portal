@@ -143,7 +143,7 @@ Learn how to host and administer any Citrix service on HPE SimpliVity
 
 ### [PowerShell Module ![](Github)](https://github.com/atkinsroy/HPESimpliVity)
 
-- [Visit the priject website on GitHub](https://github.com/atkinsroy/HPESimpliVity)
+- [Visit the project website on GitHub](https://github.com/atkinsroy/HPESimpliVity)
 
 ### [Python SDK ![](Github)](https://github.com/HewlettPackard/simplivity-python)
 
