@@ -130,11 +130,12 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 6. At the base of the `common` folder, create the task request API for generic query for tasks called `GET {{oldUrl}}/api/v1/tasks`.  
 7. Add the following keys: offset, limit and filter where values of numbers for offset and limit, and filter example: rootTask.id eq `{{TaskId}}`.
 
-![Get task general](/img/get-task-with-id.png "Figure Y. The general task request")
+![Get task general](/img/general-get-tasks.png "Figure Y. The general task request")
 
-8. At the base of the `{Id}`folder, create the task request API for specific query for task given a `{{TaskId}}`called `GET {{oldUrl}}/api/v1/tasks/{{taskId}}`.
+8. At the base of the `{Id}`folder, create the task request API for specific query for task given a `{{TaskId}}` called `GET {{oldUrl}}/api/v1/tasks/:id`.
+9. Add the key id and add values using `{{TaskId}}` from the DSCC API environment variables.
 
-![Get task Id](/img/get-task-with-id.png "Figure Z. The specific task request")
+![Get task Id specific](/img/get-task-with-id.png "Figure Z. The specific task request")
 
 ### Create S3 user for X10000 S3 access
 
