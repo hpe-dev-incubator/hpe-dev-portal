@@ -141,7 +141,7 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 
 ### Create bucket and assign the required policy
 using `POST {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`
-where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :systemId contains the serial number for the X10000 for this exercise. To set any of the features for the bucket, the json below display the syntax for configuration as shown in the following table:
+where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :systemId contains the serial number for the X10000 for this exercise. To set any of the features for the bucket, the json below display the syntax for configuration body as shown in the following table:
 
 | *key* | *value* | *descriptions* |
 | --- | --- | --- |
@@ -182,12 +182,9 @@ where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :syst
 }
 ```
 
-
-
 The REST API perform the creation of the bucket is using POST which will return 0x202 Accepted. In the body of Response, taskUrl returned taskId with status: SUBMITTED. To figure out whether this API completes successfully, use the GET task REST API and supply the Id as shown in the Figure X.
 
 To figure out the bucket Id, issue the `GET {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`. In the params of this REST API request, check the key `select`  with value of `id,name`. Additionally use the key filter with value of `name eq "test-1"`. The response body will be able to show bucketId that will be used for more REST API as shown in Figure X
-
 
 ### Create access policy for X10000 buckets
 To use special access policy where you want to limit the access to only a single bucket, you will use the json structure as shown below. The access policy use 2 different level of permissions at the root of the S3 array and at the bucket with access.
@@ -232,9 +229,11 @@ To use special access policy where you want to limit the access to only a single
 
 Some of the syntax requirements for X10K in comparison to AWS S3 access list json:
 
-\* All keys must be lower case
-
-\* The effects must be UPPER CASE e.g. ALLOW
+* All keys used for the json body be all lower case  e.g. name vs Name vs NAME
+* The effects params must be UPPER CASE e.g. ALLOW
+* The resource spec for a bucket implicitly implies the content of the bucket e.g. arn:aws:s3:::bucket-a/  meant  
+   * arn:aws:s3:::bucket-a/
+   * arn:aws:s3:::bucket-a/*
 
 ### Create S3 user for X10000 S3 access
 
