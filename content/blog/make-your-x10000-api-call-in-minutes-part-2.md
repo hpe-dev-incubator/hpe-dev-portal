@@ -93,12 +93,12 @@ figcaption {
 
 ## Part 2: REST API calls for HPE Alletra Storage MP X10000 Object Service
 
-Automating X10000 Object Service
+Any operations in the object-store service are done using this GreenLake Object Service REST API. Therefore, any automation with the X10000 object services are accomplished through this REST API service.
 
-We'll demonstrate how to:
-
-* Create IAM user for X10000 S3 buckets
+In this blog post I will demonstrate how to:
+* Create bucket for the required capacity
 * Configure Access Policy
+* Create IAM user for X10000 S3 buckets
 * Get performance charts for X10000
 
 Following the first part of this blog series called [Make your first X10000 GreenLake API Call in minutes with Postman Part 1 | HPE Developer Portal ](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/) you have discovered the effortless way to explore, and exercise GreenLake REST API for X10000 by using Postman. This effortless validation opens up opportunity for developing automation for X10000 use cases prior to development of automation harness and codes.
@@ -158,7 +158,13 @@ where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :syst
 }
 ```
 
+The REST API perform the creation of the bucket is using POST which will return 0x202 Accepted. In the body of Response, taskUrl returned taskId with status: SUBMITTED. To figure out whether this API completes successfully, use the GET task REST API and supply the Id as shown in the Figure X.
+
+To figure out the bucket Id, issue the `GET {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`. In the params of this REST API request, check the key `select`  with value of `id,name`. Additionally use the key filter with value of `name eq "test-1"`. The response body will be able to show bucketId that will be used for more REST API as shown in Figure X
+
+
 ### Create access policy for X10000 buckets
+To use special access policy where you want to limit the access to only a single bucket, you will use the json structure as shown below. The access policy use 2 different level of permissions at the root of the S3 array and at the bucket with access.
 
 ```json
   {
