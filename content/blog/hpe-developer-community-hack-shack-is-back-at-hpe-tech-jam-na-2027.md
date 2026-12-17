@@ -1,6 +1,6 @@
 ---
 title: HPE Developer Community Hack Shack is back at HPE Tech Jam NA 2027
-date: 2026-12-10T10:56:00.000Z
+date: 2026-12-17T10:56:00.000Z
 featuredBlog: true
 priority: 1
 author: Frederic Passeron
