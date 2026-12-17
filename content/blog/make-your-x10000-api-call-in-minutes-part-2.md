@@ -212,4 +212,5 @@ Some of the syntax requirements for X10K in comparison to AWS S3 access list jso
 
 ### Create S3 user for X10000 S3 access
 
+Use the POST 
 Today, one the first phase of the lifecycle of the object storage in X10000 is the creation of S3 client user credential. GreenLake object storage service provide this capability.
