@@ -48,6 +48,8 @@ HPE storage and data platform solutions span the modern hybrid cloud estate, fro
 * [HPE Data Fabric Software](/platform/hpe-data-fabric-software/home/) — unified data management and analytics platform for distributed data, AI, and modern application environments.
 * [HPE Zerto Software](/platform/hpe-zerto-software/home/) — continuous data protection, disaster recovery, and cloud mobility for business-critical workloads.
 * [HPE SimpliVity PC1000](/platform/hpe-simplivity/home/) — hyperconverged infrastructure with native data protection for virtualized workloads.
+
+  
 ## Legacy and adjacent storage products
 
 * [HPE Alletra 5000/6000 and Nimble Storage](/platform/hpe-nimble-storage/home/) — enterprise storage solutions for mixed workloads and modern application environments.
