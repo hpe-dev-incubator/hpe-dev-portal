@@ -10,6 +10,6 @@ tags:
   - AI
   - storage
   - MCP
-  - alletra
+  - hpe-alletra-b10000
 ---
 external blog
