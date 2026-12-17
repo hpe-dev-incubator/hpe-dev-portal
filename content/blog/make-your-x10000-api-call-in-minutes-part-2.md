@@ -137,9 +137,26 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 
 ![Get task Id specific](/img/get-task-with-id.png "Figure Z. The specific task request")
 
-### Create S3 user for X10000 S3 access
+## Now we are ready to use GreenLake object storage API 
 
-Today, one the first phase of the lifecycle of the object storage in X10000 is the creation of S3 client user credential. GreenLake object storage service provide this capability.
+### Create bucket and assign the policy
+using `POST {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`
+where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :systemId contains the serial number for the X10000 for this exercise.
+
+```json
+{
+  "name": "test-1",
+  "bucketTags": [
+    {
+      "key": "owner",
+      "value": "rr"
+    }
+  ],
+  "compression": "ENABLED",
+  "notificationService": "DISABLED",
+  "notificationServiceConfiguration": null
+}
+```
 
 ### Create access policy for X10000 buckets
 
@@ -186,3 +203,7 @@ Some of the syntax requirements for X10K in comparison to AWS S3 access list jso
 \* All keys must be lower case
 
 \* The effects must be UPPER CASE e.g. ALLOW
+
+### Create S3 user for X10000 S3 access
+
+Today, one the first phase of the lifecycle of the object storage in X10000 is the creation of S3 client user credential. GreenLake object storage service provide this capability.
