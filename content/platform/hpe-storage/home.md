@@ -9,15 +9,21 @@ date: 2026-08-17T00:00:00+00:00
 active: true
 quickLinks:
   - label: 'HPE Data Fabric Software'
+    url: '/platform/hpe-data-fabric-software/home'
+    subNav: true
   - label: 'HPE Alletra MP B10000'
     url: '/platform/hpe-alletra-B10000/home/'
+    subNav: true
   - label: 'HPE Alletra MP X10000'
     url: '/platform/hpe-alletra-X10000/home/'
     subNav: true
   - label: 'HPE Zerto Software'
     url: '/platform/hpe-zerto-software/home/'
+    subNav: true
   - label: 'HPE SimpliVity PC1000'
     url: '/platform/hpe-simplivity/home/'
+    subNav: true
+    
 tags:
   - hpe-storage
   - data platforms
