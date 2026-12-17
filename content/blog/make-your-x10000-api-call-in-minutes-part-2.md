@@ -96,7 +96,7 @@ figcaption {
 Any operations in the object-store service are done using this GreenLake Object Service REST API. Therefore, any automation with the X10000 object services are accomplished through this REST API service.
 
 In this blog post I will demonstrate how to:
-* Create bucket for the required capacity
+* Create bucket with protection features and 
 * Configure Access Policy
 * Create IAM user for X10000 S3 buckets
 * Get performance charts for X10000
@@ -139,24 +139,50 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 
 ## Now we are ready to use GreenLake object storage API 
 
-### Create bucket and assign the policy
+### Create bucket and assign the required policy
 using `POST {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`
-where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :systemId contains the serial number for the X10000 for this exercise.
+where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :systemId contains the serial number for the X10000 for this exercise. To set any of the features for the bucket, the json below display the syntax for configuration as shown in the following table:
+
+| *key* | *value* | *descriptions* |
+| --- | --- | --- |
+| Bucket Tags | key/value | A series of key values for tagging the created bucket |
+| Compression | enabled/disabled | Enabling or Disabling compression |
+| spaceQuota | quotaLimitWarningBytes/quotaLimitBytes | Capacity set for warning and hard quota |
+| name | name of the newly created buckets | follow the strings limitation for bucket name | 
+| notification service | Kafka event registration | set up the endpoint for X10000 data intelligence |
+| objectLockConfiguration | setup for object lock inside this bucket | setting, default retention mode, retention time |
+| versioning | setup for versioning | tied with the object lock |
 
 ```json
 {
-  "name": "test-1",
   "bucketTags": [
     {
       "key": "owner",
-      "value": "rr"
+      "value": "rrd"
     }
   ],
   "compression": "ENABLED",
+  "spaceQuota": {
+    "quotaLimitWarningBytes": 107374182400,
+    "quotaLimitBytes": 214748364800
+  },
+  "name": "rrd-bucket-5",
   "notificationService": "DISABLED",
-  "notificationServiceConfiguration": null
+  "notificationServiceConfiguration": {},
+  "objectLockConfiguration": {
+    "objectLockEnabled": "ENABLED",
+    "rule": {
+      "defaultRetention": {
+        "days": 1,
+        "mode": "GOVERNANCE"
+      }
+    }
+  },
+  "versioning": "ENABLED"
 }
 ```
+
+
 
 The REST API perform the creation of the bucket is using POST which will return 0x202 Accepted. In the body of Response, taskUrl returned taskId with status: SUBMITTED. To figure out whether this API completes successfully, use the GET task REST API and supply the Id as shown in the Figure X.
 
