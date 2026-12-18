@@ -140,20 +140,30 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 
 ## Now we are ready to use GreenLake object storage API
 
-### Create bucket and assign the required policy
+### Create a Bucket and Configure the Required Policy
 
-using `POST {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`
-where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :systemId contains the serial number for the X10000 for this exercise. To set any of the features for the bucket, the json in Figure X displays the syntax for configuration body as shown in the following table:
+To create a new bucket on the HPE Alletra Storage MP X10000, use the following POST REST API request: 
+
+```json 
+POST {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets
+```
+Where: 
+* `{{baseUrl}}`: The GreenLake regional API end-point, set to `https://us-west.api.greenlake.hpe.com` for this exercise.
+* `:systemId`: The serial number for the X10000 storage system.
+
+The request body uses JSON to define the bucket's configuration, including compression, capacity quotas, object locking, versioning, and event notifications.
+
+Figure X illustrates the JSON request body used to create a bucket with the required settings. The following table summarizes the key configuration parameters and their purposes.
 
 | **Key**                   | **Value**                                  | **Description**                                        |
 | ----------------------- | ---------------------------------------- | ----------------------------------------------------- |
-| Bucket Tags             | key/value                                | A series of key values for tagging the created bucket |
-| Compression             | enabled/disabled                         | Enabling or Disabling compression                     |
-| spaceQuota              | quotaLimitWarningBytes/quotaLimitBytes   | Capacity set for warning and hard quota               |
-| name                    | name of the newly created buckets        | follow the strings limitation for bucket name         |
-| notification service    | Kafka event registration                 | set up the endpoint for X10000 data intelligence      |
-| objectLockConfiguration | setup for object lock inside this bucket | setting, default retention mode, retention time       |
-| versioning              | setup for versioning                     | tied with the object lock                             |
+| bucketTags             | key/value pairs                               | Assigns metadata tags to the bucket for identification and organization |
+| Compression             | Enabled/Disabled                         | Enables or disables data compression for the bucket                   |
+| spaceQuota              | quotaLimitWarningBytes/quotaLimitBytes   | Defines the capacity warning threshold and hard quota limit in bytes.               |
+| name                    | Bucket name      | Specifies the name of the new bucket, following the supported bucket naming rules.        |
+| notification service    | Kafka event registration                 | Configures event notifications through a Kafka endpoint to support X10000 data intelligence integration.      |
+| objectLockConfiguration | Object lock setting | Configures Object Lock, including the default retention mode and retention period.      |
+| versioning              | Versioning setting                    | Controls object versioning, which is also required when using Object Lock.                            |
 
 ```json
 {
@@ -183,6 +193,10 @@ where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :syst
   "versioning": "ENABLED"
 }
 ```
+
+By including these parameters in the JSON request body for POST {{, administrators can create a bucket and apply its required configuration in a single API request, rather than configuring each feature individually after bucket creation.
+
+Note: The table describes the intended configuration options. Use the exact JSON property names, accepted values, and supported combinations from the X10000 API schema when constructing the request.
 
 The REST API perform the creation of the bucket is using POST which will return 0x202 Accepted. In the body of Response, taskUrl returned taskId with status: SUBMITTED. To figure out whether this API completes successfully, use the GET task REST API and supply the Id as shown in the Figure X.
 
