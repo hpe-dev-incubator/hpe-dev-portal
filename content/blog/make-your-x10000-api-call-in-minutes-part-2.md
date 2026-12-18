@@ -134,7 +134,7 @@ With the Object Service REST API configured, we're ready to explore bucket creat
 
 Required Permissions for object service is documented in developer.greenlake.hpe.com: <https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions>
 
-### Additional REST API request for POST/DELETE/PUT (asynchronous Request Reply)
+### onfiguring Additional REST API Requests for Asynchronous Operations (POST/PUT/PATCH/DELETE)
 
 **NOTE:** This is currently manually added as a workaround and I will update this posting once there is json definition API available and can be easily imported like object store API.
 
