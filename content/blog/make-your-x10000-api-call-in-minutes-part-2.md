@@ -230,7 +230,7 @@ With these additional REST API requests configured, Postman can be used to submi
 
 ## Now we are ready to use GreenLake object storage API
 
-### Create a Bucket and Configure the Required Policy
+### CASE1: Create a Bucket and Configure the Required Policy
 
 To create a new bucket on the HPE Alletra Storage MP X10000, use the following POST REST API request: 
 
@@ -249,13 +249,13 @@ Figure X illustrates the JSON request body used to create a bucket with the requ
 
 | **Key**                 | **Value**                              | **Description**                                                                                          |
 | ----------------------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| bucketTags              | key/value pairs                        | Assigns metadata tags to the bucket for identification and organization                                  |
-| Compression             | Enabled/Disabled                       | Enables or disables data compression for the bucket                                                      |
-| spaceQuota              | quotaLimitWarningBytes/quotaLimitBytes | Defines the capacity warning threshold and hard quota limit in bytes.                                    |
-| name                    | Bucket name                            | Specifies the name of the new bucket, following the supported bucket naming rules.                       |
-| notification service    | Kafka event registration               | Configures event notifications through a Kafka endpoint to support X10000 data intelligence integration. |
-| objectLockConfiguration | Object lock setting                    | Configures Object Lock, including the default retention mode and retention period.                       |
-| versioning              | Versioning setting                     | Controls object versioning, which is also required when using Object Lock.                               |
+| `bucketTags`              | `key/value pairs`                        | Assigns metadata tags to the bucket for identification and organization                                  |
+| `Compression`             | `Enabled/Disabled`                       | Enables or disables data compression for the bucket                                                      |
+| `spaceQuota`              | `quotaLimitWarningBytes/quotaLimitBytes` | Defines the capacity warning threshold and hard quota limit in bytes.                                    |
+| `name`                    | `Bucket name`                            | Specifies the name of the new bucket, following the supported bucket naming rules.                       |
+| `notification service`    | `Kafka event registration`               | Configures event notifications through a Kafka endpoint to support X10000 data intelligence integration. |
+| `objectLockConfiguration` | `Object lock setting`                    | Configures Object Lock, including the default retention mode and retention period.                       |
+| `versioning`              | `Enabled/Disabled'                     | Controls object versioning, which is also required when using Object Lock.|
 
 ```json
 {
