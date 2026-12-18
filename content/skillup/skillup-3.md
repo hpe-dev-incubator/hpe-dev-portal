@@ -1,6 +1,6 @@
 ---
 title: HPE AI Developer Days
-link: https://events.bizzabo.com/797906/home
+link: /events/ai-developer-days/
 linkname: Get the details
 description: Build and deploy a real AI solution in a small-group workshop guided by HPE and NVIDIA advisors - and leave with the tools, skills, and confidence to do it again.
 disable: false

@@ -174,6 +174,10 @@ exports.createPages = async ({ graphql, actions }) => {
   const blogPost = path.resolve('./src/templates/blog-post.js');
   const platform = path.resolve('./src/templates/platform.js');
   const event = path.resolve('./src/templates/event.js');
+  const developerDayEvent = path.resolve('./src/templates/developerDayEvent.js');
+  const developerDayRegister = path.resolve(
+    './src/templates/developerDayRegister.js',
+  );
   const newsletter = path.resolve('./src/templates/newsletter.js');
   const tagTemplate = path.resolve('./src/templates/tags.js');
   const campaignTemplate = path.resolve('./src/templates/campaign.js');
@@ -392,6 +396,8 @@ exports.createPages = async ({ graphql, actions }) => {
               disable
               tags
               isAside
+              category
+              showDetailLayout
             }
           }
         }
@@ -473,14 +479,26 @@ exports.createPages = async ({ graphql, actions }) => {
           //   `Create pages /${sourceInstanceName}${slug} from ${slug}`,
           // );
           // console.log('------------------------------');
+          const isDeveloperDayDetail =
+            post.node.frontmatter.category === 'HPE AI Developer Day' &&
+            post.node.frontmatter.showDetailLayout === true;
           createPage({
             path: `/${sourceInstanceName}${slug}`,
-            component: event,
+            component: isDeveloperDayDetail ? developerDayEvent : event,
             context: {
               slug: post.node.fields.slug,
               tags: post.node.frontmatter.tags || [],
             },
           });
+          if (isDeveloperDayDetail) {
+            createPage({
+              path: `/${sourceInstanceName}${slug}register/`,
+              component: developerDayRegister,
+              context: {
+                slug: post.node.fields.slug,
+              },
+            });
+          }
         } else if (post.node.fields.sourceInstanceName === 'newsletter') {
           const { sourceInstanceName, slug } = post.node.fields;
           // console.log(

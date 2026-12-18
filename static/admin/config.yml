@@ -437,6 +437,42 @@ collections:
           required: false,
           field: { label: 'Tag', name: 'tag', widget: 'tag-suggestion' },
         }
+      - {
+          label: 'Use HPE AI Developer Day detail layout',
+          name: 'showDetailLayout',
+          widget: 'boolean',
+          required: false,
+          default: false,
+          hint: 'Only for HPE AI Developer Day events with a confirmed venue, speakers and agenda in the body (Speakers list + Agenda table).',
+        }
+      - {
+          label: 'City Label',
+          name: 'cityLabel',
+          widget: 'string',
+          required: false,
+          hint: 'Shown in the HPE AI Developer Day detail layout breadcrumb and venue heading, e.g. "Manila, Philippines".',
+        }
+      - {
+          label: 'Venue Name',
+          name: 'venueName',
+          widget: 'string',
+          required: false,
+          hint: 'Shown in the HPE AI Developer Day detail layout, e.g. "Luzon Room, 5th Floor".',
+        }
+      - {
+          label: 'Venue Address',
+          name: 'venueAddress',
+          widget: 'string',
+          required: false,
+          hint: 'Shown in the HPE AI Developer Day detail layout, e.g. "Executive Business Center, Five-storey Building, Manila".',
+        }
+      - {
+          label: 'Venue Timezone',
+          name: 'timezone',
+          widget: 'string',
+          required: false,
+          hint: 'IANA timezone of the venue (e.g. "Asia/Manila"), used so the HPE AI Developer Day detail layout shows the correct local start time.',
+        }
       - { label: 'Body', name: 'body', widget: 'markdown' }
   # Newsletter collection
   - name: 'newsletter'
