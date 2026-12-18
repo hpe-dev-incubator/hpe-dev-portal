@@ -172,7 +172,9 @@ These folders will organize the task management API requests while reusing the e
 
 Under the common folder, create a new HTTP request with the following configuration:
 **Request name:** `Get Tasks`
+
 **Method:** `GET`
+
 **Request URL:** ```{{oldUrl}}/api/v1/tasks```
 
 In the Params tab, add the following query parameters:
