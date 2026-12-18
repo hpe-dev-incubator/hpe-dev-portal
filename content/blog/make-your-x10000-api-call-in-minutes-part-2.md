@@ -143,7 +143,7 @@ To monitor these operations, we'll configure two additional REST API requests in
 
 **NOTE:** These REST API requests are currently added manually as a workaround. I'll update this blog post once the corresponding OpenAPI JSON specification becomes available, allowing these requests to be imported into Postman as easily as the Object Service REST API.
 
-### Step 1: Configure Additional Environment Variables
+#### Step 1: Configure Additional Environment Variables
 
 In Postman, open the DSCC API environment associated with the HPE GreenLake API for Data Services collection.
 
@@ -158,7 +158,7 @@ Add the following variables:
 
 ![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
 
-### Step 2: Create the Common API Folder
+#### Step 2: Create the Common API Folder
 
 The `taskId` variable will be populated with the Task ID returned by subsequent REST API operations.
 
