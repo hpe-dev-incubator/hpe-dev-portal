@@ -323,21 +323,20 @@ In Postman, execute the following request:
 
 1. In the Params tab, configure the following query parameters:
 
-| **Key** | **Value**          | **Description**                                |
-| ------- | ------------------ | ---------------------------------------------- |
-| select  | `id,name`          | Returns the bucket ID and name                 |
+| **Key** | **Value**                | **Description**                                      |
+| ------- | ------------------------ | ---------------------------------------------------- |
+| select  | `id,name`                | Returns the bucket ID and name                       |
 | filter  | `name eq "rrd-bucket-1"` | Filters the results to the bucket named rrd-bucket-1 |
 
 2. Ensure that `:systemId` is populated with the appropriate X10000 system ID.
-3. Click Send to execute the request.
-4. The response body will contain the matching bucket information, including its Bucket ID (id).
-
+3. Click \`Send\` to execute the request.
+4. The response body will contain the matching bucket information, including its \`Bucket ID\`.
 
 Save this Bucket ID for subsequent REST API operations, such as managing bucket configurations and access policies.
 
-![Select X10K for bucket creation](/img/asynch-result-from-create-bucket-task-id.png "Figure X. Select the array where a bucket will be generated")
+![Obtain the bucket ID ](/img/find-bucket-id-from-name-of-bucket.png "Figure X. Obtain the bucket ID based on the name of the bucket")
 
-### Create access policy for X10000 buckets
+### CASE 2: Create access policy for X10000 buckets
 
 To use special access policy where you want to limit the access to only a single bucket, you will use the json structure as shown below. The access policy use 2 different level of permissions at the root of the S3 array and at the bucket with access.
 
