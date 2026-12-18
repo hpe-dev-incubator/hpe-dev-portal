@@ -151,31 +151,32 @@ Add the following variables:
 
 | **Variables** | **Value** | **Description** |
 | --- | --- | --- |
-| oldUrl | https://us1.data.greenlake.hpe.com | Base URL for the task management REST API |
-| taskId | Leave empty initially | Stores the Task ID returned by an asynchronous REST API operation|
+| `oldUrl` | `https://us1.data.greenlake.hpe.com` | Base URL for the task management REST API |
+| `taskId` | Leave empty initially | Stores the Task ID returned by an asynchronous REST API operation|
 
 **IMPORTANT:** Verify that the oldUrl endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
 
 ![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
 
 ### Step 2: Create the Common API Folder
-The taskId variable will be populated with the Task ID returned by subsequent REST API operations.
+The `taskId` variable will be populated with the Task ID returned by subsequent REST API operations.
+
 In the Postman **COLLECTIONS** panel:
-1. Expand the HPE GreenLake API for Data Services collection.
-2. Create a new folder named common.
-3. Configure the folder to inherit the OAuth 2.0 authorization settings from the parent 4/ collection.
-Under the common folder, create another folder named `{Id}`.
+1. Expand the **A HPE GreenLake API for Data Services** collection.
+2. Create a new folder named **common**.
+3. Configure the folder to inherit the OAuth 2.0 authorization settings from the parent.
+4. Under the **common folder**, create another folder named **`{Id}`**.
 
 These folders will organize the task management API requests while reusing the existing GreenLake authentication configuration.
 
 ### Step 3: Configure the Generic Task Query
 Under the common folder, create a new HTTP request with the following configuration:
 
-**Request name:** `Get Tasks`
+* **Request name:** `Get Tasks`
 
-**Method:** `GET`
+* **Method:** `GET`
 
-**Request URL:** ```{{oldUrl}}/api/v1/tasks```
+* **Request URL:** ```{{oldUrl}}/api/v1/tasks```
 
 In the Params tab, add the following query parameters:
 
@@ -189,26 +190,43 @@ The offset and limit values are examples and can be adjusted as needed.
 
 This request allows you to retrieve task information and filter the results to identify operations associated with a particular Task ID.
 
+![Get task general](/img/general-get-tasks.png "Figure Y. The general task request")
+
 ### Step 4: Configure the Task Query by ID
 Under the {Id} folder, create another HTTP request.
 
-**Request name:** `Get Task by ID`
+* **Request name:** `Get Task by ID`
 
-**Method:** `GET`
+* **Method:** `GET`
 
-**Request URL:** ``` {{oldUrl}}/api/v1/tasks/:id```
+* **Request URL:** ``` {{oldUrl}}/api/v1/tasks/:id```
 
-4. Add a folder called `common` at the this collection to share the access token for GreenLake API.
-5. Add a folder called {Id} under the folder `common`.
-6. At the base of the `common` folder, create the task request API for generic query for tasks called `GET {{oldUrl}}/api/v1/tasks`.  
-7. Add the following keys: offset, limit and filter where values of numbers for offset and limit, and filter example: rootTask.id eq `{{TaskId}}`.
+In the Params tab, configure the following path variable:
 
-![Get task general](/img/general-get-tasks.png "Figure Y. The general task request")
+| **Key** | **Value** | **Description** |
+| --- | --- | --- |
+| `id` | `{{taskId}}` | Task ID returned by the asynchronous REST API Operation |
 
-8. At the base of the `{Id}`folder, create the task request API for specific query for task given a `{{TaskId}}` called `GET {{oldUrl}}/api/v1/tasks/:id`.
-9. Add the key id and add values using `{{TaskId}}` from the DSCC API environment variables.
+Postman will substitute the {{taskId}} environment variable when executing the request.
+
+This API request retrieves information about the specified task, allowing you to determine its execution status.
 
 ![Get task Id specific](/img/get-task-with-id.png "Figure Z. The specific task request")
+
+### Step 5: Monitor Asynchronous REST API Operations
+
+Once these requests are configured, you can monitor asynchronous operations using the following workflow:
+
+1. **Execute the REST API operation:** Submit a POST, PUT, PATCH, or DELETE request that supports asynchronous execution.
+2. **Capture the Task ID:** Retrieve the Task ID from the API response.
+3. **Update the environment variable:** Copy the returned Task ID into the taskId variable in the DSCC API environment.
+4. **Query the task status:** Execute the Get Task by ID request.
+5. **Verify completion:** Examine the task status and any returned error information to determine whether the operation completed successfully.
+6. **Repeat if necessary:** If the task is still running, repeat the GET request until the task reaches a final state.
+
+**IMPORTANT:** A successful HTTP response to an asynchronous request does not necessarily mean the requested operation has completed. Always verify the final task status before proceeding with dependent operations.
+
+With these additional REST API requests configured, Postman can be used to submit asynchronous X10000 management operations and monitor their execution.
 
 ## Now we are ready to use GreenLake object storage API
 
