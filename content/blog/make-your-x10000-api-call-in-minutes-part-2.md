@@ -390,36 +390,33 @@ The access policy defines permissions at two levels:
 When creating access policies for X10000, pay attention to the following differences from standard AWS IAM policy JSON syntax.
 
 1. JSON Property Names Must Be Lowercase
+
       For example:
-      * Correct: name, statement, effect, action, resource
-      * Incorrect: Name, Statement, Effect, Action, Resource
+      * Correct: `name, statement, effect, action, resource`
+      * Incorrect: `Name, Statement, Effect, Action, Resource`
 
    This differs from standard AWS IAM policies, which typically use capitalized property names.
 
 2. Effect Values Must Be Uppercase
-
-Although the JSON property name effect must be lowercase, its value must be uppercase.
-
-For example:
-
-"effect": "ALLOW"
-
-Use ALLOW or DENY rather than Allow or Deny.
+      
+      For example:
+      * `"effect": "ALLOW"`
+      * Use `ALLOW` or `DENY` rather than `Allow` or `Deny`.
 
 3. Bucket Resource Specification Includes Its Objects
 
-For X10000, the bucket resource specification can implicitly include both the bucket and its objects.
+     For example:
 
-For example:
+     * `"resource": [
+     "arn:aws:s3:::bucket-a/"
+     ]`
+     
+     In the X10000 policy behavior described here, this resource specification represents access to:
 
-"resource": [
-  "arn:aws:s3:::bucket-a/"
-]
-
-In the X10000 policy behavior described here, this resource specification represents access to:
-
-arn:aws:s3:::bucket-a/
-arn:aws:s3:::bucket-a/*
+```
+     arn:aws:s3:::bucket-a/
+     arn:aws:s3:::bucket-a/*
+```
 
 This simplifies policy configuration by avoiding the need to explicitly list separate bucket and object resource patterns.
 
