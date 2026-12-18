@@ -169,8 +169,8 @@ Under the common folder, create another folder named `{Id}`.
 These folders will organize the task management API requests while reusing the existing GreenLake authentication configuration.
 
 ### Step 3: Configure the Generic Task Query
-
 Under the common folder, create a new HTTP request with the following configuration:
+
 **Request name:** `Get Tasks`
 
 **Method:** `GET`
