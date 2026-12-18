@@ -134,17 +134,33 @@ With the Object Service REST API configured, we're ready to explore bucket creat
 
 Required Permissions for object service is documented in developer.greenlake.hpe.com: <https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions>
 
-### onfiguring Additional REST API Requests for Asynchronous Operations (POST/PUT/PATCH/DELETE)
+### Configuring Additional REST API Requests for Asynchronous Operations (POST/PUT/PATCH/DELETE)
+Some HPE GreenLake REST API operations, such as POST, PUT, PATCH, and DELETE, will execute asynchronously. Instead of waiting for the operation to complete, the API returns a Task ID, which can be used to track the operation's progress and determine whether it completed successfully.
 
-**NOTE:** This is currently manually added as a workaround and I will update this posting once there is json definition API available and can be easily imported like object store API.
+To monitor these operations, we'll configure two additional REST API requests in Postman:
 
-For every API request that is asynchronously executed, (e.g. POST, PATCH), GreenLake API will return Task Id. User will use the Task Id to figure out if the submitted REST API completed successfully.
+1. **GET /api/v1/tasks**: Retrieve a list of tasks and filter the results using a specific Task ID.
+2. **GET /api/v1/tasks/:id**: Retrieve the execution status and details of a specific task.
 
-1. Create variable called `{{oldUrl}}` in the DSCC API Environments that is associated with the A HPE GreenLake API for data services Collection. 
-2. Add the following `URL:https://us1.data.greenlake.hpe.com` into the value. Please ensure that this end-point is reachable from the Postman desktop that you use using techniques that were discussed in Part 1 of this blog posting series.
-3. Create another variable called `{{taskId}}` that is associated with the response from the PUT or PATCH API REST API that will be covered later in this blog posting.
+**NOTE:** These REST API requests are currently added manually as a workaround. I'll update this blog post once the corresponding OpenAPI JSON specification becomes available, allowing these requests to be imported into Postman as easily as the Object Service REST API.
+
+### Step 1: Configure Additional Environment Variables
+
+In Postman, open the DSCC API environment associated with the HPE GreenLake API for Data Services collection.
+
+Add the following variables:
+
+| **Variables** | **Value** | **Description** |
+| --- | --- | --- |
+| oldUrl | https://us1.data.greenlake.hpe.com | Base URL for the task management REST API |
+| taskId | Leave empty initially | Stores the Task ID returned by an asynchronous REST API operation|
+
 
 ![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
+
+IMPORTANT: Verify that the oldUrl endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
+
+The taskId variable will be populated with the Task ID returned by subsequent REST API operations.
 
 4. Add a folder called `common` at the this collection to share the access token for GreenLake API.
 5. Add a folder called {Id} under the folder `common`.
