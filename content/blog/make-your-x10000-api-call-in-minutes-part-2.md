@@ -171,15 +171,10 @@ These folders will organize the task management API requests while reusing the e
 ### Step 3: Configure the Generic Task Query
 
 Under the common folder, create a new HTTP request with the following configuration:
-
 **Request name:** `Get Tasks`
-
 **Method:** `GET`
+**Request URL:** ```{{oldUrl}}/api/v1/tasks```
 
-**Request URL:** 
-```HTTP 
-   {{oldUrl}}/api/v1/tasks
-```
 In the Params tab, add the following query parameters:
 
 | **Key** | **Value** | **Description*** |
@@ -199,7 +194,7 @@ Under the {Id} folder, create another HTTP request.
 
 **Method:** `GET`
 
-**Request URL:** ```HTTP {{oldUrl}}/api/v1/tasks/:id```
+**Request URL:** ``` {{oldUrl}}/api/v1/tasks/:id```
 
 4. Add a folder called `common` at the this collection to share the access token for GreenLake API.
 5. Add a folder called {Id} under the folder `common`.
