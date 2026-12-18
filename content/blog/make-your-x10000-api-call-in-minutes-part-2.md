@@ -335,7 +335,7 @@ In Postman, execute the following request:
 
 Save this Bucket ID for subsequent REST API operations, such as managing bucket configurations and access policies.
 
-Figure X: Retrieving the newly created S3 Bucket ID using the Object Storage GET REST API.
+![Select X10K for bucket creation](/img/asynch-result-from-create-bucket-task-id.png "Figure X. Select the array where a bucket will be generated")
 
 ### Create access policy for X10000 buckets
 
