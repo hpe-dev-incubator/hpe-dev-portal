@@ -171,7 +171,7 @@ In the Postman **COLLECTIONS** panel:
 
 These folders will organize the task management API requests while reusing the existing GreenLake authentication configuration.
 
-### Step 3: Configure the Generic Task Query
+#### Step 3: Configure the Generic Task Query
 
 Under the common folder, create a new HTTP request with the following configuration:
 
@@ -193,7 +193,7 @@ This request allows you to retrieve task information and filter the results to i
 
 ![Get task general](/img/general-get-tasks.png "Figure Y. The general task request")
 
-### Step 4: Configure the Task Query by ID
+#### Step 4: Configure the Task Query by ID
 
 Under the {Id} folder, create another HTTP request.
 
