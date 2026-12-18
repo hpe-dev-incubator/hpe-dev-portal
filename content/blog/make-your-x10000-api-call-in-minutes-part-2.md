@@ -120,10 +120,8 @@ To explore the HPE Alletra Storage MP X10000 Object Service REST API using Postm
 
 Follow these steps:
 
-1. **Download the API specification**: Navigate to the [API spec for object storage API]( https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public) and download the OpenAPI specification in JSON format.
-
+1. **Download the API specification**: Navigate to the [API spec for object storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public) and download the OpenAPI specification in JSON format.
 2. **Import the API into Postman**: Open Postman, select Import, and load the downloaded JSON file. Postman will generate a collection containing the available Object Service REST API operations.
-
 3. **Move the Object Service API folder**: In the COLLECTIONS panel, locate the newly imported collection. Expand it, then left-click and drag the Object Service folder into the existing GreenLake API for Data Services collection configured in Part 1.
 
 Once imported, the Object Service API requests can reuse the existing OAuth 2.0 authentication configuration and environment variables, provided their authorization settings are configured to inherit from the parent collection.
@@ -135,33 +133,37 @@ With the Object Service REST API configured, we're ready to explore bucket creat
 Required Permissions for object service is documented in developer.greenlake.hpe.com: <https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions>
 
 ### Configuring Additional REST API Requests for Asynchronous Operations (POST/PUT/PATCH/DELETE)
+
 Some HPE GreenLake REST API operations, such as POST, PUT, PATCH, and DELETE, will execute asynchronously. Instead of waiting for the operation to complete, the API returns a Task ID, which can be used to track the operation's progress and determine whether it completed successfully.
 
 To monitor these operations, we'll configure two additional REST API requests in Postman:
 
-1. **GET /api/v1/tasks**: Retrieve a list of tasks and filter the results using a specific Task ID.
-2. **GET /api/v1/tasks/:id**: Retrieve the execution status and details of a specific task.
+1. **`GET /api/v1/tasks`**: Retrieve a list of tasks and filter the results using a specific Task ID.
+2. **`GET /api/v1/tasks/:id`**: Retrieve the execution status and details of a specific task.
 
 **NOTE:** These REST API requests are currently added manually as a workaround. I'll update this blog post once the corresponding OpenAPI JSON specification becomes available, allowing these requests to be imported into Postman as easily as the Object Service REST API.
 
 ### Step 1: Configure Additional Environment Variables
+
 In Postman, open the DSCC API environment associated with the HPE GreenLake API for Data Services collection.
 
 Add the following variables:
 
-| **Variables** | **Value** | **Description** |
-| --- | --- | --- |
-| `oldUrl` | `https://us1.data.greenlake.hpe.com` | Base URL for the task management REST API |
-| `taskId` | Leave empty initially | Stores the Task ID returned by an asynchronous REST API operation|
+| **Variables** | **Value**                            | **Description**                                                   |
+| ------------- | ------------------------------------ | ----------------------------------------------------------------- |
+| `oldUrl`      | `https://us1.data.greenlake.hpe.com` | Base URL for the task management REST API                         |
+| `taskId`      | Leave empty initially                | Stores the Task ID returned by an asynchronous REST API operation |
 
 **IMPORTANT:** Verify that the oldUrl endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
 
 ![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
 
 ### Step 2: Create the Common API Folder
+
 The `taskId` variable will be populated with the Task ID returned by subsequent REST API operations.
 
 In the Postman **COLLECTIONS** panel:
+
 1. Expand the **A HPE GreenLake API for Data Services** collection.
 2. Create a new folder named **common**.
 3. Configure the folder to inherit the OAuth 2.0 authorization settings from the parent.
@@ -170,21 +172,20 @@ In the Postman **COLLECTIONS** panel:
 These folders will organize the task management API requests while reusing the existing GreenLake authentication configuration.
 
 ### Step 3: Configure the Generic Task Query
+
 Under the common folder, create a new HTTP request with the following configuration:
 
 * **Request name:** `Get Tasks`
-
 * **Method:** `GET`
-
-* **Request URL:** ```{{oldUrl}}/api/v1/tasks```
+* **Request URL:** `{{oldUrl}}/api/v1/tasks`
 
 In the Params tab, add the following query parameters:
 
-| **Key** | **Value** | **Description*** |
-| --- | --- | --- |
-| `offset` | `0` | Starting position for retrieving tasks |
-| `limit` | `100` | Maximum number of tasks to retrieve |
-| `filter` | `rootTask.id eq {{taskId}}` | Filter tasks using the Task ID |
+| **Key**  | **Value**                   | **Description***                       |
+| -------- | --------------------------- | -------------------------------------- |
+| `offset` | `0`                         | Starting position for retrieving tasks |
+| `limit`  | `100`                       | Maximum number of tasks to retrieve    |
+| `filter` | `rootTask.id eq {{taskId}}` | Filter tasks using the Task ID         |
 
 The offset and limit values are examples and can be adjusted as needed.
 
@@ -193,19 +194,18 @@ This request allows you to retrieve task information and filter the results to i
 ![Get task general](/img/general-get-tasks.png "Figure Y. The general task request")
 
 ### Step 4: Configure the Task Query by ID
+
 Under the {Id} folder, create another HTTP request.
 
 * **Request name:** `Get Task by ID`
-
 * **Method:** `GET`
-
-* **Request URL:** ``` {{oldUrl}}/api/v1/tasks/:id```
+* **Request URL:** `{{oldUrl}}/api/v1/tasks/:id`
 
 In the Params tab, configure the following path variable:
 
-| **Key** | **Value** | **Description** |
-| --- | --- | --- |
-| `id` | `{{taskId}}` | Task ID returned by the asynchronous REST API Operation |
+| **Key** | **Value**    | **Description**                                         |
+| ------- | ------------ | ------------------------------------------------------- |
+| `id`    | `{{taskId}}` | Task ID returned by the asynchronous REST API Operation |
 
 Postman will substitute the {{taskId}} environment variable when executing the request.
 
@@ -217,7 +217,7 @@ This API request retrieves information about the specified task, allowing you to
 
 Once these requests are configured, you can monitor asynchronous operations using the following workflow:
 
-1. **Execute the REST API operation:** Submit a POST, PUT, PATCH, or DELETE request that supports asynchronous execution.
+1. **Execute the REST API operation:** Submit a `POST, PUT, PATCH, or DELETE` request that supports asynchronous execution.
 2. **Capture the Task ID:** Retrieve the Task ID from the API response.
 3. **Update the environment variable:** Copy the returned Task ID into the taskId variable in the DSCC API environment.
 4. **Query the task status:** Execute the Get Task by ID request.
@@ -234,10 +234,12 @@ With these additional REST API requests configured, Postman can be used to submi
 
 To create a new bucket on the HPE Alletra Storage MP X10000, use the following POST REST API request: 
 
-```json 
+```json
 POST {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets
 ```
+
 Where: 
+
 * `{{baseUrl}}`: The GreenLake regional API end-point, set to `https://us-west.api.greenlake.hpe.com` for this exercise.
 * `:systemId`: The serial number for the X10000 storage system.
 
@@ -245,15 +247,15 @@ The request body uses JSON to define the bucket's configuration, including compr
 
 Figure X illustrates the JSON request body used to create a bucket with the required settings. The following table summarizes the key configuration parameters and their purposes.
 
-| **Key**                   | **Value**                                  | **Description**                                        |
-| ----------------------- | ---------------------------------------- | ----------------------------------------------------- |
-| bucketTags             | key/value pairs                               | Assigns metadata tags to the bucket for identification and organization |
-| Compression             | Enabled/Disabled                         | Enables or disables data compression for the bucket                   |
-| spaceQuota              | quotaLimitWarningBytes/quotaLimitBytes   | Defines the capacity warning threshold and hard quota limit in bytes.               |
-| name                    | Bucket name      | Specifies the name of the new bucket, following the supported bucket naming rules.        |
-| notification service    | Kafka event registration                 | Configures event notifications through a Kafka endpoint to support X10000 data intelligence integration.      |
-| objectLockConfiguration | Object lock setting | Configures Object Lock, including the default retention mode and retention period.      |
-| versioning              | Versioning setting                    | Controls object versioning, which is also required when using Object Lock.                            |
+| **Key**                 | **Value**                              | **Description**                                                                                          |
+| ----------------------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| bucketTags              | key/value pairs                        | Assigns metadata tags to the bucket for identification and organization                                  |
+| Compression             | Enabled/Disabled                       | Enables or disables data compression for the bucket                                                      |
+| spaceQuota              | quotaLimitWarningBytes/quotaLimitBytes | Defines the capacity warning threshold and hard quota limit in bytes.                                    |
+| name                    | Bucket name                            | Specifies the name of the new bucket, following the supported bucket naming rules.                       |
+| notification service    | Kafka event registration               | Configures event notifications through a Kafka endpoint to support X10000 data intelligence integration. |
+| objectLockConfiguration | Object lock setting                    | Configures Object Lock, including the default retention mode and retention period.                       |
+| versioning              | Versioning setting                     | Controls object versioning, which is also required when using Object Lock.                               |
 
 ```json
 {
