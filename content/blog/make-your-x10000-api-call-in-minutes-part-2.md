@@ -338,7 +338,14 @@ Save this Bucket ID for subsequent REST API operations, such as managing bucket 
 
 ### CASE 2: Create access policy for X10000 buckets
 
-To use special access policy where you want to limit the access to only a single bucket, you will use the json structure as shown below. The access policy use 2 different level of permissions at the root of the S3 array and at the bucket with access.
+HPE Alletra Storage MP X10000 supports access policies that control which S3 resources users can access and what operations they can perform.
+
+In this example, we'll create a read-only access policy named read-from-bucket-a that allows users to list available S3 buckets while restricting bucket and object read operations to a specific bucket named bucket-a.
+
+1. **S3 service-level permissions:** Allow users to list available S3 buckets using s3:ListAllMyBuckets.
+2. **Bucket-level permissions:** Allow users to perform specified read and list operations on bucket-a and its objects.
+
+The access policy defines permissions at two levels:
 
 ```json
   {
