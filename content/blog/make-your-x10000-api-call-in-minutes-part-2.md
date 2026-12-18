@@ -420,17 +420,19 @@ When creating access policies for X10000, pay attention to the following differe
 
 This simplifies policy configuration by avoiding the need to explicitly list separate bucket and object resource patterns.
 
-Important: This resource interpretation is specific to the X10000 policy behavior described here. Standard AWS IAM policies distinguish bucket-level and object-level resource ARNs. Validate this X10000 behavior against the installed software version and supported API schema.
+**Important:** This resource interpretation is specific to the X10000 policy behavior described here. Standard AWS IAM policies distinguish bucket-level and object-level resource ARNs. Validate this X10000 behavior against the installed software version and supported API schema.
 
-Understanding the Resulting Permissions
+![Obtain the bucket ID ](/img/find-bucket-id-from-name-of-bucket.png "Figure X. Obtain the bucket ID based on the name of the bucket")
+
+#### Understanding the Resulting Permissions
 
 With this policy assigned, the user receives the following permissions:
 
-List S3 buckets: The s3:ListAllMyBuckets permission allows the user to request a list of buckets. This is broader than access to bucket-a alone.
-Read bucket information: Retrieve supported bucket metadata, including location, tagging, versioning, and Object Lock configuration.
-List objects: Browse objects and object versions within bucket-a.
-Read objects: Retrieve objects, object versions, and supported object metadata from bucket-a.
-No write or delete permissions: The policy does not explicitly grant permissions to upload, modify, or delete objects.
+* **List S3 buckets:** The s3:ListAllMyBuckets permission allows the user to request a list of buckets. This is broader than access to `bucket-a` alone.
+* **Read bucket information:** Retrieve supported bucket metadata, including location, tagging, versioning, and Object Lock configuration.
+* **List objects:** Browse objects and object versions within bucket-a.
+* **Read objects:** Retrieve objects, object versions, and supported object metadata from bucket-a.
+* **No write or delete permissions:** The policy does not explicitly grant permissions to upload, modify, or delete objects.
 
 Note: This example is intended to restrict bucket and object read operations to bucket-a. If the requirement is to prevent users from discovering other bucket names, consider removing s3:ListAllMyBuckets and validating the resulting behavior.
 
