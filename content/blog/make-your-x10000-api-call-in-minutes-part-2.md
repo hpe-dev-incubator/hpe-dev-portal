@@ -392,26 +392,26 @@ When creating access policies for X10000, pay attention to the following differe
 1. JSON Property Names Must Be Lowercase
 
       For example:
-      * Correct: `name, statement, effect, action, resource`
-      * Incorrect: `Name, Statement, Effect, Action, Resource`
+
+   * Correct: `name, statement, effect, action, resource`
+   * Incorrect: `Name, Statement, Effect, Action, Resource`
 
    This differs from standard AWS IAM policies, which typically use capitalized property names.
-
 2. Effect Values Must Be Uppercase
-      
-      For example:
-      * `"effect": "ALLOW"`
-      * Use `ALLOW` or `DENY` rather than `Allow` or `Deny`.
-
-3. Bucket Resource Specification Includes Its Objects
 
      For example:
 
-     * `"resource": [
+   * `"effect": "ALLOW"`
+   * Use `ALLOW` or `DENY` rather than `Allow` or `Deny`.
+3. Bucket Resource Specification Includes Its Objects
+
+    For example:
+
+   * `"resource": [
      "arn:aws:s3:::bucket-a/"
      ]`
-     
-     In the X10000 policy behavior described here, this resource specification represents access to:
+
+    In the X10000 policy behavior described here, this resource specification represents access to:
 
 ```
      arn:aws:s3:::bucket-a/
@@ -422,7 +422,7 @@ This simplifies policy configuration by avoiding the need to explicitly list sep
 
 **Important:** This resource interpretation is specific to the X10000 policy behavior described here. Standard AWS IAM policies distinguish bucket-level and object-level resource ARNs. Validate this X10000 behavior against the installed software version and supported API schema.
 
-![Obtain the bucket ID ](/img/find-bucket-id-from-name-of-bucket.png "Figure X. Obtain the bucket ID based on the name of the bucket")
+![Body json for access policy](/img/create-access-policy-body-json.png "Figure X. Create body json for access policy")
 
 #### Understanding the Resulting Permissions
 
@@ -438,7 +438,9 @@ Note: This example is intended to restrict bucket and object read operations to 
 
 The policy also includes s3:ListMultipartUploadParts, which is a multipart-upload inspection permission rather than a general object-read permission.
 
-Once created, this access policy can be associated with the appropriate IAM user or group to control access to X10000 S3 resources.
+![Body json for access policy](/img/response-for-access-policy-creation-202-accepted.png "Figure X. Create body json for access policy")
+
+Once created, this access policy can be associated with the appropriate IAM user or group to control access to X10000 S3 resources. The response indicated that this access policy creation was accepted, please use the GET tasks for given TaskId.
 
 ### Create S3 user for X10000 S3 access
 
