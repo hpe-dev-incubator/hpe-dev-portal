@@ -446,4 +446,10 @@ Once created, this access policy can be associated with the appropriate IAM user
 
 Use the POST Today, one the first phase of the lifecycle of the object storage in X10000 is the creation of S3 client user credential. GreenLake object storage service provide this capability, and the REST API for this service is also available. This will help the creation of multiple users to access buckets that are assigned.
 
-![Body json for access policy](/img/create-access-policy-body-json.png "Figure X. Create body json for access policy")
+
+
+![Body json for access policy](/img/create-user-for-x10k-object-store.png "Figure X. Create body json for access policy")
+
+
+
+The response from this REST API in the json body is the secretKey that is associated with this particular user.
