@@ -247,15 +247,15 @@ The request body uses JSON to define the bucket's configuration, including compr
 
 Figure X illustrates the JSON request body used to create a bucket with the required settings. The following table summarizes the key configuration parameters and their purposes.
 
-| **Key**                 | **Value**                              | **Description**                                                                                          |
-| ----------------------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| **Key**                   | **Value**                                | **Description**                                                                                          |
+| ------------------------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------- |
 | `bucketTags`              | `key/value pairs`                        | Assigns metadata tags to the bucket for identification and organization                                  |
 | `Compression`             | `Enabled/Disabled`                       | Enables or disables data compression for the bucket                                                      |
 | `spaceQuota`              | `quotaLimitWarningBytes/quotaLimitBytes` | Defines the capacity warning threshold and hard quota limit in bytes.                                    |
 | `name`                    | `Bucket name`                            | Specifies the name of the new bucket, following the supported bucket naming rules.                       |
 | `notification service`    | `Kafka event registration`               | Configures event notifications through a Kafka endpoint to support X10000 data intelligence integration. |
 | `objectLockConfiguration` | `Object lock setting`                    | Configures Object Lock, including the default retention mode and retention period.                       |
-| `versioning`              | `Enabled/Disabled'                     | Controls object versioning, which is also required when using Object Lock.|
+| `versioning`              | `Enabled/Disabled`                       | Controls object versioning, which is also required when using Object Lock.                               |
 
 ```json
 {
@@ -270,7 +270,7 @@ Figure X illustrates the JSON request body used to create a bucket with the requ
     "quotaLimitWarningBytes": 107374182400,
     "quotaLimitBytes": 214748364800
   },
-  "name": "rrd-bucket-5",
+  "name": "rrd-bucket-1",
   "notificationService": "DISABLED",
   "notificationServiceConfiguration": {},
   "objectLockConfiguration": {
@@ -286,13 +286,60 @@ Figure X illustrates the JSON request body used to create a bucket with the requ
 }
 ```
 
-By including these parameters in the JSON request body for POST {{, administrators can create a bucket and apply its required configuration in a single API request, rather than configuring each feature individually after bucket creation.
+By including these parameters in the JSON request body for `POST`, administrators can create a bucket and apply its required configuration in a single API request, rather than configuring each feature individually after bucket creation.
 
-Note: The table describes the intended configuration options. Use the exact JSON property names, accepted values, and supported combinations from the X10000 API schema when constructing the request.
+**Note:** The table describes the intended configuration options. Use the exact JSON property names, accepted values, and supported combinations from the X10000 API schema when constructing the request.
 
-The REST API perform the creation of the bucket is using POST which will return 0x202 Accepted. In the body of Response, taskUrl returned taskId with status: SUBMITTED. To figure out whether this API completes successfully, use the GET task REST API and supply the Id as shown in the Figure X.
+![Select X10K for bucket creation](/img/using-post-create-bucket-on-x10000.png "Figure X. Select the array where a bucket will be generated")
 
-To figure out the bucket Id, issue the `GET {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`. In the params of this REST API request, check the key `select`  with value of `id,name`. Additionally use the key filter with value of `name eq "test-1"`. The response body will be able to show bucketId that will be used for more REST API as shown in Figure X
+
+
+![Create API ](/img/post-body-for-create-bucket-api.png "Figure X. Body for the POST API to generate a bucket")
+
+#### Step 1: Verify Bucket Creation
+
+The bucket creation operation uses the POST method. When the request is accepted for asynchronous processing, the API returns `HTTP 202 Accepted`.
+
+The response body includes a taskUrl referencing the Task ID, with an initial status of SUBMITTED.
+
+To verify whether bucket creation completed successfully:
+
+1. Retrieve the Task ID from the POST response.
+2. Update the `{{taskId}}` variable in the Postman DSCC API environment.
+3. Execute the GET Task by ID REST API request configured earlier.
+4. Examine the task status to confirm that bucket creation completed successfully.
+
+Figure X: Verifying asynchronous bucket creation using the GET Task REST API.
+
+Important: HTTP 202 Accepted indicates that the request was accepted for processing, not that the bucket was successfully created.
+
+#### Step 2: Retrieve the Newly Created Bucket ID
+
+After confirming successful bucket creation, retrieve the Bucket ID, which is required for subsequent REST API operations.
+
+In Postman, execute the following request:
+
+Method: GET
+
+Request URL:
+
+{{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets
+
+In the Params tab, configure the following query parameters:
+
+Key	Value	Description
+select	id,name	Returns the bucket ID and name
+filter	name eq "test-1"	Filters the results to the bucket named test-1
+
+Ensure that :systemId is populated with the appropriate X10000 system ID.
+
+Click Send to execute the request.
+
+The response body will contain the matching bucket information, including its Bucket ID (id).
+
+Save this Bucket ID for subsequent REST API operations, such as managing bucket configurations and access policies.
+
+Figure X: Retrieving the newly created S3 Bucket ID using the Object Storage GET REST API.
 
 ### Create access policy for X10000 buckets
 
