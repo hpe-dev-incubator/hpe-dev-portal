@@ -290,15 +290,17 @@ By including these parameters in the JSON request body for `POST`, administrator
 
 **Note:** The table describes the intended configuration options. Use the exact JSON property names, accepted values, and supported combinations from the X10000 API schema when constructing the request.
 
-![Select X10K for bucket creation](/img/using-post-create-bucket-on-x10000.png "Figure X. Select the array where a bucket will be generated")
-
 ![Create API ](/img/post-body-for-create-bucket-api.png "Figure X. Body for the POST API to generate a bucket")
+
+![Select X10K for bucket creation](/img/using-post-create-bucket-on-x10000.png "Figure X. Select the array where a bucket will be generated")
 
 #### Step 1: Verify Bucket Creation
 
 The bucket creation operation uses the POST method. When the request is accepted for asynchronous processing, the API returns `HTTP 202 Accepted`.
 
 The response body includes a taskUrl referencing the Task ID, with an initial status of SUBMITTED.
+
+![Select X10K for bucket creation](/img/response-from-create-bucket.png "Figure X.  ")
 
 To verify whether bucket creation completed successfully:
 
@@ -307,9 +309,7 @@ To verify whether bucket creation completed successfully:
 3. Execute the GET Task by ID REST API request configured earlier.
 4. Examine the task status to confirm that bucket creation completed successfully.
 
-Figure X: Verifying asynchronous bucket creation using the GET Task REST API.
-
-Important: HTTP 202 Accepted indicates that the request was accepted for processing, not that the bucket was successfully created.
+![Select X10K for bucket creation](/img/using-post-create-bucket-on-x10000.png "Figure X. Select the array where a bucket will be generated")
 
 #### Step 2: Retrieve the Newly Created Bucket ID
 
@@ -317,24 +317,20 @@ After confirming successful bucket creation, retrieve the Bucket ID, which is re
 
 In Postman, execute the following request:
 
-Method: GET
+**Method:** `GET`
 
-Request URL:
+**Request URL:** `{{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`
 
-{{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets
+1. In the Params tab, configure the following query parameters:
 
-In the Params tab, configure the following query parameters:
+| **Key** | **Value**          | **Description**                                |
+| ------- | ------------------ | ---------------------------------------------- |
+| select  | `id,name`          | Returns the bucket ID and name                 |
+| filter  | `name eq "test-1"` | Filters the results to the bucket named test-1 |
 
-| **Key** | **Value** | **Description** |
-| --- | --- | ---- |
-| select | `id,name` | Returns the bucket ID and name |
-| filter | `name eq "test-1"` | Filters the results to the bucket named test-1 |
-
-Ensure that :systemId is populated with the appropriate X10000 system ID.
-
-Click Send to execute the request.
-
-The response body will contain the matching bucket information, including its Bucket ID (id).
+2. Ensure that `:systemId` is populated with the appropriate X10000 system ID.
+3. Click Send to execute the request.
+4. The response body will contain the matching bucket information, including its Bucket ID (id).
 
 Save this Bucket ID for subsequent REST API operations, such as managing bucket configurations and access policies.
 
