@@ -444,12 +444,14 @@ Once created, this access policy can be associated with the appropriate IAM user
 
 ### CASE 3: Create IAM S3 user for X10000 S3 access
 
-Use the POST Today, one the first phase of the lifecycle of the object storage in X10000 is the creation of S3 client user credential. GreenLake object storage service provide this capability, and the REST API for this service is also available. This will help the creation of multiple users to access buckets that are assigned.
+One of the initial steps in managing the object storage lifecycle for HPE Alletra Storage MP X10000 is creating S3 user credentials that allow applications and users to access their assigned S3 buckets.
 
+HPE GreenLake Object Storage Service provides this capability through its REST API, enabling administrators to create and manage S3 IAM users programmatically.
 
+Using the POST REST API operation, administrators can automate the creation of multiple S3 users and configure their access to designated buckets through the appropriate access policies.
+
+This capability is particularly useful for Managed Service Providers (MSPs) managing multiple tenants, applications, or customers, where each requires separate S3 credentials and controlled access to specific storage resources.
 
 ![Body json for access policy](/img/create-user-for-x10k-object-store.png "Figure X. Create body json for access policy")
 
-
-
-The response from this REST API in the json body is the secretKey that is associated with this particular user.
+The response from this REST API in the json body is the secretKey that is associated with this particular user where it can then be stored using the secret vaulting of the choice.
