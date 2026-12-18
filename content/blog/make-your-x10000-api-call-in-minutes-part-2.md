@@ -292,8 +292,6 @@ By including these parameters in the JSON request body for `POST`, administrator
 
 ![Select X10K for bucket creation](/img/using-post-create-bucket-on-x10000.png "Figure X. Select the array where a bucket will be generated")
 
-
-
 ![Create API ](/img/post-body-for-create-bucket-api.png "Figure X. Body for the POST API to generate a bucket")
 
 #### Step 1: Verify Bucket Creation
@@ -327,9 +325,9 @@ Request URL:
 
 In the Params tab, configure the following query parameters:
 
-Key	Value	Description
-select	id,name	Returns the bucket ID and name
-filter	name eq "test-1"	Filters the results to the bucket named test-1
+| Key |	Value | Description |
+| select | id,name | Returns the bucket ID and name |
+| filter | name eq "test-1" | Filters the results to the bucket named test-1 |
 
 Ensure that :systemId is populated with the appropriate X10000 system ID.
 
