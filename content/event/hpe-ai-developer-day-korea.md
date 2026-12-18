@@ -4,14 +4,19 @@ dateStart: 2026-04-16T00:00:00.000Z
 dateEnd: 2026-04-16T08:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/korea.jpg
-link: https://events.bizzabo.com/797906/page/5823375/korea-information
+link: 'https://events.bizzabo.com/797906/page/5823375/korea-information'
 width: large
+showDetailLayout: true
+venueName: 여의도 HPE 사무실 14층
+venueAddress: Room 1402-1403
+cityLabel: Korea
+timezone: Asia/Seoul
 ---
 **일시:** 2026년 4월 16일 (목), 9:00-17:00
 **장소:** 여의도 HPE 사무실 14층, Room 1402-1403

@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Kuala Lumpur, Malaysia
+title: 'HPE AI Developer Day Kuala Lumpur, Malaysia'
 dateStart: 2026-08-27T01:00:00.000Z
 dateEnd: 2026-08-27T07:45:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/kuala-lumpur.jpg
-link: https://events.bizzabo.com/797906/page/6198900/kuala-lumpur
+link: 'https://events.bizzabo.com/797906/page/6198900/kuala-lumpur'
 width: large
+showDetailLayout: true
+venueName: 'HPE Malaysia, Level 23A'
+venueAddress: 'Menara Suezcap 2 No, 2, Jalan Kerinchi, 59200 Kuala Lumpur, Malaysia'
+cityLabel: 'Kuala Lumpur, Malaysia'
+timezone: Asia/Kuala_Lumpur
 ---
 **When:** August 27, 2026
 **Where:** HPE Malaysia, Level 23A, Menara Suezcap 2 No, 2, Jalan Kerinchi, 59200 Kuala Lumpur, Malaysia

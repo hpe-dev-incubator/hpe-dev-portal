@@ -1,17 +1,20 @@
 ---
-title: HPE AI Developer Day Bogota, Colombia
+title: 'HPE AI Developer Day Bogota, Colombia'
 dateStart: 2026-02-24T14:00:00.000Z
 dateEnd: 2026-02-24T22:30:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/kadanza/hpe202509281998_450_0_72_rgb.jpg
-link: https://events.bizzabo.com/797906/page/5472192/columbia-information
+link: 'https://events.bizzabo.com/797906/page/5472192/columbia-information'
 width: large
+showDetailLayout: true
+cityLabel: 'Bogotá, Colombia'
+timezone: America/Bogota
 ---
 **Cuándo:** 24 de febrero de 2026
 

@@ -1,18 +1,23 @@
 ---
-title: Agentic AI in Action Houston, US
+title: 'Agentic AI in Action Houston, US'
 dateStart: 2026-07-23T18:00:00.000Z
 dateEnd: 2026-07-23T20:45:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- llm
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - llm
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/events2.jpg
-link: https://events.bizzabo.com/797906/page/6049799/houston
+link: 'https://events.bizzabo.com/797906/page/6049799/houston'
 width: large
+showDetailLayout: true
+venueName: Morton's The Steakhouse – Houston Downtown
+venueAddress: '1001 McKinney St., Houston, TX 77002'
+cityLabel: 'Houston, Texas'
+timezone: America/Chicago
 ---
 **When:** July 23, 2026
 **Where:** Morton's The Steakhouse – Houston Downtown, 1001 McKinney St., Houston, TX 77002

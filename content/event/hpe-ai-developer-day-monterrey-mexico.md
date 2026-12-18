@@ -1,15 +1,19 @@
 ---
-title: HPE AI Developer Day Monterrey, Mexico
+title: 'HPE AI Developer Day Monterrey, Mexico'
 dateStart: 2026-01-29T15:00:00.000Z
 dateEnd: 2026-01-29T23:30:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- machine-learning
-- artificial-intelligence
+  - AI
+  - machine-learning
+  - artificial-intelligence
 image: /img/kadanza/hpe-dev-mexico-1487035108_450_0_72_rgb.jpg
-link: https://events.bizzabo.com/797906/page/5472191/monterrey-information
+link: 'https://events.bizzabo.com/797906/page/5472191/monterrey-information'
 width: large
+showDetailLayout: true
+venueName: Softek Open Lab
+cityLabel: 'Monterrey, Mexico'
+timezone: America/Monterrey
 ---
 **Cuándo:** 29 de enero de 2026
 **Dónde:** Softek Open Lab

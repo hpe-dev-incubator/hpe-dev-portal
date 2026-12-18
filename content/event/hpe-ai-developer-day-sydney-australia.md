@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Sydney, Australia
+title: 'HPE AI Developer Day Sydney, Australia'
 dateStart: 2026-08-23T23:00:00.000Z
 dateEnd: 2026-08-24T04:30:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/sydney.jpg
-link: https://events.bizzabo.com/797906/page/6339411/sydney
+link: 'https://events.bizzabo.com/797906/page/6339411/sydney'
 width: large
+showDetailLayout: true
+venueName: 'Cliftons Sydney, Level 13'
+venueAddress: '60 Margaret Street, Sydney NSW, 2000'
+cityLabel: 'Sydney, Australia'
+timezone: Australia/Sydney
 ---
 **When:** August 24, 2026
 **Where:** Cliftons Sydney, Margaret Street, Level 13, 60 Margaret Street, Sydney NSW, 2000

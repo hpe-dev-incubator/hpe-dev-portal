@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Budapest, Hungary
+title: 'HPE AI Developer Day Budapest, Hungary'
 dateStart: 2026-09-23T07:30:00.000Z
 dateEnd: 2026-09-23T13:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/budapest.jpg
-link: https://events.bizzabo.com/797906/page/6210753/budapest
+link: 'https://events.bizzabo.com/797906/page/6210753/budapest'
 width: large
+showDetailLayout: true
+venueName: 'CHS Hungary Kft, DemoCenter'
+venueAddress: 2040 Budaörs Vasút utca 15.
+cityLabel: 'Budapest, Hungary'
+timezone: Europe/Budapest
 ---
 **When:** September 23, 2026
 **Where:** CHS Hungary Kft, DemoCenter, 2040 Budaörs Vasút utca 15.

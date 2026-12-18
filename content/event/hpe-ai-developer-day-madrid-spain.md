@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Madrid, Spain
+title: 'HPE AI Developer Day Madrid, Spain'
 dateStart: 2026-09-29T07:30:00.000Z
 dateEnd: 2026-09-29T15:30:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/madrid.jpg
-link: https://events.bizzabo.com/797906/page/6137696/madrid-spain
+link: 'https://events.bizzabo.com/797906/page/6137696/madrid-spain'
 width: large
+showDetailLayout: true
+venueName: Hotel NH Collection Madrid Colón
+venueAddress: 'C. del Marqués de Zurgena, 4, 28001 Madrid'
+cityLabel: 'Madrid, Spain'
+timezone: Europe/Madrid
 ---
 **Fecha:** 29 de septiembre 2026
 **Lugar:** Hotel NH Collection Madrid Colón, C. del Marqués de Zurgena, 4, 28001 Madrid

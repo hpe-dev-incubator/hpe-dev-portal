@@ -1,17 +1,22 @@
 ---
-title: Build your own AI Agent Göteborg, Sweden
+title: 'Build your own AI Agent Göteborg, Sweden'
 dateStart: 2026-03-25T07:30:00.000Z
 dateEnd: 2026-03-25T14:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/events5.jpg
-link: https://events.bizzabo.com/797906/page/5605984/sweden-information
+link: 'https://events.bizzabo.com/797906/page/5605984/sweden-information'
 width: large
+showDetailLayout: true
+venueName: AI Sweden Göteborg
+venueAddress: 'Kuggen, 4:e våningen'
+cityLabel: 'Göteborg, Sweden'
+timezone: Europe/Stockholm
 ---
 **När:** 25 mars 2026
 **Var:** AI Sweden Göteborg, Kuggen, 4:e våningen

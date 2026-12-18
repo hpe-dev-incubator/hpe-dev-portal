@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day São Paulo, Brasil
+title: 'HPE AI Developer Day São Paulo, Brasil'
 dateStart: 2026-05-28T12:00:00.000Z
 dateEnd: 2026-05-28T20:30:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/sao-paulo.jpg
-link: https://events.bizzabo.com/797906/page/6010397/sao-paolo
+link: 'https://events.bizzabo.com/797906/page/6010397/sao-paolo'
 width: large
+showDetailLayout: true
+venueName: Hotel Estanplaza Nações Unidas
+venueAddress: Rua Guararapes 1889 – Brooklin Novo (Berrini)
+cityLabel: 'São Paulo, Brasil'
+timezone: America/Sao_Paulo
 ---
 **Local:** Hotel Estanplaza Nações Unidas – Rua Guararapes 1889 – Brooklin Novo (Berrini)
 

@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Manila, Philippines
+title: 'HPE AI Developer Day Manila, Philippines'
 dateStart: 2026-07-16T01:00:00.000Z
 dateEnd: 2026-07-16T09:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/manila.jpg
-link: https://events.bizzabo.com/797906/page/6211511/manila-philippines
+link: 'https://events.bizzabo.com/797906/page/6211511/manila-philippines'
 width: large
+showDetailLayout: true
+venueName: 'Luzon Room, 5th Floor'
+venueAddress: 'Executive Business Center, Five-storey Building, Manila'
+cityLabel: 'Manila, Philippines'
+timezone: Asia/Manila
 ---
 **When:** July 16, 2026, 9:00am - 5:00pm
 **Where:** Luzon Room, 5th Floor, Executive Business Center, Five-storey Building, Manila

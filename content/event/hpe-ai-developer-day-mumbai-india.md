@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Mumbai, India
+title: 'HPE AI Developer Day Mumbai, India'
 dateStart: 2026-08-20T04:30:00.000Z
 dateEnd: 2026-08-20T12:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/mumbai.jpg
-link: https://events.bizzabo.com/797906/page/6250789/mumbai-india
+link: 'https://events.bizzabo.com/797906/page/6250789/mumbai-india'
 width: large
+showDetailLayout: true
+venueName: 'Hewlett Packard Enterprise India Pvt. Ltd, 15th Floor'
+venueAddress: 'Commerez Building, International Business Park, Oberoi Garden City, Goregaon East, Mumbai, Maharashtra 400063'
+cityLabel: 'Mumbai, India'
+timezone: Asia/Kolkata
 ---
 **When:** August 20, 2026
 **Where:** Hewlett Packard Enterprise India Pvt. Ltd, 15th Floor, Commerez Building, International Business Park, Oberoi Garden City, Next to Westin Hotel, Off Western Express Highway, Goregaon East, Mumbai, Maharashtra 400063

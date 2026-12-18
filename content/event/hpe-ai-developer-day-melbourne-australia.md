@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Melbourne, Australia
+title: 'HPE AI Developer Day Melbourne, Australia'
 dateStart: 2026-08-16T23:00:00.000Z
 dateEnd: 2026-08-17T04:30:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/melbourne.jpg
-link: https://events.bizzabo.com/797906/page/6339412/melbourne
+link: 'https://events.bizzabo.com/797906/page/6339412/melbourne'
 width: large
+showDetailLayout: true
+venueName: 'Cliftons Event Solutions, Level 1'
+venueAddress: '505 Little Collins Street, Melbourne VIC 3000'
+cityLabel: 'Melbourne, Australia'
+timezone: Australia/Melbourne
 ---
 **When:** August 17, 2026
 **Where:** Cliftons Event Solutions, Level 1, 505 Little Collins Street, Melbourne VIC 3000

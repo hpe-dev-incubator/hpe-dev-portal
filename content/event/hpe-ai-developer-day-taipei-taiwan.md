@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Taipei, Taiwan
+title: 'HPE AI Developer Day Taipei, Taiwan'
 dateStart: 2026-08-19T05:00:00.000Z
 dateEnd: 2026-08-19T09:20:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/taipei.jpg
-link: https://events.bizzabo.com/797906/page/6359779/taiwan
+link: 'https://events.bizzabo.com/797906/page/6359779/taiwan'
 width: large
+showDetailLayout: true
+venueName: 'HPE Taiwan, 10F'
+venueAddress: 'CIC (No. 66, Jingmao 2nd Rd., Nangang Dist., Taipei)'
+cityLabel: 'Taipei, Taiwan'
+timezone: Asia/Taipei
 ---
 **When:** August 19, 2026
 **Where:** HPE Taiwan, 10F, CIC (No. 66, Jingmao 2nd Rd., Nangang Dist., Taipei)

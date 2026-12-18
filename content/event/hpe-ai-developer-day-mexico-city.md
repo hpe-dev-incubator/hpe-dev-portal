@@ -4,14 +4,19 @@ dateStart: 2026-09-17T14:00:00.000Z
 dateEnd: 2026-09-17T22:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/mexico-city.jpg
-link: https://events.bizzabo.com/797906/page/6587326/mexico-city
+link: 'https://events.bizzabo.com/797906/page/6587326/mexico-city'
 width: large
+showDetailLayout: true
+venueName: Corporativo Neuchatel
+venueAddress: 'Av. Río San Joaquín 498, Amp Granada, Miguel Hidalgo, 11529 Ciudad de México, CDMX'
+cityLabel: Mexico City
+timezone: America/Mexico_City
 ---
 **Fecha:** 17 Septiembre, 2026
 **Lugar:** Corporativo Neuchatel, Av. Río San Joaquín 498, Amp Granada, Miguel Hidalgo, 11529 Ciudad de México, CDMX

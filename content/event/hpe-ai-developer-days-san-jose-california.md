@@ -1,17 +1,21 @@
 ---
-title: HPE AI Developer Days San Jose, California
+title: 'HPE AI Developer Days San Jose, California'
 dateStart: 2026-01-26T18:30:00.000Z
 dateEnd: 2026-01-27T00:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/kadanza/hpe-san-jose-1224893561_450_0_72_rgb.jpg
-link: https://events.bizzabo.com/797906/page/5472193/bay-area-information
+link: 'https://events.bizzabo.com/797906/page/5472193/bay-area-information'
 width: large
+showDetailLayout: true
+venueName: 'San Jose, California'
+cityLabel: 'San Jose, California'
+timezone: America/Los_Angeles
 ---
 **When:** January 26, 2026
 **Where:** San Jose, California

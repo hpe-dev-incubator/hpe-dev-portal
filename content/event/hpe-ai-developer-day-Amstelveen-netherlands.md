@@ -1,16 +1,21 @@
 ---
-title: HPE AI Developer Day Amstelveen, Netherlands
+title: 'HPE AI Developer Day Amstelveen, Netherlands'
 dateStart: 2026-09-22T07:30:00.000Z
 dateEnd: 2026-09-22T14:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/events1.jpg
-link: https://events.bizzabo.com/797906/page/6020635/amstelveen
+link: 'https://events.bizzabo.com/797906/page/6020635/amstelveen'
 width: large
+showDetailLayout: true
+venueName: HPE Office
+venueAddress: 'Stroombaan 16, 1181 VX, Amstelveen'
+cityLabel: 'Amstelveen, Netherlands'
+timezone: Europe/Amsterdam
 ---
 **When:** September 22, 2026
 **Where:** HPE Office, Stroombaan 16, 1181 VX, Amstelveen

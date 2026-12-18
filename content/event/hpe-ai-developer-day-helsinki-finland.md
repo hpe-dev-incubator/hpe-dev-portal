@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Helsinki, Finland
+title: 'HPE AI Developer Day Helsinki, Finland'
 dateStart: 2026-09-03T07:00:00.000Z
 dateEnd: 2026-09-03T13:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/helsinki.jpg
-link: https://events.bizzabo.com/797906/page/6133980/helsinki
+link: 'https://events.bizzabo.com/797906/page/6133980/helsinki'
 width: large
+showDetailLayout: true
+venueName: Hotel U14
+venueAddress: 'Unioninkatu 14, 00130, Helsinki'
+cityLabel: 'Helsinki, Finland'
+timezone: Europe/Helsinki
 ---
 **When:** September 3, 2026
 **Where:** Hotel U14, Unioninkatu 14, 00130, Helsinki

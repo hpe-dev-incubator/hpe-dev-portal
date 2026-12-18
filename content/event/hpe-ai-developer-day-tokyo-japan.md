@@ -1,17 +1,22 @@
 ---
-title: HPE AI Developer Day Tokyo, Japan
+title: 'HPE AI Developer Day Tokyo, Japan'
 dateStart: 2026-10-08T02:30:00.000Z
 dateEnd: 2026-10-08T10:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/developer-days/past/tokyo.jpg
-link: https://events.bizzabo.com/797906/page/6613343/japan
+link: 'https://events.bizzabo.com/797906/page/6613343/japan'
 width: large
+showDetailLayout: true
+venueName: 日本ヒューレット・パッカード合同会社
+venueAddress: 136-8711 東京都江東区大島2-2-1
+cityLabel: 'Tokyo, Japan'
+timezone: Asia/Tokyo
 ---
 **場所:** 日本ヒューレット・パッカード合同会社 136-8711 東京都江東区大島2-2-1
 **日時:** 2026/10/08

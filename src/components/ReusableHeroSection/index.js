@@ -14,11 +14,20 @@ const HeroInner = styled(Box)`
 `;
 
 const HeroTitle = styled(Heading)`
-  font-size: 72px;
+  font-size: ${(props) => props.$titleSize || '72px'};
 
   @media (max-width: 768px) {
-    font-size: clamp(40px, 8vw, 72px);
+    font-size: clamp(40px, 8vw, ${(props) => props.$titleSize || '72px'});
   }
+`;
+
+const HeroEyebrow = styled.p`
+  margin: 0;
+  font-family: 'HPE Graphik', 'Metric', Arial, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 22px;
+  color: #ffffff;
 `;
 
 // Pill-shaped CTA button matching the primary hero buttons used on the
@@ -53,6 +62,8 @@ const ReusableHeroSection = ({
   height,
   overlayGradient,
   logos,
+  eyebrow,
+  titleSize,
 }) => {
   return (
     <Box
@@ -130,10 +141,12 @@ const ReusableHeroSection = ({
               ))}
             </Box>
           )}
+          {eyebrow && <HeroEyebrow>{eyebrow}</HeroEyebrow>}
           <HeroTitle
             level="1"
             margin="0"
             color="white"
+            $titleSize={titleSize}
             style={{
               fontFamily: "'HPE Graphik', 'Metric', Arial, sans-serif",
               fontWeight: 500,
@@ -179,6 +192,8 @@ ReusableHeroSection.propTypes = {
       height: PropTypes.string,
     }),
   ),
+  eyebrow: PropTypes.node,
+  titleSize: PropTypes.string,
 };
 
 ReusableHeroSection.defaultProps = {
@@ -192,6 +207,8 @@ ReusableHeroSection.defaultProps = {
   overlayGradient:
     'linear-gradient(-42.143deg, rgba(41, 45, 58, 0.75) 10.197%, rgb(41, 45, 58) 89.615%)',
   logos: null,
+  eyebrow: null,
+  titleSize: null,
 };
 
 export default ReusableHeroSection;

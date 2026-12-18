@@ -1,17 +1,22 @@
 ---
-title: Build your own Agent Oslo, Norway
+title: 'Build your own Agent Oslo, Norway'
 dateStart: 2026-11-17T09:00:00.000Z
 dateEnd: 2026-11-17T15:00:00.000Z
 category: HPE AI Developer Day
 tags:
-- AI
-- hpe-private-cloud-ai
-- machine-learning
-- artificial-intelligence
-- hybrid-cloud
+  - AI
+  - hpe-private-cloud-ai
+  - machine-learning
+  - artificial-intelligence
+  - hybrid-cloud
 image: /img/events/events6.jpg
-link: https://events.bizzabo.com/797906/page/6985657/oslo
+link: 'https://events.bizzabo.com/797906/page/6985657/oslo'
 width: large
+showDetailLayout: true
+venueName: HPE Office
+venueAddress: 'Karenslyst Alle 53, 0279 Oslo, Norway'
+cityLabel: 'Oslo, Norway'
+timezone: Europe/Oslo
 ---
 **When:** November 17, 2026
 **Where:** HPE Office, Karenslyst Alle 53, 0279 Oslo, Norway
