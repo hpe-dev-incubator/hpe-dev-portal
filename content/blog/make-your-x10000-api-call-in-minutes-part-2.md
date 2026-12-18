@@ -145,7 +145,6 @@ To monitor these operations, we'll configure two additional REST API requests in
 **NOTE:** These REST API requests are currently added manually as a workaround. I'll update this blog post once the corresponding OpenAPI JSON specification becomes available, allowing these requests to be imported into Postman as easily as the Object Service REST API.
 
 ### Step 1: Configure Additional Environment Variables
-
 In Postman, open the DSCC API environment associated with the HPE GreenLake API for Data Services collection.
 
 Add the following variables:
@@ -155,12 +154,52 @@ Add the following variables:
 | oldUrl | https://us1.data.greenlake.hpe.com | Base URL for the task management REST API |
 | taskId | Leave empty initially | Stores the Task ID returned by an asynchronous REST API operation|
 
+**IMPORTANT:** Verify that the oldUrl endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
 
 ![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
 
-IMPORTANT: Verify that the oldUrl endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
-
+### Step 2: Create the Common API Folder
 The taskId variable will be populated with the Task ID returned by subsequent REST API operations.
+In the Postman **COLLECTIONS** panel:
+1. Expand the HPE GreenLake API for Data Services collection.
+2. Create a new folder named common.
+3. Configure the folder to inherit the OAuth 2.0 authorization settings from the parent 4/ collection.
+Under the common folder, create another folder named `{Id}`.
+
+These folders will organize the task management API requests while reusing the existing GreenLake authentication configuration.
+
+### Step 3: Configure the Generic Task Query
+
+Under the common folder, create a new HTTP request with the following configuration:
+
+**Request name:** `Get Tasks`
+
+**Method:** `GET`
+
+**Request URL:** 
+```HTTP 
+   {{oldUrl}}/api/v1/tasks
+```
+In the Params tab, add the following query parameters:
+
+| **Key** | **Value** | **Description*** |
+| --- | --- | --- |
+| `offset` | `0` | Starting position for retrieving tasks |
+| `limit` | `100` | Maximum number of tasks to retrieve |
+| `filter` | `rootTask.id eq {{taskId}}` | Filter tasks using the Task ID |
+
+The offset and limit values are examples and can be adjusted as needed.
+
+This request allows you to retrieve task information and filter the results to identify operations associated with a particular Task ID.
+
+### Step 4: Configure the Task Query by ID
+Under the {Id} folder, create another HTTP request.
+
+**Request name:** `Get Task by ID`
+
+**Method:** `GET`
+
+**Request URL:** ```HTTP {{oldUrl}}/api/v1/tasks/:id```
 
 4. Add a folder called `common` at the this collection to share the access token for GreenLake API.
 5. Add a folder called {Id} under the folder `common`.
