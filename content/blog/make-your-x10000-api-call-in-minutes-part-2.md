@@ -96,6 +96,7 @@ figcaption {
 Any operations in the object-store service are done using this GreenLake Object Service REST API. Therefore, any automation with the X10000 object services are accomplished through this REST API service.
 
 In this blog post I will demonstrate how to:
+
 * Create bucket with protection features and 
 * Configure Access Policy
 * Create IAM user for X10000 S3 buckets
@@ -111,15 +112,15 @@ Following the first part of this blog series called [Make your first X10000 Gree
 
 ![Import object store API for X10000](/img/import-and-migrate-object-store-collection.png "Figure X. Setup of the postman collection for X10000 object store API")
 
-Required Permissions for object service is documented in developer.greenlake.hpe.com: https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions
+Required Permissions for object service is documented in developer.greenlake.hpe.com: <https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions>
 
-### Additional REST API request for POST (creation API)
+### Additional REST API request for POST/DELETE/PUT (asynchronous Request Reply)
 
-NOTE: This is currently manually added as a workaround and I will update this posting once there is json definition API available and can be easily imported like object store API.
+**NOTE:** This is currently manually added as a workaround and I will update this posting once there is json definition API available and can be easily imported like object store API.
 
 For every API request that is asynchronously executed, (e.g. POST, PATCH), GreenLake API will return Task Id. User will use the Task Id to figure out if the submitted REST API completed successfully.
 
-1. Create variable called `{{oldUrl}}` in the DSCC API Environments that is associated with the A HPE GreenLake API for data services Collection.
+1. Create variable called `{{oldUrl}}` in the DSCC API Environments that is associated with the A HPE GreenLake API for data services Collection. 
 2. Add the following `URL:https://us1.data.greenlake.hpe.com` into the value. Please ensure that this end-point is reachable from the Postman desktop that you use using techniques that were discussed in Part 1 of this blog posting series.
 3. Create another variable called `{{taskId}}` that is associated with the response from the PUT or PATCH API REST API that will be covered later in this blog posting.
 
@@ -137,21 +138,22 @@ For every API request that is asynchronously executed, (e.g. POST, PATCH), Green
 
 ![Get task Id specific](/img/get-task-with-id.png "Figure Z. The specific task request")
 
-## Now we are ready to use GreenLake object storage API 
+## Now we are ready to use GreenLake object storage API
 
 ### Create bucket and assign the required policy
-using `POST {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`
-where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :systemId contains the serial number for the X10000 for this exercise. To set any of the features for the bucket, the json below display the syntax for configuration body as shown in the following table:
 
-| *key* | *value* | *descriptions* |
-| --- | --- | --- |
-| Bucket Tags | key/value | A series of key values for tagging the created bucket |
-| Compression | enabled/disabled | Enabling or Disabling compression |
-| spaceQuota | quotaLimitWarningBytes/quotaLimitBytes | Capacity set for warning and hard quota |
-| name | name of the newly created buckets | follow the strings limitation for bucket name | 
-| notification service | Kafka event registration | set up the endpoint for X10000 data intelligence |
-| objectLockConfiguration | setup for object lock inside this bucket | setting, default retention mode, retention time |
-| versioning | setup for versioning | tied with the object lock |
+using `POST {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`
+where `{{baseUrl}}` is the `https://us-west.api.greenlake.hpe.com` and the :systemId contains the serial number for the X10000 for this exercise. To set any of the features for the bucket, the json in Figure X displays the syntax for configuration body as shown in the following table:
+
+| **Key**                   | **Value**                                  | **Description**                                        |
+| ----------------------- | ---------------------------------------- | ----------------------------------------------------- |
+| Bucket Tags             | key/value                                | A series of key values for tagging the created bucket |
+| Compression             | enabled/disabled                         | Enabling or Disabling compression                     |
+| spaceQuota              | quotaLimitWarningBytes/quotaLimitBytes   | Capacity set for warning and hard quota               |
+| name                    | name of the newly created buckets        | follow the strings limitation for bucket name         |
+| notification service    | Kafka event registration                 | set up the endpoint for X10000 data intelligence      |
+| objectLockConfiguration | setup for object lock inside this bucket | setting, default retention mode, retention time       |
+| versioning              | setup for versioning                     | tied with the object lock                             |
 
 ```json
 {
@@ -187,6 +189,7 @@ The REST API perform the creation of the bucket is using POST which will return 
 To figure out the bucket Id, issue the `GET {{baseUrl}}/object-storage/v1/devtype7-storage-systems/:systemId/buckets`. In the params of this REST API request, check the key `select`  with value of `id,name`. Additionally use the key filter with value of `name eq "test-1"`. The response body will be able to show bucketId that will be used for more REST API as shown in Figure X
 
 ### Create access policy for X10000 buckets
+
 To use special access policy where you want to limit the access to only a single bucket, you will use the json structure as shown below. The access policy use 2 different level of permissions at the root of the S3 array and at the bucket with access.
 
 ```json
@@ -232,8 +235,9 @@ Some of the syntax requirements for X10K in comparison to AWS S3 access list jso
 * All keys used for the json body be all lower case  e.g. name vs Name vs NAME
 * The effects params must be UPPER CASE e.g. ALLOW
 * The resource spec for a bucket implicitly implies the content of the bucket e.g. arn:aws:s3:::bucket-a/  meant  
-   * arn:aws:s3:::bucket-a/
-   * arn:aws:s3:::bucket-a/*
+
+  * arn:aws:s3:::bucket-a/
+  * arn:aws:s3:::bucket-a/*
 
 ### Create S3 user for X10000 S3 access
 
