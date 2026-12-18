@@ -442,7 +442,8 @@ The policy also includes s3:ListMultipartUploadParts, which is a multipart-uploa
 
 Once created, this access policy can be associated with the appropriate IAM user or group to control access to X10000 S3 resources. The response indicated that this access policy creation was accepted, please use the GET tasks for given {{TaskId}}.
 
-### CASE 3: Create S3 user for X10000 S3 access
+### CASE 3: Create IAM S3 user for X10000 S3 access
 
-Use the POST 
-Today, one the first phase of the lifecycle of the object storage in X10000 is the creation of S3 client user credential. GreenLake object storage service provide this capability.
+Use the POST Today, one the first phase of the lifecycle of the object storage in X10000 is the creation of S3 client user credential. GreenLake object storage service provide this capability, and the REST API for this service is also available. This will help the creation of multiple users to access buckets that are assigned.
+
+![Body json for access policy](/img/create-access-policy-body-json.png "Figure X. Create body json for access policy")
