@@ -309,7 +309,7 @@ To verify whether bucket creation completed successfully:
 3. Execute the GET Task by ID REST API request configured earlier.
 4. Examine the task status to confirm that bucket creation completed successfully.
 
-![Select X10K for bucket creation](/img/using-post-create-bucket-on-x10000.png "Figure X. Select the array where a bucket will be generated")
+![Select X10K for bucket creation](/img/asynch-result-from-create-bucket-task-id.png "Figure X. Select the array where a bucket will be generated")
 
 #### Step 2: Retrieve the Newly Created Bucket ID
 
@@ -326,11 +326,12 @@ In Postman, execute the following request:
 | **Key** | **Value**          | **Description**                                |
 | ------- | ------------------ | ---------------------------------------------- |
 | select  | `id,name`          | Returns the bucket ID and name                 |
-| filter  | `name eq "test-1"` | Filters the results to the bucket named test-1 |
+| filter  | `name eq "rrd-bucket-1"` | Filters the results to the bucket named rrd-bucket-1 |
 
 2. Ensure that `:systemId` is populated with the appropriate X10000 system ID.
 3. Click Send to execute the request.
 4. The response body will contain the matching bucket information, including its Bucket ID (id).
+
 
 Save this Bucket ID for subsequent REST API operations, such as managing bucket configurations and access policies.
 
