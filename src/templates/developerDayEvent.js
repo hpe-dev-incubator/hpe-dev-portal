@@ -324,15 +324,31 @@ function DeveloperDayEventTemplate({ data }) {
           {heroDate && <HeroDateLine>{heroDate}</HeroDateLine>}
           {venueLine && <HeroVenueLine>{venueLine}</HeroVenueLine>}
         </HeroEventDetails>
-        <HeroCtaButton
-          to="/events/ai-developer-days/"
-          label="Explore upcoming events"
-          plain={false}
-          round="full"
-          pad={{ horizontal: '36px', vertical: '20px' }}
-          alignSelf="start"
-          margin={{ top: 'medium' }}
-        />
+        <div
+          style={{
+            display: 'flex',
+            gap: '16px',
+            flexWrap: 'wrap',
+            marginTop: '24px',
+          }}
+        >
+          <HeroCtaButton
+            to={`/event${post.fields.slug}register/`}
+            label="Register"
+            plain={false}
+            round="full"
+            pad={{ horizontal: '36px', vertical: '20px' }}
+            alignSelf="start"
+          />
+          <HeroCtaButton
+            to="/events/ai-developer-days/"
+            label="Explore upcoming events"
+            plain={false}
+            round="full"
+            pad={{ horizontal: '36px', vertical: '20px' }}
+            alignSelf="start"
+          />
+        </div>
       </ReusableHeroSection>
 
       <Section>
@@ -406,6 +422,9 @@ DeveloperDayEventTemplate.propTypes = {
     markdownRemark: PropTypes.shape({
       rawMarkdownBody: PropTypes.string.isRequired,
       excerpt: PropTypes.string,
+      fields: PropTypes.shape({
+        slug: PropTypes.string.isRequired,
+      }).isRequired,
       frontmatter: PropTypes.shape({
         title: PropTypes.string,
         dateStart: PropTypes.string,
@@ -428,6 +447,9 @@ export const pageQuery = graphql`
       id
       excerpt(pruneLength: 260)
       rawMarkdownBody
+      fields {
+        slug
+      }
       frontmatter {
         title
         dateStart

@@ -52,7 +52,7 @@ export const HeroCtaButton = styled(ButtonLink)`
   }
 `;
 
-const ReusableHeroSection = ({
+function ReusableHeroSection({
   title,
   children,
   image,
@@ -64,7 +64,7 @@ const ReusableHeroSection = ({
   logos,
   eyebrow,
   titleSize,
-}) => {
+}) {
   return (
     <Box
       fill="horizontal"
@@ -174,7 +174,7 @@ const ReusableHeroSection = ({
       </HeroInner>
     </Box>
   );
-};
+}
 
 ReusableHeroSection.propTypes = {
   image: PropTypes.string,
