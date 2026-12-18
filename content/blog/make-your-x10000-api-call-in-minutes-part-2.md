@@ -385,14 +385,61 @@ The access policy defines permissions at two levels:
 }
 ```
 
-Some of the syntax requirements for X10K in comparison to AWS S3 access list json:
+#### Important X10000 Access Policy Syntax Requirements
 
-* All keys used for the json body be all lower case  e.g. name vs Name vs NAME
-* The effects params must be UPPER CASE e.g. ALLOW
-* The resource spec for a bucket implicitly implies the content of the bucket e.g. arn:aws:s3:::bucket-a/  meant  
+When creating access policies for X10000, pay attention to the following differences from standard AWS IAM policy JSON syntax.
 
-  * arn:aws:s3:::bucket-a/
-  * arn:aws:s3:::bucket-a/*
+1. JSON Property Names Must Be Lowercase
+      For example:
+      * Correct: name, statement, effect, action, resource
+      * Incorrect: Name, Statement, Effect, Action, Resource
+
+   This differs from standard AWS IAM policies, which typically use capitalized property names.
+
+2. Effect Values Must Be Uppercase
+
+Although the JSON property name effect must be lowercase, its value must be uppercase.
+
+For example:
+
+"effect": "ALLOW"
+
+Use ALLOW or DENY rather than Allow or Deny.
+
+3. Bucket Resource Specification Includes Its Objects
+
+For X10000, the bucket resource specification can implicitly include both the bucket and its objects.
+
+For example:
+
+"resource": [
+  "arn:aws:s3:::bucket-a/"
+]
+
+In the X10000 policy behavior described here, this resource specification represents access to:
+
+arn:aws:s3:::bucket-a/
+arn:aws:s3:::bucket-a/*
+
+This simplifies policy configuration by avoiding the need to explicitly list separate bucket and object resource patterns.
+
+Important: This resource interpretation is specific to the X10000 policy behavior described here. Standard AWS IAM policies distinguish bucket-level and object-level resource ARNs. Validate this X10000 behavior against the installed software version and supported API schema.
+
+Understanding the Resulting Permissions
+
+With this policy assigned, the user receives the following permissions:
+
+List S3 buckets: The s3:ListAllMyBuckets permission allows the user to request a list of buckets. This is broader than access to bucket-a alone.
+Read bucket information: Retrieve supported bucket metadata, including location, tagging, versioning, and Object Lock configuration.
+List objects: Browse objects and object versions within bucket-a.
+Read objects: Retrieve objects, object versions, and supported object metadata from bucket-a.
+No write or delete permissions: The policy does not explicitly grant permissions to upload, modify, or delete objects.
+
+Note: This example is intended to restrict bucket and object read operations to bucket-a. If the requirement is to prevent users from discovering other bucket names, consider removing s3:ListAllMyBuckets and validating the resulting behavior.
+
+The policy also includes s3:ListMultipartUploadParts, which is a multipart-upload inspection permission rather than a general object-read permission.
+
+Once created, this access policy can be associated with the appropriate IAM user or group to control access to X10000 S3 resources.
 
 ### Create S3 user for X10000 S3 access
 
