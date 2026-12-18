@@ -325,9 +325,10 @@ Request URL:
 
 In the Params tab, configure the following query parameters:
 
-| Key |	Value | Description |
-| select | id,name | Returns the bucket ID and name |
-| filter | name eq "test-1" | Filters the results to the bucket named test-1 |
+| **Key** | **Value** | **Description** |
+| --- | --- | ---- |
+| select | `id,name` | Returns the bucket ID and name |
+| filter | `name eq "test-1"` | Filters the results to the bucket named test-1 |
 
 Ensure that :systemId is populated with the appropriate X10000 system ID.
 
