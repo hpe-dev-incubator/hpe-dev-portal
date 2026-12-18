@@ -1,0 +1,50 @@
+{
+  "skill": "contrast-master",
+  "scope": [
+    "src/components/ReusableHeroSection/index.js",
+    "src/templates/topic.styles.js",
+    "src/templates/campaign.js",
+    "src/pages/community/index.js",
+    "src/pages/contribute/index.js",
+    "src/pages/OSScontribute/index.js"
+  ],
+  "findings": [
+    {
+      "rule": "HERO-CONTRAST-001",
+      "wcag": "1.4.3 AA",
+      "severity": "serious",
+      "location": "src/components/ReusableHeroSection/index.js:171",
+      "summary": "The default gradient leaves normal-sized hero descriptions unreadable over bright image areas.",
+      "evidence": "At 320px, Training text measured 1.48:1; at 1280px, Blog text measured 3.42:1.",
+      "fix": "Keep the existing hue and increase the minimum gradient opacity."
+    },
+    {
+      "rule": "HERO-CONTRAST-002",
+      "wcag": "1.4.3 AA",
+      "severity": "serious",
+      "location": "src/pages/contribute/index.js:58",
+      "summary": "The custom transparent gradient exposes description text to bright background imagery.",
+      "evidence": "Contribute measured 1.16:1 at 320px and 1.47:1 at 1280px.",
+      "fix": "Increase the minimum opacity of the existing campaign and contribution gradients."
+    },
+    {
+      "rule": "HERO-CONTRAST-003",
+      "wcag": "1.4.3 AA",
+      "severity": "serious",
+      "location": "src/pages/community/index.js:39",
+      "summary": "The community gradient does not sufficiently darken the image behind the description.",
+      "evidence": "The description measured 3.74:1 at 320px and 4.15:1 at 1280px.",
+      "fix": "Increase the minimum opacity of the existing gradient without changing its hue."
+    },
+    {
+      "rule": "HERO-CONTRAST-004",
+      "wcag": "1.4.3 AA",
+      "severity": "moderate",
+      "confidence": "low",
+      "location": "src/templates/topic.styles.js:18",
+      "summary": "The topic gradient does not guarantee contrast for breadcrumb and link text over brighter image areas.",
+      "fix": "Increase the minimum opacity of the existing base gradient."
+    }
+  ],
+  "notes": ["Homepage video carousel excluded as requested."]
+}

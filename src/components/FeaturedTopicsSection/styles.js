@@ -16,6 +16,10 @@ export const SectionWrapper = styled.section`
     margin-top: 16px;
     gap: 24px;
   }
+
+  @media (max-width: 768px) {
+    padding: 0 32px;
+  }
 `;
 
 export const FeatureCard = styled.div`

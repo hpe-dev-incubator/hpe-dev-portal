@@ -1,11 +1,11 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { Box, Button, Heading, Text, Anchor, Grommet } from 'grommet';
-import { hpe } from 'grommet-theme-hpe';
 import { Previous } from 'grommet-icons';
 import { Link } from 'gatsby';
 import { SEO } from '../../../components';
 import { Layout } from '../../../components/hackshack';
+import { hpeTheme } from '../../../components/Layout/theme';
 
 const TableColumns = ({ Row1, Row2 }) => {
   return (
@@ -27,7 +27,7 @@ TableColumns.propTypes = {
 
 const ChallengeTC = () => {
   return (
-    <Grommet theme={hpe}>
+    <Grommet theme={hpeTheme}>
       <Layout background="/img/generic-background.svg">
         <SEO title="Hack Shack Challenge Terms" />
         <Box align="start" width="xlarge" direction="column">

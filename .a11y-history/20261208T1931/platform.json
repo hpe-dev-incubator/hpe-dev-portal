@@ -1,0 +1,15 @@
+{
+  "skill": "accessibility-lead",
+  "scope": ["src/components/PlatformHeroSectionGrommet/index.js"],
+  "findings": [
+    {
+      "rule": "HERO-PLATFORM-CONTRAST",
+      "wcag": "1.4.3 AA",
+      "severity": "serious",
+      "location": "src/components/PlatformHeroSectionGrommet/index.js:231",
+      "summary": "Platform hero description text lacks sufficient contrast against portions of the background image.",
+      "evidence": "Rendered background samples beneath the description ranged from 4.25:1 to 4.41:1 at 768px to 1920px and 4.31:1 at 320px.",
+      "fix": "Apply a light gradient in the existing background hue over the image, beneath the text."
+    }
+  ]
+}

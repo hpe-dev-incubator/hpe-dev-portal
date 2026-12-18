@@ -15,13 +15,26 @@ const HeroContainer = styled(Box)`
     sans-serif;
   padding: 96px max(160px, calc((100% - 1600px) / 2));
 
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      90deg,
+      rgba(247, 247, 247, 0.9),
+      rgba(247, 247, 247, 0.85)
+    );
+  }
+
   @media (max-width: 1024px) {
     padding: 48px 48px;
     gap: 24px;
   }
 
   @media (max-width: 768px) {
-    padding: 48px 24px;
+    padding: 48px 32px;
   }
 `;
 

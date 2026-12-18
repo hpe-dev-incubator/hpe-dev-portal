@@ -20,7 +20,7 @@ const ListingSection = styled.section`
   padding: 64px max(24px, 8.33%, calc((100% - 1600px) / 2)) 96px;
 
   @media (max-width: 768px) {
-    padding: 40px 24px 64px;
+    padding: 40px 32px 64px;
   }
 `;
 
