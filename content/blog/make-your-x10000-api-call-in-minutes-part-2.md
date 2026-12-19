@@ -126,7 +126,7 @@ Once imported, the Object Service API requests can reuse the existing OAuth 2.0 
 
 With the Object Service REST API configured, I'm ready to explore bucket creation, access policies, IAM user management, and performance monitoring.
 
-![Import object store API for X10000](/img/import-and-migrate-object-store-collection.png "Figure X. Setup of the postman collection for X10000 object store API")
+![Import object store API for X10000](/img/import-and-migrate-object-store-collection.png "Figure 1. Setup of the postman collection for X10000 object store API")
 
 **Figure 1.** Setup of the Postman collection for X10000 object storage API
 
@@ -156,7 +156,7 @@ Add the following variables:
 
 **IMPORTANT:** Verify that the `oldUrl` endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
 
-![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
+![key and values](/img/key-values-required-for-object-store.png "Figure 2. The key and values required to support GET tasks")
 
 **Figure 2.** Key and values required to support GET tasks REST API.
 
@@ -193,7 +193,7 @@ The offset and limit values are examples and can be adjusted as needed.
 
 This request allows you to retrieve task information and filter the results to identify operations associated with a particular Task ID.
 
-![Get task general](/img/general-get-tasks.png "Figure Y. The general task request")
+![Get task general](/img/general-get-tasks.png "Figure 3. The general task request")
 
 **Figure 3.** General Task Request
 
@@ -215,7 +215,7 @@ Postman will substitute the {{taskId}} environment variable when executing the r
 
 This API request retrieves information about the specified task, allowing you to determine its execution status.
 
-![Get task Id specific](/img/get-task-with-id.png "Figure Z. The specific task request")
+![Get task Id specific](/img/get-task-with-id.png "Figure 4. The specific task request")
 
 **Figure 4.** Specific Task Request
 
@@ -251,7 +251,7 @@ Where:
 
 The request body uses JSON to define the bucket's configuration, including compression, capacity quotas, object locking, versioning, and event notifications.
 
-Figure X illustrates the JSON request body used to create a bucket with the required settings. The following table summarizes the key configuration parameters and their purposes.
+Figure 10 illustrates the JSON request body used to create a bucket with the required settings. The following table summarizes the key configuration parameters and their purposes.
 
 | **Key**                   | **Value**                                | **Description**                                                                                          |
 | ------------------------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------- |
@@ -296,11 +296,11 @@ By including these parameters in the JSON request body for `POST`, administrator
 
 **Note:** The table describes the intended configuration options. Use the exact JSON property names, accepted values, and supported combinations from the X10000 API schema when constructing the request.
 
-![Create API ](/img/post-body-for-create-bucket-api.png "Figure X. Body for the POST API to generate a bucket")
+![Create API ](/img/post-body-for-create-bucket-api.png "Figure 5. Body for the POST API to generate a bucket")
 
 **Figure 5.** Body for the POST API to generate a bucket
 
-![Select X10K for bucket creation](/img/using-post-create-bucket-on-x10000.png "Figure X. Select the array where a bucket will be generated")
+![Select X10K for bucket creation](/img/using-post-create-bucket-on-x10000.png "Figure 6. Select the array where a bucket will be generated")
 
 **Figure 6.** Select the array where a bucket will be generated.
 
@@ -310,7 +310,7 @@ The bucket creation operation uses the POST method. When the request is accepted
 
 The response body includes a taskUrl referencing the Task ID, with an initial status of SUBMITTED.
 
-![Select X10K for bucket creation](/img/response-from-create-bucket.png "Figure X.  ")
+![Select X10K for bucket creation](/img/response-from-create-bucket.png "Figure 7. Response from create bucket API")
 
 **Figure 7.** Response from create bucket API
 
@@ -321,7 +321,7 @@ To verify whether bucket creation completed successfully:
 3. Execute the GET Task by ID REST API request configured earlier.
 4. Examine the task status to confirm that bucket creation completed successfully.
 
-![X10K tasks for bucket creation](/img/asynch-result-from-create-bucket-task-id.png "Figure X. Display the task result")
+![X10K tasks for bucket creation](/img/asynch-result-from-create-bucket-task-id.png "Figure 8. Display the task result")
 
 **Figure 8.** Display the final completion from tasks of create bucket REST API.
 
@@ -348,7 +348,7 @@ In Postman, execute the following request:
 
 Save this Bucket ID for subsequent REST API operations, such as managing bucket configurations and access policies.
 
-![Obtain the bucket ID ](/img/find-bucket-id-from-name-of-bucket.png "Figure X. Obtain the bucket ID based on the name of the bucket")
+![Obtain the bucket ID ](/img/find-bucket-id-from-name-of-bucket.png "Figure 9. Obtain the bucket ID based on the name of the bucket")
 
 **Figure 9.** Obtain the bucket Id from the a bucket name.
 
@@ -438,7 +438,7 @@ This simplifies policy configuration by avoiding the need to explicitly list sep
 
 **Important:** This resource interpretation is specific to the X10000 policy behavior described here. Standard AWS IAM policies distinguish bucket-level and object-level resource ARNs. Validate this X10000 behavior against the installed software version and supported API schema.
 
-![Body json for access policy](/img/create-access-policy-body-json.png "Figure X. Create body json for access policy")
+![Body json for access policy](/img/create-access-policy-body-json.png "Figure 10. Create body json for access policy")
 
 **Figure 10.** Body json used for access policy creation
 
@@ -456,7 +456,7 @@ Note: This example is intended to restrict bucket and object read operations to 
 
 The policy also includes s3:ListMultipartUploadParts, which is a multipart-upload inspection permission rather than a general object-read permission.
 
-![Body json for access policy](/img/response-for-access-policy-creation-202-accepted.png "Figure X. Create body json for access policy")
+![Body json for access policy](/img/response-for-access-policy-creation-202-accepted.png "Figure 11. The ID for X10000")
 
 **Figure 11.** The system Id for X10000 for access policy creation
 
