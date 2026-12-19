@@ -149,10 +149,10 @@ In Postman, open the DSCC API environment associated with the GreenLake API for 
 
 Add the following variables:
 
-| **Variables** | **Value**                            | **Description**                                                   |
-| ------------- | ------------------------------------ | ----------------------------------------------------------------- |
-| `oldUrl`      | `https://us1.data.greenlake.hpe.com` | Base URL for the task management REST API                         |
-| `taskId`      | Leave empty initially                | Stores the Task ID returned by an asynchronous REST API operation |
+| **Variables**  | **Value**                            | **Description**                                                   |
+| -------------- | ------------------------------------ | ----------------------------------------------------------------- |
+| `oldUrl`       | `https://us1.data.greenlake.hpe.com` | Base URL for the task management REST API                         |
+| `taskId`       | Leave empty initially                | Stores the Task ID returned by an asynchronous REST API operation |
 
 **IMPORTANT:** Verify that the `oldUrl` endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
 
