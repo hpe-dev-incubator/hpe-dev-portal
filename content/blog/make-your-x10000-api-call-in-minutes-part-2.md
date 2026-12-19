@@ -454,4 +454,8 @@ This capability is particularly useful for Managed Service Providers (MSPs) mana
 
 ![Body json for access policy](/img/create-user-for-x10k-object-store.png "Figure X. Create body json for access policy")
 
-The response from this REST API in the json body is the secretKey that is associated with this particular user where it can then be stored using the secret vaulting of the choice.
+After creating an S3 IAM user, the REST API returns its associated secretKey in the JSON response body. This enables automated provisioning workflows to capture the credential and securely transfer it to a secrets management platform for use by authorized applications.
+
+#### CASE 4: Retrieve performance metrics for X10000
+
+![Body json for access policy](/img/bucket-performance-history.png "Figure X. Create body json for access policy")
