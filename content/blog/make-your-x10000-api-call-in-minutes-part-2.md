@@ -118,7 +118,7 @@ To explore the HPE Alletra Storage MP X10000 Object Service REST API using Postm
 
 Follow these steps:
 
-1. **Download the API specification**: Navigate to the [API spec for object storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public) and download the OpenAPI specification in JSON format.
+1. **Download the API specification**: Navigate to the [API spec for object storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public/openapi/object-storage-latest/v1/object-storage-api) and download the OpenAPI specification in JSON format.
 2. **Import the API into Postman**: Open Postman, select Import, and load the downloaded JSON file. Postman will generate a collection containing the available Object Service REST API operations.
 3. **Move the Object Service API folder**: In the COLLECTIONS panel, locate the newly imported collection. Expand it, then left-click and drag the Object Service folder into the existing GreenLake API for Data Services collection configured in Part 1 as shown in **Figure 1**.
 
