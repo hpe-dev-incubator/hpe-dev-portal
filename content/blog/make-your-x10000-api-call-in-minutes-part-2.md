@@ -158,6 +158,8 @@ Add the following variables:
 
 ![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
 
+**Figure 2.** Key and values required to support GET tasks REST API.
+
 #### Step 2: Create the Common API Folder
 
 The `taskId` variable will be populated with the Task ID returned by subsequent REST API operations.
