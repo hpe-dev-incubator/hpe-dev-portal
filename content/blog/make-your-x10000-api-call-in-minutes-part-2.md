@@ -195,7 +195,7 @@ This request allows you to retrieve task information and filter the results to i
 
 ![Get task general](/img/general-get-tasks.png "Figure Y. The general task request")
 
-** Figure 3.** General Task Request
+**Figure 3.** General Task Request
 
 #### Step 4: Configure the Task Query by ID
 
@@ -217,7 +217,7 @@ This API request retrieves information about the specified task, allowing you to
 
 ![Get task Id specific](/img/get-task-with-id.png "Figure Z. The specific task request")
 
-** Figure 4.** Specific Task Request
+**Figure 4.** Specific Task Request
 
 ### Step 5: Monitor Asynchronous REST API Operations
 
@@ -298,7 +298,11 @@ By including these parameters in the JSON request body for `POST`, administrator
 
 ![Create API ](/img/post-body-for-create-bucket-api.png "Figure X. Body for the POST API to generate a bucket")
 
+**Figure 5.** Body for the POST API to generate a bucket
+
 ![Select X10K for bucket creation](/img/using-post-create-bucket-on-x10000.png "Figure X. Select the array where a bucket will be generated")
+
+**Figure 6.** Select the array where a bucket will be generated.
 
 #### Step 1: Verify Bucket Creation
 
