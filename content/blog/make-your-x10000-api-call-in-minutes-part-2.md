@@ -312,6 +312,8 @@ The response body includes a taskUrl referencing the Task ID, with an initial st
 
 ![Select X10K for bucket creation](/img/response-from-create-bucket.png "Figure X.  ")
 
+**Figure 7.** Response from create bucket API
+
 To verify whether bucket creation completed successfully:
 
 1. Retrieve the Task ID from the POST response.
@@ -319,7 +321,9 @@ To verify whether bucket creation completed successfully:
 3. Execute the GET Task by ID REST API request configured earlier.
 4. Examine the task status to confirm that bucket creation completed successfully.
 
-![Select X10K for bucket creation](/img/asynch-result-from-create-bucket-task-id.png "Figure X. Select the array where a bucket will be generated")
+![X10K tasks for bucket creation](/img/asynch-result-from-create-bucket-task-id.png "Figure X. Display the task result")
+
+**Figure 8.** Display the final completion from tasks of create bucket REST API.
 
 #### Step 2: Retrieve the Newly Created Bucket ID
 
@@ -345,6 +349,8 @@ In Postman, execute the following request:
 Save this Bucket ID for subsequent REST API operations, such as managing bucket configurations and access policies.
 
 ![Obtain the bucket ID ](/img/find-bucket-id-from-name-of-bucket.png "Figure X. Obtain the bucket ID based on the name of the bucket")
+
+**Figure 9.** Obtain the bucket Id from the a bucket name.
 
 ### CASE 2: Create access policy for X10000 buckets
 
@@ -434,6 +440,8 @@ This simplifies policy configuration by avoiding the need to explicitly list sep
 
 ![Body json for access policy](/img/create-access-policy-body-json.png "Figure X. Create body json for access policy")
 
+**Figure 10.** Create S3 acess poiicy.
+
 #### Understanding the Resulting Permissions
 
 With this policy assigned, the user receives the following permissions:
@@ -449,6 +457,7 @@ Note: This example is intended to restrict bucket and object read operations to 
 The policy also includes s3:ListMultipartUploadParts, which is a multipart-upload inspection permission rather than a general object-read permission.
 
 ![Body json for access policy](/img/response-for-access-policy-creation-202-accepted.png "Figure X. Create body json for access policy")
+**Figure 11.** 
 
 Once created, this access policy can be associated with the appropriate IAM user or group to control access to X10000 S3 resources. The response indicated that this access policy creation was accepted, please use the GET tasks for given {{TaskId}}.
 
