@@ -136,7 +136,7 @@ Required Permissions for object service is documented in developer.greenlake.hpe
 
 Some HPE GreenLake REST API operations, such as POST, PUT, PATCH, and DELETE, will execute asynchronously. Instead of waiting for the operation to complete, the API returns a Task ID, which can be used to track the operation's progress and determine whether it completed successfully.
 
-To monitor these operations, we'll configure two additional REST API requests in Postman:
+To monitor these operations, I'll configure two additional REST API requests in Postman:
 
 1. **`GET /api/v1/tasks`**: Retrieve a list of tasks and filter the results using a specific Task ID.
 2. **`GET /api/v1/tasks/:id`**: Retrieve the execution status and details of a specific task.
