@@ -472,7 +472,7 @@ Using the POST REST API operation, administrators can automate the creation of m
 
 This capability is particularly useful for Managed Service Providers (MSPs) managing multiple tenants, applications, or customers, where each requires separate S3 credentials and controlled access to specific storage resources.
 
-![Body json for access policy](/img/create-user-for-x10k-object-store.png "Figure X. Create body json for access policy")
+![Body json for access policy](/img/create-user-for-x10k-object-store.png "Figure 12. Create S3 user")
 
 **Figure 12.** Creating S3 IAM user and obtaining the secret Key
 
