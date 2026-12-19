@@ -104,12 +104,12 @@ The goal is to keep the same practical approach: use Postman to explore, execute
 
 In the first two articles of this blog series, we explored how GreenLake REST APIs simplify the management of HPE Alletra Storage MP X10000.
 
-* Part 1: Authentication and Your First API Calls demonstrated how to configure Postman, authenticate with HPE GreenLake, and execute REST API requests.
-* Part 2: Object Storage Management focused on creating S3 buckets, configuring access policies, creating IAM users, and monitoring asynchronous operations.
+* [Part 1](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/): Authentication and Your First API Calls demonstrated how to configure Postman, authenticate with HPE GreenLake, and execute REST API requests.
+* [Part 2](https://deploy-preview-3453--hpe-dev-portal.netlify.app/blog/make-your-x10000-api-call-in-minutes-part-2/): Object Storage Management focused on creating S3 buckets, configuring access policies, creating IAM users, and monitoring asynchronous operations.
 
-In this third of three blog post series , we'll explore the GreenLake File Storage REST API to manage NFS file shares on X10000.
+In this third of three blog post series , we'll explore the GreenLake File Storage REST API to manage NFS file shares on X10000. As of this writing, X10000 supports NFSv4.1 for file storage access. For additional information about supported protocols and file storage capabilities, refer to [HPE support website](https://support.hpe.com/km/document/sd00003450en_us/page/GUID-1C7C1664-808D-4F3C-B681-70A31D583589.html).
 
-File storage provisioning is an important part of deploying enterprise applications, particularly for environments requiring shared access to data across multiple servers. 
+File storage provisioning is an important part of deploying enterprise applications, particularly for environments requiring shared access to data across multiple client servers. 
 
 Automating these operations allows administrators and Managed Service Providers (MSPs) to provision file storage consistently across their X10000 systems.
 
@@ -130,7 +130,7 @@ I'll reuse the Postman environment and authentication configuration established 
 
 #### Step 1: Download the File Storage REST API Specification
 
-1. Navigate to the HPE GreenLake File Storage REST API documentation.
+1. Navigate to the HPE GreenLake [File Storage REST API documentation](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api).
 2. Download the OpenAPI specification in JSON format.
 3. Save the JSON file locally.
    The specification defines the available File Storage REST API operations, including their endpoints, request parameters, and response structures.
@@ -168,9 +168,8 @@ In Postman find this API by browsing from file-storage folder -> v1alpha1 -> dev
 | **Parameter** | **Example value** | **Description** |
 | --- | --- | --- |
 | `systemId` | Your `X10000 Serial Number` | Identifies the storage system |
-| `filter` | `100` | Maximum number of records returned |
-| `offset` | `0` | Starting position |
-| `select` | `id,path,state,protocol` | Selects the response fields |
+| `select` | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display |
+| `sort` | `path asc` | sort the response based on field path in ascending order |
 
 Click `Send` to execute the request.
 
