@@ -462,6 +462,49 @@ Creating and managing S3 buckets is only part of operating an object storage env
 
 HPE GreenLake REST APIs provide access to historical bucket performance metrics, enabling administrators to retrieve this information programmatically without navigating through the graphical management interface.
 
-In this final example, we'll use Postman to retrieve historical performance information for an S3 bucket on HPE Alletra Storage MP X10000.
+In this final example, we'll use Postman to retrieve historical performance information for 
+an S3 bucket on HPE Alletra Storage MP X10000.
+
+As shown in the figure Y, the Object Storage API includes a GET performance-history request that retrieves historical performance metrics for a selected S3 bucket.
+
+Follow these steps:
+1. In Postman, expand the object-storage collection and navigate to v1 → devtype7-storage-systems → {systemId} → buckets → {bucketId} → performance-history.
+2. Select the GET request to retrieve bucket performance history.
+3. Under Path Variables, specify the following values:
+   * systemId: Use the previously configured {{X10KId}} environment variable.
+   * bucketId: Use the previously configured {{BucketId}} environment variable.
+4. Under Params, configure the performance history query:
+   * range: Specify the start and end times for the historical data.
+   * time-interval-min: Enter 60 to retrieve performance measurements at hourly intervals.
+5. Click Send to execute the API request.
+
+A successful request returns HTTP 200 OK, with performance information presented in JSON format.
 
 ![Body json for access policy](/img/bucket-performance-history.png "Figure X. Create body json for access policy")
+
+The JSON response includes three categories of historical performance metrics:
+1. S3 Requests (s3Requests): Provides information about S3 operations, including PUT, GET, LIST, DELETE, HEAD, and multipart uploads. These metrics help administrators understand how applications access and interact with stored objects.
+2. Service Time (serviceTime): Provides service-time measurements for S3 operations, helping administrators examine request processing behavior and investigate changes in workload performance.
+3. Bandwidth (bandwidth): Reports read and write bandwidth, providing visibility into data transfer activity during the selected period.
+
+Each metric includes timestamps that allow administrators to examine how storage activity changes over time.
+
+By accessing these metrics programmatically, administrators can integrate object storage performance information into external monitoring systems, build custom dashboards, and automate performance reporting across multiple X10000 systems.
+
+## Conclusion
+
+Throughout this second of three-part blog series, we've demonstrated how Postman simplifies working with HPE GreenLake REST APIs without requiring extensive programming experience.
+
+In Part 1, we established authentication using OAuth 2.0 client credentials, configured Postman environments, and imported API specifications to prepare our API collection.
+
+In Part 2, we extended those capabilities to explore HPE Alletra Storage MP X10000 Object Storage APIs, demonstrating how to:
+
+* Create and configure S3 buckets with storage protection settings.
+* Manage bucket access policies to control access to stored objects.
+* Create and manage S3 IAM users for application access.
+* Retrieve historical bucket performance metrics to monitor storage activity and investigate performance trends.
+
+These examples demonstrate how HPE GreenLake APIs provide a consistent, programmatic interface for managing object storage resources.
+For managed service providers operating multiple X10000 systems, these capabilities can help automate repetitive administrative tasks, improve operational consistency, and integrate storage management into existing automation and monitoring workflows.
+And we've only scratched the surface of what HPE GreenLake REST APIs can do.
+In future articles, we'll explore additional APIs for monitoring storage capacity, managing storage resources, and extending automation across HPE infrastructure services.
