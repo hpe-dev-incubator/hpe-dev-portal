@@ -503,7 +503,7 @@ Follow these steps:
      * Friday, December 18, 2026 at 10:42:00 PM
 
    * `time-interval-min:` Enter 60 to retrieve performance measurements at hourly intervals.
-5. Click Send to execute the API request.
+5. Click `Send` to execute the API request.
 
 A successful request returns HTTP 200 OK, with performance information presented in JSON format.
 
