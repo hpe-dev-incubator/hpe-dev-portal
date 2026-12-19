@@ -1,0 +1,50 @@
+---
+title: Make your first X10000 GreenLake API Call in minutes with Postman Part 3
+date: 2026-12-28T09:19:00.000Z
+author: Ron Dharma
+authorimage: /img/rondbust.jpg
+thumbnailimage: /img/x10000-functions.png
+disable: false
+---
+## Part 3: Managing HPE Alletra Storage MP X10000 File Storage with Postman and HPE GreenLake REST APIs
+This third article builds on the authentication and API discovery workflow introduced in [Part 1](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/) and the object storage management examples in [Part 2](https://deploy-preview-3453--hpe-dev-portal.netlify.app/blog/make-your-x10000-api-call-in-minutes-part-2/).
+
+This time, we'll focus on automating file storage management, including creating and managing NFS file shares through the HPE GreenLake File Storage REST API.
+The goal is to keep the same practical approach: use Postman to explore, execute, and validate REST API operations without writing automation code.
+
+Part 3: Creating and Managing X10000 File Shares Using REST APIs
+Introduction
+In the first two articles of this blog series, we explored how HPE GreenLake REST APIs simplify the management of HPE Alletra Storage MP X10000.
+	• Part 1: Authentication and Your First API Calls demonstrated how to configure Postman, authenticate with HPE GreenLake, and execute REST API requests.
+	• Part 2: Object Storage Management focused on creating S3 buckets, configuring access policies, creating IAM users, and monitoring asynchronous operations.
+In this third article, we'll explore the HPE GreenLake File Storage REST API to manage NFS file shares on X10000.
+File storage provisioning is an important part of deploying enterprise applications, particularly for environments requiring shared access to data across multiple servers. Automating these operations allows administrators and Managed Service Providers (MSPs) to provision file storage consistently across their X10000 systems.
+Using Postman, we'll demonstrate how to:
+	1. Import the File Storage REST API into the existing Postman collection.
+	2. Discover existing file shares and their configurations.
+	3. Create NFS file shares with client access restrictions.
+	4. Monitor asynchronous operations to verify successful provisioning.
+	5. Retrieve and modify file share configurations using REST APIs.
+	6. Delete file shares when they are no longer required.
+These examples provide a practical foundation for automating X10000 file storage provisioning and management.
+
+Deploying the File Storage REST API in Postman
+We'll reuse the Postman environment and authentication configuration established in Part 1.
+Step 1: Download the File Storage REST API Specification
+	1. Navigate to the HPE GreenLake File Storage REST API documentation.
+	2. Download the OpenAPI specification in JSON format.
+	3. Save the JSON file locally.
+The specification defines the available File Storage REST API operations, including their endpoints, request parameters, and response structures.
+Step 2: Import the API into Postman
+	1. Open Postman.
+	2. Select Import in the Collections workspace.
+	3. Select the downloaded File Storage API JSON file.
+	4. Complete the import to generate a collection containing the available REST API operations.
+Step 3: Move the File Storage API Folder
+In the COLLECTIONS panel:
+	1. Locate the newly imported File Storage API collection.
+	2. Expand the collection to display its folders.
+	3. Left-click and drag the File Storage folder into the existing GreenLake API for Data Services collection configured in Part 1.
+	4. Verify that the imported requests inherit the OAuth 2.0 authentication settings from the parent collection.
+Note: The published v1alpha1 File Storage API specification lists service endpoints under us1.data.cloud.hpe.com, eu1.data.cloud.hpe.com, and jp1.data.cloud.hpe.com. Ensure the imported requests use the appropriate endpoint for your environment rather than assuming the Object Storage API base URL applies. [developer....ke.hpe.com]
+
