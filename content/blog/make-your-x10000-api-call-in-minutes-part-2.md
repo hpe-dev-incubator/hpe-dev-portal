@@ -106,8 +106,6 @@ We'll demonstrate how to:
 
 By using the Postman environment configured in Part 1 of this blog series, we can explore and validate these operations without writing code, providing a practical foundation for future automation.
 
-## Updated Reference for the Deployment Section
-
 Before proceeding, complete the Postman configuration described in Part 1.
 
 We'll reuse the existing GreenLake API for Data Services collection, authentication settings, and environment variables to explore the Object Storage REST API.
