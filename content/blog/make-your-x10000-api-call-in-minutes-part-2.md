@@ -343,8 +343,8 @@ In Postman, execute the following request:
 | filter  | `name eq "rrd-bucket-1"` | Filters the results to the bucket named rrd-bucket-1 |
 
 2. Ensure that `:systemId` is populated with the appropriate X10000 system ID.
-3. Click \`Send\` to execute the request.
-4. The response body will contain the matching bucket information, including its \`Bucket ID\`.
+3. Click `Send` to execute the request.
+4. The response body will contain the matching bucket information, including its `Bucket ID`.
 
 Save this Bucket ID for subsequent REST API operations, such as managing bucket configurations and access policies.
 
