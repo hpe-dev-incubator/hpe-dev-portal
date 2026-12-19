@@ -487,7 +487,7 @@ GreenLake REST APIs provide access to historical bucket performance metrics, ena
 In this final example, I'll use Postman to retrieve historical performance information for 
 an S3 bucket on HPE Alletra Storage MP X10000.
 
-As shown in the figure 13, the Object Storage API includes a GET performance-history request that retrieves historical performance metrics for a selected S3 bucket.
+As shown in the Figure 13, the Object Storage API includes a GET performance-history request that retrieves historical performance metrics for a selected S3 bucket.
 
 Follow these steps:
 1. In Postman, expand the object-storage collection and navigate to v1 → devtype7-storage-systems → {systemId} → buckets → {bucketId} → performance-history.
