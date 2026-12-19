@@ -440,7 +440,7 @@ This simplifies policy configuration by avoiding the need to explicitly list sep
 
 ![Body json for access policy](/img/create-access-policy-body-json.png "Figure X. Create body json for access policy")
 
-**Figure 10.** Create S3 acess poiicy.
+**Figure 10.** Body json used for access policy creation
 
 #### Understanding the Resulting Permissions
 
@@ -457,7 +457,8 @@ Note: This example is intended to restrict bucket and object read operations to 
 The policy also includes s3:ListMultipartUploadParts, which is a multipart-upload inspection permission rather than a general object-read permission.
 
 ![Body json for access policy](/img/response-for-access-policy-creation-202-accepted.png "Figure X. Create body json for access policy")
-**Figure 11.** 
+
+**Figure 11.** The system Id for X10000 for access policy creation
 
 Once created, this access policy can be associated with the appropriate IAM user or group to control access to X10000 S3 resources. The response indicated that this access policy creation was accepted, please use the GET tasks for given {{TaskId}}.
 
@@ -472,6 +473,8 @@ Using the POST REST API operation, administrators can automate the creation of m
 This capability is particularly useful for Managed Service Providers (MSPs) managing multiple tenants, applications, or customers, where each requires separate S3 credentials and controlled access to specific storage resources.
 
 ![Body json for access policy](/img/create-user-for-x10k-object-store.png "Figure X. Create body json for access policy")
+
+**Figure 12.** Creating S3 IAM user and obtaining the secret Key
 
 After creating an S3 IAM user, the REST API returns its associated secretKey in the JSON response body. This enables automated provisioning workflows to capture the credential and securely transfer it to a secrets management platform for use by authorized applications.
 
