@@ -93,7 +93,7 @@ figcaption {
 
 ## Part 2: REST API calls for HPE Alletra Storage MP X10000 Object Service
 
-In [Make your first X10000 GreenLake API Call in minutes with Postman Part 1 | HPE Developer Portal ](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/) we demonstrated how to configure Postman, authenticate with HPE GreenLake using OAuth 2.0, import REST API specifications, and execute API requests to discover HPE Alletra Storage MP X10000 systems.
+In [Make your first X10000 GreenLake API Call in minutes with Postman Part 1 | HPE Developer Portal ](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/) I demonstrated how to configure Postman, authenticate with HPE GreenLake using OAuth 2.0, import REST API specifications, and execute API requests to discover HPE Alletra Storage MP X10000 systems.
 
 Building on that foundation, this second article focuses on the HPE GreenLake Object Storage REST API, which enables programmatic management of X10000 object storage resources.
 
@@ -104,7 +104,7 @@ We'll demonstrate how to:
 * Create IAM users for accessing X10000 S3 buckets.
 * Retrieve performance metrics for monitoring X10000 object storage.
 
-By using the Postman environment configured in Part 1, we can explore and validate these operations without writing code, providing a practical foundation for future automation.
+By using the Postman environment configured in Part 1 of this blog series, we can explore and validate these operations without writing code, providing a practical foundation for future automation.
 
 ## Updated Reference for the Deployment Section
 
@@ -122,13 +122,15 @@ Follow these steps:
 
 1. **Download the API specification**: Navigate to the [API spec for object storage API](https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public) and download the OpenAPI specification in JSON format.
 2. **Import the API into Postman**: Open Postman, select Import, and load the downloaded JSON file. Postman will generate a collection containing the available Object Service REST API operations.
-3. **Move the Object Service API folder**: In the COLLECTIONS panel, locate the newly imported collection. Expand it, then left-click and drag the Object Service folder into the existing GreenLake API for Data Services collection configured in Part 1.
+3. **Move the Object Service API folder**: In the COLLECTIONS panel, locate the newly imported collection. Expand it, then left-click and drag the Object Service folder into the existing GreenLake API for Data Services collection configured in Part 1 as shown in **Figure 1**.
 
 Once imported, the Object Service API requests can reuse the existing OAuth 2.0 authentication configuration and environment variables, provided their authorization settings are configured to inherit from the parent collection.
 
 With the Object Service REST API configured, we're ready to explore bucket creation, access policies, IAM user management, and performance monitoring.
 
 ![Import object store API for X10000](/img/import-and-migrate-object-store-collection.png "Figure X. Setup of the postman collection for X10000 object store API")
+
+**Figure 1.** Setup of the Postman collection for X10000 object storage API
 
 Required Permissions for object service is documented in developer.greenlake.hpe.com: <https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions>
 
@@ -145,7 +147,7 @@ To monitor these operations, we'll configure two additional REST API requests in
 
 #### Step 1: Configure Additional Environment Variables
 
-In Postman, open the DSCC API environment associated with the HPE GreenLake API for Data Services collection.
+In Postman, open the DSCC API environment associated with the GreenLake API for Data Services collection.
 
 Add the following variables:
 
@@ -154,7 +156,7 @@ Add the following variables:
 | `oldUrl`      | `https://us1.data.greenlake.hpe.com` | Base URL for the task management REST API                         |
 | `taskId`      | Leave empty initially                | Stores the Task ID returned by an asynchronous REST API operation |
 
-**IMPORTANT:** Verify that the oldUrl endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
+**IMPORTANT:** Verify that the `oldUrl` endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
 
 ![key and values](/img/key-values-required-for-object-store.png "Figure X. The key and values required to support GET tasks")
 
