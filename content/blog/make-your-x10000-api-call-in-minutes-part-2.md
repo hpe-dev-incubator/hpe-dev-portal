@@ -460,7 +460,7 @@ After creating an S3 IAM user, the REST API returns its associated secretKey in 
 
 Creating and managing S3 buckets is only part of operating an object storage environment. Administrators also need visibility into how applications interact with their buckets, how frequently objects are accessed, and how much data is transferred.
 
-HPE GreenLake REST APIs provide access to historical bucket performance metrics, enabling administrators to retrieve this information programmatically without navigating through the graphical management interface.
+GreenLake REST APIs provide access to historical bucket performance metrics, enabling administrators to retrieve this information programmatically without navigating through the graphical management interface.
 
 In this final example, we'll use Postman to retrieve historical performance information for 
 an S3 bucket on HPE Alletra Storage MP X10000.
@@ -470,15 +470,17 @@ As shown in the figure Y, the Object Storage API includes a GET performance-hist
 Follow these steps:
 1. In Postman, expand the object-storage collection and navigate to v1 → devtype7-storage-systems → {systemId} → buckets → {bucketId} → performance-history.
 2. Select the GET request to retrieve bucket performance history.
-3. Using the epoch time converter, determine the range of the window of time that you will need to analyze. This example time windows:
-   * Friday, December 18, 2026 at 9:42:00 PM
-   * Friday, December 18, 2026 at 10:42:00 PM
 3. Under Path Variables, specify the following values:
-   * systemId: Use the previously configured {{X10KId}} environment variable.
-   * bucketId: Use the previously configured {{BucketId}} environment variable.
+   * `systemId`: Use the previously configured `{{X10KId}}` environment variable.
+   * `bucketId`: Use the previously configured `{{BucketId}}` environment variable.
 4. Under Params, configure the performance history query:
-   * range: Specify the start and end times for the historical data.
-   * time-interval-min: Enter 60 to retrieve performance measurements at hourly intervals.
+   * `range:` Specify the start and end times for the historical data.
+   
+     Using the epoch time converter, determine the range of the window of time that you will need to analyze. This example use time windows between:
+     * Friday, December 18, 2026 at 9:42:00 PM
+     * Friday, December 18, 2026 at 10:42:00 PM
+
+   * `time-interval-min:` Enter 60 to retrieve performance measurements at hourly intervals.
 5. Click Send to execute the API request.
 
 A successful request returns HTTP 200 OK, with performance information presented in JSON format.
