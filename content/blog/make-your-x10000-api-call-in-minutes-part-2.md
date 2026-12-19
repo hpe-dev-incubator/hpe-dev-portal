@@ -93,7 +93,7 @@ figcaption {
 
 ## Part 2: REST API calls for HPE Alletra Storage MP X10000 Object Service
 
-In [Make your first X10000 GreenLake API Call in minutes with Postman Part 1 | HPE Developer Portal ](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/) I demonstrated how to configure Postman, authenticate with HPE GreenLake using OAuth 2.0, import REST API specifications, and execute API requests to discover HPE Alletra Storage MP X10000 systems.
+In [Make your first X10000 GreenLake API Call in minutes with Postman Part 1 | HPE Developer Portal ](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/), I demonstrated how to configure Postman, authenticate with HPE GreenLake using OAuth 2.0, import REST API specifications, and execute API requests to discover HPE Alletra Storage MP X10000 systems.
 
 Building on that foundation, this second article focuses on the HPE GreenLake Object Storage REST API, which enables programmatic management of X10000 object storage resources.
 
