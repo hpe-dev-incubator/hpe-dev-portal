@@ -458,4 +458,10 @@ After creating an S3 IAM user, the REST API returns its associated secretKey in 
 
 #### CASE 4: Retrieve performance metrics for X10000
 
+Creating and managing S3 buckets is only part of operating an object storage environment. Administrators also need visibility into how applications interact with their buckets, how frequently objects are accessed, and how much data is transferred.
+
+HPE GreenLake REST APIs provide access to historical bucket performance metrics, enabling administrators to retrieve this information programmatically without navigating through the graphical management interface.
+
+In this final example, we'll use Postman to retrieve historical performance information for an S3 bucket on HPE Alletra Storage MP X10000.
+
 ![Body json for access policy](/img/bucket-performance-history.png "Figure X. Create body json for access policy")
