@@ -495,16 +495,19 @@ By accessing these metrics programmatically, administrators can integrate object
 
 Throughout this second of three-part blog series, we've demonstrated how Postman simplifies working with HPE GreenLake REST APIs without requiring extensive programming experience.
 
-In Part 1, we established authentication using OAuth 2.0 client credentials, configured Postman environments, and imported API specifications to prepare our API collection.
+In **Part 1**, we established authentication using OAuth 2.0 client credentials, configured Postman environments, and imported API specifications to prepare our API collection.
 
-In Part 2, we extended those capabilities to explore HPE Alletra Storage MP X10000 Object Storage APIs, demonstrating how to:
+In **Part 2**, we extended those capabilities to explore HPE Alletra Storage MP X10000 Object Storage APIs, demonstrating how to:
 
 * Create and configure S3 buckets with storage protection settings.
 * Manage bucket access policies to control access to stored objects.
 * Create and manage S3 IAM users for application access.
 * Retrieve historical bucket performance metrics to monitor storage activity and investigate performance trends.
 
-These examples demonstrate how HPE GreenLake APIs provide a consistent, programmatic interface for managing object storage resources.
+These examples demonstrate how HPE GreenLake APIs provide a consistent, programmatic 
+interface for managing object storage resources.
+
 For managed service providers operating multiple X10000 systems, these capabilities can help automate repetitive administrative tasks, improve operational consistency, and integrate storage management into existing automation and monitoring workflows.
 And we've only scratched the surface of what HPE GreenLake REST APIs can do.
+
 In future articles, we'll explore additional APIs for monitoring storage capacity, managing storage resources, and extending automation across HPE infrastructure services.
