@@ -512,9 +512,9 @@ A successful request returns HTTP 200 OK, with performance information presented
 **Figure 13.** Historical performance metrics for S3 API
 
 The JSON response includes three categories of historical performance metrics:
-1. **S3 Requests (s3Requests)**: Provides information about S3 operations, including PUT, GET, LIST, DELETE, HEAD, and multipart uploads. These metrics help administrators understand how applications access and interact with stored objects.
-2. **Service Time (serviceTime)**: Provides service-time measurements for S3 operations, helping administrators examine request processing behavior and investigate changes in workload performance.
-3. **Bandwidth (bandwidth)**: Reports read and write bandwidth, providing visibility into data transfer activity during the selected period.
+1. `**S3 Requests (s3Requests)**`: Provides information about S3 operations, including PUT, GET, LIST, DELETE, HEAD, and multipart uploads. These metrics help administrators understand how applications access and interact with stored objects.
+2. `**Service Time (serviceTime)**`: Provides service-time measurements for S3 operations, helping administrators examine request processing behavior and investigate changes in workload performance.
+3. `**Bandwidth (bandwidth)**`: Reports read and write bandwidth, providing visibility into data transfer activity during the selected period.
 
 Each metric includes timestamps that allow administrators to examine how storage activity changes over time.
 
