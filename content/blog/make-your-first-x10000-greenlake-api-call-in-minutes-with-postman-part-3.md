@@ -154,3 +154,34 @@ In the COLLECTIONS panel:
 **Note:** The published v1alpha1 File Storage API specification lists service endpoints under us1.data.cloud.hpe.com, eu1.data.cloud.hpe.com, and jp1.data.cloud.hpe.com. Ensure the imported requests use the appropriate endpoint for your environment rather than assuming the Object Storage API base URL applies. \[developer....ke.hpe.com]
 
 ![move file storage up](/img/move-and-drop-file-storage-under-current-collections.png "Figure 1. Import the file storage REST API json to the current Collections")
+
+### CASE 1: Discover Existing File Shares
+
+Before creating new file shares, let's explore the existing file storage resources configured on X10000. The File Storage REST API provides a GET operation to retrieve the available file shares.
+
+**Method: `GET`**
+
+**Request** **`URL: {{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares`**
+
+In Postman find this API by browsing from file-storage folder -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares. Highlight it by left clicking in order to configure the following parameters:
+
+| **Parameter** | **Example value** | **Description** |
+| --- | --- | --- |
+| `systemId` | Your `X10000 Serial Number` | Identifies the storage system |
+| `filter` | `100` | Maximum number of records returned |
+| `offset` | `0` | Starting position |
+| `select` | `id,path,state,protocol` | Selects the response fields |
+
+Click `Send` to execute the request.
+
+The response includes information about existing file shares, such as:
+* File share ID
+* Share path
+* Access protocol
+* Share state
+* Associated filesystem
+* Client access configuration
+
+The API supports filtering, sorting, and pagination to help administrators locate specific file shares. [developer....ke.hpe.com]
+Figure X: Discovering existing X10000 file shares using the GET REST API.
+
