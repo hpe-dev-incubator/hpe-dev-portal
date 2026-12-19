@@ -121,7 +121,9 @@ Using Postman, we'll demonstrate how to:
 These examples provide a practical foundation for automating X10000 file storage provisioning and management.
 
 ### Deploying the File Storage REST API in Postman
-We'll reuse the Postman environment and authentication configuration established in Part 1.
+
+We'll reuse the Postman environment and authentication configuration established in [Part 1](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/).
+
 Step 1: Download the File Storage REST API Specification
 	1. Navigate to the HPE GreenLake File Storage REST API documentation.
 	2. Download the OpenAPI specification in JSON format.
