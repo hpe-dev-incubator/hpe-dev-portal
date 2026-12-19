@@ -195,6 +195,8 @@ This request allows you to retrieve task information and filter the results to i
 
 ![Get task general](/img/general-get-tasks.png "Figure Y. The general task request")
 
+** Figure 3.** General Task Request
+
 #### Step 4: Configure the Task Query by ID
 
 Under the {Id} folder, create another HTTP request.
@@ -214,6 +216,8 @@ Postman will substitute the {{taskId}} environment variable when executing the r
 This API request retrieves information about the specified task, allowing you to determine its execution status.
 
 ![Get task Id specific](/img/get-task-with-id.png "Figure Z. The specific task request")
+
+** Figure 4.** Specific Task Request
 
 ### Step 5: Monitor Asynchronous REST API Operations
 
