@@ -97,24 +97,24 @@ In [Make your first X10000 GreenLake API Call in minutes with Postman Part 1 | H
 
 Building on that foundation, this second article focuses on the HPE GreenLake Object Storage REST API, which enables programmatic management of X10000 object storage resources.
 
-We'll demonstrate how to:
+I'll demonstrate how to:
 
 * Create S3 buckets with data protection features.
 * Configure access policies to control access to object storage resources.
 * Create IAM users for accessing X10000 S3 buckets.
 * Retrieve performance metrics for monitoring X10000 object storage.
 
-By using the Postman environment configured in Part 1 of this blog series, we can explore and validate these operations without writing code, providing a practical foundation for future automation.
+By using the Postman environment configured in Part 1 of this blog series, I can explore and validate these operations without writing code, providing a practical foundation for future automation.
 
 Before proceeding, complete the Postman configuration described in Part 1.
 
-We'll reuse the existing GreenLake API for Data Services collection, authentication settings, and environment variables to explore the Object Storage REST API.
+I'll reuse the existing GreenLake API for Data Services collection, authentication settings, and environment variables to explore the Object Storage REST API.
 
 This avoids repeating the authentication setup and allows us to focus on practical X10000 object storage operations.
 
 ### Deploying Object service REST API
 
-To explore the HPE Alletra Storage MP X10000 Object Service REST API using Postman, we'll import its OpenAPI specification into the existing collection configured in [Make your first X10000 GreenLake API Call in minutes with Postman Part 1 | HPE Developer Portal ](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/)
+To explore the HPE Alletra Storage MP X10000 Object Service REST API using Postman, I'll import its OpenAPI specification into the existing collection configured in [Make your first X10000 GreenLake API Call in minutes with Postman Part 1 | HPE Developer Portal ](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/)
 
 Follow these steps:
 
@@ -124,7 +124,7 @@ Follow these steps:
 
 Once imported, the Object Service API requests can reuse the existing OAuth 2.0 authentication configuration and environment variables, provided their authorization settings are configured to inherit from the parent collection.
 
-With the Object Service REST API configured, we're ready to explore bucket creation, access policies, IAM user management, and performance monitoring.
+With the Object Service REST API configured, I'm ready to explore bucket creation, access policies, IAM user management, and performance monitoring.
 
 ![Import object store API for X10000](/img/import-and-migrate-object-store-collection.png "Figure X. Setup of the postman collection for X10000 object store API")
 
@@ -234,7 +234,7 @@ Once these requests are configured, you can monitor asynchronous operations usin
 
 With these additional REST API requests configured, Postman can be used to submit asynchronous X10000 management operations and monitor their execution.
 
-## Now we are ready to use GreenLake object storage API
+## Now I are ready to use GreenLake object storage API
 
 ### CASE1: Create a Bucket and Configure the Required Policy
 
@@ -356,7 +356,7 @@ Save this Bucket ID for subsequent REST API operations, such as managing bucket 
 
 HPE Alletra Storage MP X10000 supports access policies that control which S3 resources users can access and what operations they can perform.
 
-In this example, we'll create a read-only access policy named read-from-bucket-a that allows users to list available S3 buckets while restricting bucket and object read operations to a specific bucket named bucket-a.
+In this example, I'll create a read-only access policy named read-from-bucket-a that allows users to list available S3 buckets while restricting bucket and object read operations to a specific bucket named bucket-a.
 
 1. **S3 service-level permissions:** Allow users to list available S3 buckets using s3:ListAllMyBuckets.
 2. **Bucket-level permissions:** Allow users to perform specified read and list operations on bucket-a and its objects.
@@ -484,7 +484,7 @@ Creating and managing S3 buckets is only part of operating an object storage env
 
 GreenLake REST APIs provide access to historical bucket performance metrics, enabling administrators to retrieve this information programmatically without navigating through the graphical management interface.
 
-In this final example, we'll use Postman to retrieve historical performance information for 
+In this final example, I'll use Postman to retrieve historical performance information for 
 an S3 bucket on HPE Alletra Storage MP X10000.
 
 As shown in the figure Y, the Object Storage API includes a GET performance-history request that retrieves historical performance metrics for a selected S3 bucket.
@@ -522,11 +522,11 @@ By accessing these metrics programmatically, administrators can integrate object
 
 ## Conclusion
 
-Throughout this second of three-part blog series, we've demonstrated how Postman simplifies working with HPE GreenLake REST APIs without requiring extensive programming experience.
+Throughout this second of three-part blog series, I've demonstrated how Postman simplifies working with HPE GreenLake REST APIs without requiring extensive programming experience.
 
-In **Part 1**, we established authentication using OAuth 2.0 client credentials, configured Postman environments, and imported API specifications to prepare our API collection.
+In **Part 1**, I established authentication using OAuth 2.0 client credentials, configured Postman environments, and imported API specifications to prepare our API collection.
 
-In **Part 2**, we extended those capabilities to explore HPE Alletra Storage MP X10000 Object Storage APIs, demonstrating how to:
+In **Part 2**, I extended those capabilities to explore HPE Alletra Storage MP X10000 Object Storage APIs, demonstrating how to:
 
 * Create and configure S3 buckets with storage protection settings.
 * Manage bucket access policies to control access to stored objects.
@@ -537,6 +537,6 @@ These examples demonstrate how HPE GreenLake APIs provide a consistent, programm
 interface for managing object storage resources.
 
 For managed service providers operating multiple X10000 systems, these capabilities can help automate repetitive administrative tasks, improve operational consistency, and integrate storage management into existing automation and monitoring workflows.
-And we've only scratched the surface of what HPE GreenLake REST APIs can do.
+And I've only scratched the surface of what HPE GreenLake REST APIs can do.
 
-In future articles, we'll explore additional APIs for monitoring storage capacity, managing storage resources, and extending automation across HPE infrastructure services.
+In future articles, I'll explore additional APIs for monitoring storage capacity, managing storage resources, and extending automation across HPE infrastructure services.
