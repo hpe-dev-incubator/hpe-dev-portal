@@ -165,15 +165,16 @@ Before creating new file shares, let's explore the existing file storage resourc
 
 In Postman find this API by browsing from file-storage folder -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares. Highlight it by left clicking in order to configure the following parameters:
 
-| **Parameter** | **Example value** | **Description** |
-| --- | --- | --- |
-| `systemId` | Your `X10000 Serial Number` | Identifies the storage system |
-| `select` | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display |
-| `sort` | `path asc` | sort the response based on field path in ascending order |
+| **Parameter** | **Example value**                                                  | **Description**                                          |
+| ------------- | ------------------------------------------------------------------ | -------------------------------------------------------- |
+| `systemId`    | Your `X10000 Serial Number`                                        | Identifies the storage system                            |
+| `select`      | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
+| `sort`        | `path asc`                                                         | sort the response based on field path in ascending order |
 
 Click `Send` to execute the request.
 
 The response includes information about existing file shares, such as:
+
 * File share ID
 * Share path
 * Access protocol
@@ -181,6 +182,8 @@ The response includes information about existing file shares, such as:
 * Associated filesystem
 * Client access configuration
 
-The API supports filtering, sorting, and pagination to help administrators locate specific file shares. [developer....ke.hpe.com]
-Figure X: Discovering existing X10000 file shares using the GET REST API.
+The API supports filtering, sorting, and pagination to help administrators locate specific file shares. \[developer....ke.hpe.com]
 
+![Discovering File Shares](/img/display-the-file-shares-that-are-discovered.png "Figure 2. X10000 File share discovery")
+
+Figure X: Discovering existing X10000 file shares using the GET REST API.
