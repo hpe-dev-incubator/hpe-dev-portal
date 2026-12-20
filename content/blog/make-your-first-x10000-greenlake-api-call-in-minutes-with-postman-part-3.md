@@ -181,6 +181,7 @@ The File Storage REST API provides a POST operation for creating file shares.
 ```
 
 | **Parameter**	| **Value** | **Description** |
+| --- | --- | --- |
 | `accessClients` | `*` |	Allows access from all clients |
 | `filesystemName` | `dfs-share-rrd` | Filesystem name |
 | `hardLimitInBytes` | `300 GiB` | Maximum storage capacity |
