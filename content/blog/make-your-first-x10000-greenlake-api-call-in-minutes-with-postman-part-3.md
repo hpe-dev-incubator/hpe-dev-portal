@@ -263,23 +263,29 @@ The API supports filtering, sorting, and pagination to help administrators locat
 
 Figure 4: Discovering existing X10000 file shares using the GET REST API.
 
-The Id for the newly created file system is shown at the third line from as highlighted in Figure 4. This FileID would be referenced for CASE no 3 below.
+The Id for the newly created file system is shown at the third line from as highlighted in Figure 4. This File share ID would be referenced for CASE no 3 below.
 
 ### CASE 3: Delete an Existing File Share
 
-When a file share is no longer required, administrators can remove its share configuration using the DELETE operation.
+When a file share is no longer required, administrators can remove its share configuration using the DELETE operation. This operation can only be performed when there is no contents under the deleted file-share. This DELETE API is available under file-storage -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares -> {filesShareId}
 
 **Method:** `DELETE`
+
 **Request URL:** `{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId`
 
 Before executing this operation:
-	1. Confirm that the correct file share has been selected.
-	2. Verify that no applications or clients depend on the share.
-	3. Execute the DELETE request.
-	4. Monitor the operation if it is asynchronous.
-	5. Execute GET File Shares to confirm that the share has been removed.
+1. Confirm that the correct file share has been selected.
+2. Verify that no applications or clients depend on the share.
+3. Execute the DELETE request.
+4. Monitor the operation if it is asynchronous.
+5. Execute GET File Shares to confirm that the share has been removed.
+
 Important: Removing a file share is not necessarily equivalent to deleting the underlying filesystem or its data. Confirm the operation's behavior for your X10000 software release.
+
+
+
 Figure X: Deleting an X10000 file share using the DELETE REST API.
 
 
+Figure X: Confirming that file share is already deleted
 ![]()
