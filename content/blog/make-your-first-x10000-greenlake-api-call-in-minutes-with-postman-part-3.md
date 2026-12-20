@@ -274,18 +274,18 @@ When a file share is no longer required, administrators can remove its share con
 **Request URL:** `{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId`
 
 Before executing this operation:
+
 1. Confirm that the correct file share has been selected.
 2. Verify that no applications or clients depend on the share.
 3. Execute the DELETE request.
 4. Monitor the operation if it is asynchronous.
 5. Execute GET File Shares to confirm that the share has been removed.
 
-Important: Removing a file share is not necessarily equivalent to deleting the underlying filesystem or its data. Confirm the operation's behavior for your X10000 software release.
 
 
+![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png "Figure 4. X10000 File share discovery")
 
 Figure X: Deleting an X10000 file share using the DELETE REST API.
 
-
 Figure X: Confirming that file share is already deleted
-![]()
+![](<>)
