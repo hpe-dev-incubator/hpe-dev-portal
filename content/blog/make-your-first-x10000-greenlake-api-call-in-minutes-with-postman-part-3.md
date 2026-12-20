@@ -165,6 +165,18 @@ The File Storage REST API provides a POST operation for creating file shares.
 
 #### Configuring the Request Body
 
+```json
+{
+  "accessClients": [
+    {
+      "clients": "*"
+    }
+  ],
+  "filesystemName": "dfs-share-rrd",
+  "hardLimitInBytes": 322122547200,
+  "softLimitInBytes": 214748364800
+}
+```
 The published API schema requires filesystemName and supports an accessClients array for specifying which clients can access the share.
 
 The client access configuration accepts IP addresses, hostnames, and supported wildcard patterns. \[developer....ke.hpe.com]
@@ -200,7 +212,7 @@ Figure X: Creating an NFS file share using the POST REST API.
 
 Figure X: Monitoring the asynchronous file share creation task.
 
-### CASE 2: Discover Existing File Shares
+### CASE 2: Discover The created File Share
 
 Before creating new file shares, let's explore the existing file storage resources configured on X10000. The File Storage REST API provides a GET operation to retrieve the available file shares.
 
