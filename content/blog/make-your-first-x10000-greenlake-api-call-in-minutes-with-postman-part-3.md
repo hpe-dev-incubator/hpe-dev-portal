@@ -202,7 +202,7 @@ For this example, we'll create a new file-share with name: `dfs-share-rrd`
 1. Select the `Body` tab.
 2. Select `raw`.
 3. Choose `JSON` as the content type.
-4. Populate the request body using the properties defined in the imported API pecification.
+4. Populate the request body using the properties defined in the imported API specification.
 5. Specify the filesystem name and authorized NFS clients.
 6. Click **Send** as shown in Figure 2.
 
@@ -250,7 +250,7 @@ Click `Send` to execute the request.
 
 The response includes information about existing file shares, such as:
 
-* File share ID or NFS_ID
+* File share ID or NFS-ID
 * Share path
 * Access protocol
 * Share state
@@ -283,13 +283,21 @@ Before executing this operation:
 
 
 
-![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
+![Discovering File Shares](/img/get-file-system-id-using-the-name-for-the-filesystems-metric.png " X10000 File share discovery")
 
 Figure 5: Deleting an X10000 file share using the DELETE REST API.
 
 
 
+\## Case 4: Obtain the capacity history from a known file share
 
+
+
+![](/img/get-file-system-id-using-the-name-for-the-filesystems-metric.png)
+
+
+
+![](/img/get-capacity-history-from-a-filesystem.png)
 
 
 ![](<>)
