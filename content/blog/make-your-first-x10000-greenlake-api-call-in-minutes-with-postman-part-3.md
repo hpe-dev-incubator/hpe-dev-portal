@@ -155,7 +155,7 @@ In the COLLECTIONS panel:
 
 ![move file storage up](/img/move-and-drop-file-storage-under-current-collections.png "Figure 1. Import the file storage REST API json to the current Collections")
 
-Figure 1. Import the file storage REST API json to **A HPE REST API for data services Collection**.
+**Figure 1.** Import the file storage REST API json to **A HPE REST API for data services Collection**.
 
 ### CASE 1: Create an NFS File Share
 
@@ -199,20 +199,16 @@ For this example, we'll create a new file-share with name: `dfs-share-rrd`
 
 #### In Postman:
 
-1. Select the Body tab.
-2. Select raw.
-3. Choose JSON as the content type.
+1. Select the `Body` tab.
+2. Select `raw`.
+3. Choose `JSON` as the content type.
 4. Populate the request body using the properties defined in the imported API pecification.
 5. Specify the filesystem name and authorized NFS clients.
 6. Click **Send**.
 
-Important: The filesystem must already exist, and the client access settings should be validated before submitting the request. Avoid unrestricted wildcard access unless explicitly required.
+#### Verifying File Share Creation
 
-Verifying File Share Creation
-
-File share creation is an asynchronous operation.
-
-The published API documentation specifies that the response includes a task URI in the Location header, which can be used to monitor the provisioning operation. \[developer....ke.hpe.com]
+File share creation is an asynchronous operation, which requires a special REST API with method 'GET` with URL: `{{oldUrl}}/api/v1/tasks/:id`
 
 To verify completion:
 
