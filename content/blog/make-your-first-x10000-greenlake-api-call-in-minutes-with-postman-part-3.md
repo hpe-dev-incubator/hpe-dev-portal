@@ -283,13 +283,15 @@ Before executing this operation:
 
 
 
-![Discovering File Shares](/img/get-file-system-id-using-the-name-for-the-filesystems-metric.png " X10000 File share discovery")
+![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
 
 Figure 5: Deleting an X10000 file share using the DELETE REST API.
 
 
 
-\## Case 4: Obtain the capacity history from a known file share
+\## Case 4: Obtain the capacity history from a known file system
+
+To obtain the historical capacity of the consumed file resources, you will be using the file-system.  The GET operation of a file-share provides the file-system Id that will be used 
 
 
 
