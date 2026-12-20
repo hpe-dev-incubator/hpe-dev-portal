@@ -208,7 +208,7 @@ For this example, we'll create a new file-share with name: `dfs-share-rrd`
 
 #### Verifying File Share Creation
 
-File share creation is an asynchronous operation, which requires a special REST API with method 'GET` with URL: `{{oldUrl}}/api/v1/tasks/:id`
+File share creation is an asynchronous operation, which requires a special REST API with method 'GET`  with URL: `{{oldUrl}}/api/v1/tasks/:id`
 
 To verify completion:
 
