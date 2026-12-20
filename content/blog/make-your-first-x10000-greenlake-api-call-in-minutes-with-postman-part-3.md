@@ -140,7 +140,9 @@ I'll reuse the Postman environment and authentication configuration established 
 1. Open Postman.
 2. Select Import in the Collections workspace.
 3. Select the downloaded File Storage API JSON file.
-4. Complete the import to generate a collection containing the availab# Step 3: Move the File Storage API Folder
+4. Complete the import to generate a collection containing the available REST API operations in a hierarchical folder.
+
+#### Step 3: Move the File Storage API Folder
 
 In the COLLECTIONS panel:
 
@@ -177,6 +179,14 @@ The File Storage REST API provides a POST operation for creating file shares.
   "softLimitInBytes": 214748364800
 }
 ```
+
+| **Parameter**	| **Value** | **Description** |
+| `accessClients` | * |	Allows access from all clients |
+| `filesystemName` | `dfs-share-rrd` | Filesystem name |
+| `hardLimitInBytes` | `300 GiB` | Maximum storage capacity |
+| `softLimitInBytes` | `200 GiB` | Soft capacity limit |
+
+
 The published API schema requires filesystemName and supports an accessClients array for specifying which clients can access the share.
 
 The client access configuration accepts IP addresses, hostnames, and supported wildcard patterns. \[developer....ke.hpe.com]
@@ -226,7 +236,7 @@ In Postman find this API by browsing from file-storage folder -> v1alpha1 -> dev
 | ------------- | ------------------------------------------------------------------ | -------------------------------------------------------- |
 | `systemId`    | Your `X10000 Serial Number`                                        | Identifies the storage system                            |
 | `select`      | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
-| `filter`        | `filesystem.name eq dfs-rrd-share`                                                         | sort the response based on field path in ascending order |
+| `filter`      | `filesystem.name eq dfs-rrd-share`                                 | sort the response based on field path in ascending order |
 
 Click `Send` to execute the request.
 
@@ -245,10 +255,6 @@ The API supports filtering, sorting, and pagination to help administrators locat
 
 Figure X: Discovering existing X10000 file shares using the GET REST API.
 
-
-
-
-
 CASE 3: Retrieve a Specific File Share
 
 After creating a file share, administrators can retrieve its configuration using the GET operation.
@@ -257,23 +263,21 @@ Method: GET
 
 Request URL:
 
-
-
 {{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId
 
 In Postman:
 
-	1. Populate systemId with the X10000 system identifier.
+```
+1. Populate systemId with the X10000 system identifier.
 
-	2. Populate fileShareId with the ID retrieved from the file share listing.
+2. Populate fileShareId with the ID retrieved from the file share listing.
 
-	3. Click Send.
+3. Click Send.
 
-	4. Examine the returned file share configuration.
+4. Examine the returned file share configuration.
+```
 
 This operation is useful for validating file share properties after provisioning or configuration changes.
-
-
 
 CASE 4: Modify an Existing File Share
 
@@ -285,29 +289,27 @@ Method: PATCH
 
 Request URL:
 
-
-
 {{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId
 
 To modify a file share:
 
-	1. Identify the file share using its fileShareId.
+```
+1. Identify the file share using its fileShareId.
 
-	2. Open the PATCH request in Postman.
+2. Open the PATCH request in Postman.
 
-	3. Configure the JSON request body using the supported properties from the API specification.
+3. Configure the JSON request body using the supported properties from the API specification.
 
-	4. Submit the request.
+4. Submit the request.
 
-	5. Monitor any returned asynchronous task.
+5. Monitor any returned asynchronous task.
 
-	6. Retrieve the file share configuration again to verify the changes.
+6. Retrieve the file share configuration again to verify the changes.
+```
 
 Note: Only modify properties supported by the PATCH operation. The supported fields and required JSON structure must be taken from the corresponding API schema.
 
 Figure X: Updating an existing X10000 file share using PATCH.
-
-
 
 CASE 5: Delete an Existing File Share
 
@@ -317,21 +319,21 @@ Method: DELETE
 
 Request URL:
 
-
-
 {{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId
 
 Before executing this operation:
 
-	1. Confirm that the correct file share has been selected.
+```
+1. Confirm that the correct file share has been selected.
 
-	2. Verify that no applications or clients depend on the share.
+2. Verify that no applications or clients depend on the share.
 
-	3. Execute the DELETE request.
+3. Execute the DELETE request.
 
-	4. Monitor the operation if it is asynchronous.
+4. Monitor the operation if it is asynchronous.
 
-	5. Execute GET File Shares to confirm that the share has been removed.
+5. Execute GET File Shares to confirm that the share has been removed.
+```
 
 Important: Removing a file share is not necessarily equivalent to deleting the underlying filesystem or its data. Confirm the operation's behavior for your X10000 software release.
 
