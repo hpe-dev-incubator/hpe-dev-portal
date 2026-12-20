@@ -283,9 +283,13 @@ Before executing this operation:
 
 
 
-![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png "Figure 4. X10000 File share discovery")
+![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
 
-Figure X: Deleting an X10000 file share using the DELETE REST API.
+Figure 5: Deleting an X10000 file share using the DELETE REST API.
 
-Figure X: Confirming that file share is already deleted
+
+
+
+
+
 ![](<>)
