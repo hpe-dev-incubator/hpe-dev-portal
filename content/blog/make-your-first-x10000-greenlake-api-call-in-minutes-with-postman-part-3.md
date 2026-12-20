@@ -204,14 +204,14 @@ For this example, we'll create a new file-share with name: `dfs-share-rrd`
 3. Choose `JSON` as the content type.
 4. Populate the request body using the properties defined in the imported API pecification.
 5. Specify the filesystem name and authorized NFS clients.
-6. Click **Send**.
+6. Click **Send** as shown in Figure 2.
 
 #### Verifying File Share Creation
 
 File share creation is an asynchronous operation, which requires a special REST API that is introduced in the Part 2 of this series of blog postings. 
 
 **method**  'GET`
- 
+
 **URL:** `{{oldUrl}}/api/v1/tasks/:id`
 
 To verify completion:
@@ -222,17 +222,21 @@ To verify completion:
 4. Verify that the operation completed successfully.
 5. Execute the GET File Shares request to confirm that the new share exists.
 
-Figure X: Creating an NFS file share using the POST REST API.
+![Create NFS](/img/post-body-to-create-a-file-share.png "Creating an NFS file share using POST REST API")
 
-Figure X: Monitoring the asynchronous file share creation task.
+Figure 2: Creating an NFS file share using the POST REST API.
+
+![Status check for NFS creation](/img/get-task-api-for-post-create-nfs-share-status.png "Task to validate completion of NFS creation")
+
+Figure 3: Monitoring the asynchronous file share creation task.
 
 ### CASE 2: Discover The created File Share
 
-Before creating new file shares, let's explore the existing file storage resources configured on X10000. The File Storage REST API provides a GET operation to retrieve the available file shares.
+To perform further operation on the newly created File Share, you will need to figure out the fileshare Id associated with the new File Share. The REST API required to retrieve this information is: 
 
 **Method: `GET`**
 
-**Request** **`URL: {{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares`**
+**Request** `URL: {{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares`
 
 In Postman find this API by browsing from file-storage folder -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares. Highlight it by left clicking in order to configure the following parameters:
 
@@ -246,7 +250,7 @@ Click `Send` to execute the request.
 
 The response includes information about existing file shares, such as:
 
-* File share ID
+* File share ID or NFS_ID
 * Share path
 * Access protocol
 * Share state
@@ -255,90 +259,27 @@ The response includes information about existing file shares, such as:
 
 The API supports filtering, sorting, and pagination to help administrators locate specific file shares. \[developer....ke.hpe.com]
 
-![Discovering File Shares](/img/display-the-file-shares-that-are-discovered.png "Figure 2. X10000 File share discovery")
+![Discovering File Shares](/img/get-to-discover-file-id-of-newly-created-fileshare.png "Figure 4. X10000 File share discovery")
 
-Figure X: Discovering existing X10000 file shares using the GET REST API.
+Figure 4: Discovering existing X10000 file shares using the GET REST API.
 
-CASE 3: Retrieve a Specific File Share
+The Id for the newly created file system is shown at the third line from as highlighted in Figure 4. This FileID would be referenced for CASE no 3 below.
 
-After creating a file share, administrators can retrieve its configuration using the GET operation.
-
-Method: GET
-
-Request URL:
-
-{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId
-
-In Postman:
-
-```
-1. Populate systemId with the X10000 system identifier.
-
-2. Populate fileShareId with the ID retrieved from the file share listing.
-
-3. Click Send.
-
-4. Examine the returned file share configuration.
-```
-
-This operation is useful for validating file share properties after provisioning or configuration changes.
-
-CASE 4: Modify an Existing File Share
-
-As application requirements change, administrators may need to update file share configurations.
-
-The File Storage REST API provides a PATCH operation for modifying an existing file share.
-
-Method: PATCH
-
-Request URL:
-
-{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId
-
-To modify a file share:
-
-```
-1. Identify the file share using its fileShareId.
-
-2. Open the PATCH request in Postman.
-
-3. Configure the JSON request body using the supported properties from the API specification.
-
-4. Submit the request.
-
-5. Monitor any returned asynchronous task.
-
-6. Retrieve the file share configuration again to verify the changes.
-```
-
-Note: Only modify properties supported by the PATCH operation. The supported fields and required JSON structure must be taken from the corresponding API schema.
-
-Figure X: Updating an existing X10000 file share using PATCH.
-
-CASE 5: Delete an Existing File Share
+### CASE 3: Delete an Existing File Share
 
 When a file share is no longer required, administrators can remove its share configuration using the DELETE operation.
 
-Method: DELETE
-
-Request URL:
-
-{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId
+**Method:** `DELETE`
+**Request URL:** `{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId`
 
 Before executing this operation:
-
-```
-1. Confirm that the correct file share has been selected.
-
-2. Verify that no applications or clients depend on the share.
-
-3. Execute the DELETE request.
-
-4. Monitor the operation if it is asynchronous.
-
-5. Execute GET File Shares to confirm that the share has been removed.
-```
-
+	1. Confirm that the correct file share has been selected.
+	2. Verify that no applications or clients depend on the share.
+	3. Execute the DELETE request.
+	4. Monitor the operation if it is asynchronous.
+	5. Execute GET File Shares to confirm that the share has been removed.
 Important: Removing a file share is not necessarily equivalent to deleting the underlying filesystem or its data. Confirm the operation's behavior for your X10000 software release.
-
 Figure X: Deleting an X10000 file share using the DELETE REST API.
+
+
+![]()
