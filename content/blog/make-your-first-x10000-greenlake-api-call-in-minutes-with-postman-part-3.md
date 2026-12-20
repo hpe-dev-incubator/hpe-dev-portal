@@ -151,9 +151,11 @@ In the COLLECTIONS panel:
 3. Left-click and drag the File Storage folder into the existing GreenLake API for Data Services collection configured in Part 1.
 4. Verify that the imported requests inherit the OAuth 2.0 authentication settings from the parent collection.
 
-**Note:** The published v1alpha1 File Storage API specification lists service endpoints under us1.data.cloud.hpe.com, eu1.data.cloud.hpe.com, and jp1.data.cloud.hpe.com. Ensure the imported requests use the appropriate endpoint for your environment rather than assuming the Object Storage API base URL applies. \[developer....ke.hpe.com]
+**Note:** The published v1alpha1 File Storage API specification lists service endpoints under us1.data.cloud.hpe.com, eu1.data.cloud.hpe.com, and jp1.data.cloud.hpe.com. Ensure the imported requests use the appropriate endpoint for your environment rather than assuming the Object Storage API base URL applies, please refer to [Storage API definition](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api/file-shares).
 
 ![move file storage up](/img/move-and-drop-file-storage-under-current-collections.png "Figure 1. Import the file storage REST API json to the current Collections")
+
+Figure 1. Import the file storage REST API json to **A HPE REST API for data services Collection**.
 
 ### CASE 1: Create an NFS File Share
 
@@ -180,19 +182,20 @@ The File Storage REST API provides a POST operation for creating file shares.
 }
 ```
 
-| **Parameter**	| **Value** | **Description** |
-| --- | --- | --- |
-| `accessClients` | `*` |	Allows access from all clients |
-| `filesystemName` | `dfs-share-rrd` | Filesystem name |
-| `hardLimitInBytes` | `300 GiB` | Maximum storage capacity |
-| `softLimitInBytes` | `200 GiB` | Soft capacity limit |
+| **Parameter**      | **Value**       | **Description**                |
+| ------------------ | --------------- | ------------------------------ |
+| `accessClients`    | `*`             | Allows access from all clients |
+| `filesystemName`   | `dfs-share-rrd` | Filesystem name                |
+| `hardLimitInBytes` | `300 GiB`       | Maximum storage capacity       |
+| `softLimitInBytes` | `200 GiB`       | Soft capacity limit            |
 
+**Note:** 
 
-The published API schema requires filesystemName and supports an accessClients array for specifying which clients can access the share.
+* The wildcard * allows unrestricted client access. For production environments, consider restricting access to specific IP addresses or hostnames.
+* The published API schema requires filesystemName and supports an accessClients array for specifying a number of clients that can access the share.
+* The client access configuration accepts IP addresses, hostnames, and supported wildcard patterns.
 
-The client access configuration accepts IP addresses, hostnames, and supported wildcard patterns. \[developer....ke.hpe.com]
-
-For this example, we'll create a file share associated with an existing filesystem.
+For this example, we'll create a new file-share with name: `dfs-share-rrd`
 
 #### In Postman:
 
