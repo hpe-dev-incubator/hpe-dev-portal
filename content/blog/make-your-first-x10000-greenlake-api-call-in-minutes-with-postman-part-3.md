@@ -299,7 +299,7 @@ The GET File Share REST API operation returns information about the file share, 
 
 #### File Share vs File System
 
-| **Aspect**   | **File System**                                               | **File Share** |
+| **Aspect**   | **File System**                                              | **File Share**                                                        |
 | ------------ | ------------------------------------------------------------ | --------------------------------------------------------------------- |
 | Definition   | A structure for storing and organizing files and directories | A resource that makes files and directories accessible over a network |
 | Purpose      | Manages how data is stored, organized, and accessed          | Enables clients to access shared data                                 |
@@ -308,8 +308,6 @@ The GET File Share REST API operation returns information about the file share, 
 | Access       | Local or remote, depending on implementation                 | Primarily network-based                                               |
 | Relationship | Can contain multiple directories                             | Can expose a file system or a directory within it                     |
 
-You will use the same REST API as originally above to identify the Filesystem ID, and then use the System ID to obtain the capacity metric. as shown in Figure 
-
 ![](/img/get-file-system-id-using-the-name-for-the-filesystems-metric.png)
 
 Figure 6. Using GET file-share to obtain the filesystem iD
@@ -317,3 +315,11 @@ Figure 6. Using GET file-share to obtain the filesystem iD
 ![](/img/get-capacity-history-from-a-filesystem.png)
 
 Figure 7.  Using the GET file system capacity metrix history using the filesystem Id associated with a file-share
+
+## Conclusion
+
+In Part 3 of this blog series, we explored how to use HPE GreenLake REST APIs with Postman to manage file shares and retrieve historical file system capacity metrics for HPE Alletra Storage MP X10000.
+
+Through practical examples, we demonstrated how to create and discover file shares, identify their associated file systems, and retrieve historical capacity information. These operations illustrate how REST APIs simplify storage management and provide programmatic access to valuable operational data.
+
+By building on the authentication and API configuration established in earlier articles, you can extend these examples to automate storage provisioning, monitor capacity utilization, and integrate storage management into your existing workflows.
