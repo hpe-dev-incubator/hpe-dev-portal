@@ -281,25 +281,39 @@ Before executing this operation:
 4. Monitor the operation if it is asynchronous.
 5. Execute GET File Shares to confirm that the share has been removed.
 
-
-
 ![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
 
 Figure 5: Deleting an X10000 file share using the DELETE REST API.
 
+## Case 4: Obtain the capacity history from a known file system
 
+To retrieve historical capacity metrics for a file share, you must first identify its associated File System ID. A file share provides network access to files and directories, while the underlying file system manages how the data is stored and organized.
 
-\## Case 4: Obtain the capacity history from a known file system
+The GET File Share REST API operation returns information about the file share, including its associated File System ID.
 
-To obtain the historical capacity of the consumed file resources, you will be using the file-system.  The GET operation of a file-share provides the file-system Id that will be used 
+#### Follow these steps to retrieve historical capacity metrics:
 
+1. **Identify the File System ID:** Use the same GET File Share REST API operation demonstrated earlier to retrieve the File System ID associated with the created file share.
+2. **Retrieve capacity metrics:** Use the File System ID, along with the required System ID, to query the REST API for historical capacity metrics.
+3. **Review capacity history:** Examine the returned metrics to understand how the file system's consumed capacity has changed over time, as shown in Figure X.
 
+#### File Share vs File System
+
+| **Aspect**   | **File System**                                               | **File Share** |
+| ------------ | ------------------------------------------------------------ | --------------------------------------------------------------------- |
+| Definition   | A structure for storing and organizing files and directories | A resource that makes files and directories accessible over a network |
+| Purpose      | Manages how data is stored, organized, and accessed          | Enables clients to access shared data                                 |
+| Protocols    | Uses an underlying file system implementation                | Typically exposed through NFS or SMB                                  |
+| Examples     | XFS, ext4, ZFS                                               | NFS export, SMB share                                                 |
+| Access       | Local or remote, depending on implementation                 | Primarily network-based                                               |
+| Relationship | Can contain multiple directories                             | Can expose a file system or a directory within it                     |
+
+You will use the same REST API as originally above to identify the Filesystem ID, and then use the System ID to obtain the capacity metric. as shown in Figure 
 
 ![](/img/get-file-system-id-using-the-name-for-the-filesystems-metric.png)
 
-
+Figure 6. Using GET file-share to obtain the filesystem iD
 
 ![](/img/get-capacity-history-from-a-filesystem.png)
 
-
-![](<>)
+Figure 7.  Using the GET file system capacity metrix history using the filesystem Id associated with a file-share
